@@ -1,9 +1,24 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T20:53:05.123Z",
+ "generatedAt": "2026-12-16T20:53:01.884Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "C-2ZVmuzXRo",
+   "title": "【映像のみ】種々の溶液の電気分解",
+   "publishedAt": "2026-12-16T03:00:26.000Z",
+   "unlisted": false,
+   "durationSec": 267,
+   "type": "映像のみ",
+   "experiment": "種々の溶液の電気分解",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
   {
    "id": "eBHE_wL2rT4",
    "title": "【映像のみ】ルミノール反応",
@@ -6437,7 +6452,7 @@
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 292
+   "videoCount": 293
   }
  ],
  "toc": [

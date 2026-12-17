@@ -1,9 +1,26 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T20:53:01.884Z",
+ "generatedAt": "2026-12-17T04:28:01.720Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "hfqS0zoyTf4",
+   "title": "【映像のみ】ボルタ電池・局部電池",
+   "publishedAt": "2026-12-17T03:00:16.000Z",
+   "unlisted": false,
+   "durationSec": 118,
+   "type": "映像のみ",
+   "experiment": "ボルタ電池・局部電池",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "EOoyecfRGBY"
+   ],
+   "pair": []
+  },
   {
    "id": "C-2ZVmuzXRo",
    "title": "【映像のみ】種々の溶液の電気分解",
@@ -155,7 +172,9 @@
    "playlists": [
     "【字幕解説】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "hfqS0zoyTf4"
+   ],
    "pair": []
   },
   {
@@ -6452,7 +6471,7 @@
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 293
+   "videoCount": 294
   }
  ],
  "toc": [
@@ -6630,6 +6649,41 @@
    "unit": "第3章 合成高分子化合物",
    "unitId": "KA-5-3",
    "order": 25
+  },
+  {
+   "subject": "実験器具",
+   "chapter": "第1部 実験器具",
+   "unit": "第1章 ガラス器具",
+   "unitId": "JK-1-1",
+   "order": 26
+  },
+  {
+   "subject": "実験器具",
+   "chapter": "第1部 実験器具",
+   "unit": "第2章 はかる器具（ピペット・ビュレットなど）",
+   "unitId": "JK-1-2",
+   "order": 27
+  },
+  {
+   "subject": "実験器具",
+   "chapter": "第1部 実験器具",
+   "unit": "第3章 加熱・冷却の器具",
+   "unitId": "JK-1-3",
+   "order": 28
+  },
+  {
+   "subject": "実験器具",
+   "chapter": "第1部 実験器具",
+   "unit": "第4章 気体の発生・捕集・分離の装置",
+   "unitId": "JK-1-4",
+   "order": 29
+  },
+  {
+   "subject": "実験器具",
+   "chapter": "第1部 実験器具",
+   "unit": "第5章 基本操作と安全",
+   "unitId": "JK-1-5",
+   "order": 30
   }
  ],
  "quizzes": [

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kbkbtktible5-ux.github.io/dr-bobobo-library/sitemap.xml

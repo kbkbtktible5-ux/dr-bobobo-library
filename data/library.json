@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T22:04:38.384Z",
+ "generatedAt": "2026-12-18T03:02:36.785Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
@@ -6649,11 +6649,32 @@
    "order": 25
   },
   {
+   "subject": "物理",
+   "chapter": "物理",
+   "unit": "物理",
+   "unitId": "BT-1",
+   "order": 26
+  },
+  {
+   "subject": "生物",
+   "chapter": "生物",
+   "unit": "生物",
+   "unitId": "SB-1",
+   "order": 27
+  },
+  {
+   "subject": "地学",
+   "chapter": "地学",
+   "unit": "地学",
+   "unitId": "CG-1",
+   "order": 28
+  },
+  {
    "subject": "実験器具",
    "chapter": "実験器具",
    "unit": "実験器具",
    "unitId": "JK-1",
-   "order": 26
+   "order": 29
   }
  ],
  "quizzes": [

@@ -1,9 +1,26 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T20:53:00.552Z",
+ "generatedAt": "2026-12-19T11:40:50.001Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "XGllQO8t8no",
+   "title": "【映像のみ】鉛蓄電池と充電",
+   "publishedAt": "2026-12-19T03:00:33.000Z",
+   "unlisted": false,
+   "durationSec": 141,
+   "type": "映像のみ",
+   "experiment": "鉛蓄電池と充電",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "9ScdtObg0co"
+   ],
+   "pair": []
+  },
   {
    "id": "6u5CDyS_3YM",
    "title": "【映像のみ】ボルタ電池（フルーツ）",
@@ -144,7 +161,9 @@
    "playlists": [
     "【字幕解説】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "XGllQO8t8no"
+   ],
    "pair": []
   },
   {
@@ -6488,7 +6507,7 @@
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 295
+   "videoCount": 296
   }
  ],
  "toc": [

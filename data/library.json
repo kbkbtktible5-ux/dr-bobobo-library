@@ -1,9 +1,24 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T20:53:02.120Z",
+ "generatedAt": "2026-12-22T20:53:06.790Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "9n4skemWE0s",
+   "title": "【字幕解説】凍結乾燥とドライフルーツ",
+   "publishedAt": "2026-12-21T22:00:31.000Z",
+   "unlisted": false,
+   "durationSec": 94,
+   "type": "字幕解説",
+   "experiment": "凍結乾燥とドライフルーツ",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
   {
    "id": "c5nBEONNdkk",
    "title": "【字幕解説】断熱膨張で雲をつくる",
@@ -112,9 +127,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "sEvoo4AWpAg"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -261,23 +274,6 @@
    "pair": []
   },
   {
-   "id": "sEvoo4AWpAg",
-   "title": "【字幕解説】ルミノール反応",
-   "publishedAt": "2026-11-17T05:53:20.000Z",
-   "unlisted": false,
-   "durationSec": 129,
-   "type": "字幕解説",
-   "experiment": "ルミノール反応",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "eBHE_wL2rT4"
-   ],
-   "pair": []
-  },
-  {
    "id": "kFT4Y2_skQI",
    "title": "【字幕解説】漬物と浸透圧　(青菜に塩)",
    "publishedAt": "2026-11-11T09:00:25.000Z",
@@ -401,7 +397,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "y5WCvtzhuxA"
+   ],
    "pair": []
   },
   {
@@ -465,9 +463,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "xqnd38SeaaU"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -518,6 +514,23 @@
    "pair": []
   },
   {
+   "id": "y5WCvtzhuxA",
+   "title": "【字幕解説】ヘスの法則(Mg･MgOと塩酸の反応熱)",
+   "publishedAt": "2026-10-03T22:59:11.000Z",
+   "unlisted": false,
+   "durationSec": 104,
+   "type": "字幕解説",
+   "experiment": "ヘスの法則(Mg･MgOと塩酸の反応熱)",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "bG7QakPltEM"
+   ],
+   "pair": []
+  },
+  {
    "id": "Aa5PPHy-RQM",
    "title": "【字幕解説】混合物の２段階滴定（水酸化Naと炭酸Na）",
    "publishedAt": "2026-10-03T07:43:40.000Z",
@@ -546,23 +559,6 @@
    ],
    "variants": [
     "QF2r_QlNK8M"
-   ],
-   "pair": []
-  },
-  {
-   "id": "xqnd38SeaaU",
-   "title": "【字幕解説】実験装置の組み立て",
-   "publishedAt": "2026-09-24T03:19:32.000Z",
-   "unlisted": false,
-   "durationSec": 127,
-   "type": "字幕解説",
-   "experiment": "実験装置の組み立て",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "TXDytqc3e0E"
    ],
    "pair": []
   },
@@ -993,9 +989,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "yHnTAy-OSSs"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -1457,9 +1451,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "ReNBV1jMbcs"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -1550,21 +1542,6 @@
    "durationSec": 113,
    "type": "映像のみ",
    "experiment": "マイクロピペット",
-   "subject": "",
-   "playlists": [
-    "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "qvKoL_dISzk",
-   "title": "【映像のみ】大気圧で缶を潰す",
-   "publishedAt": "2026-06-02T03:00:03.000Z",
-   "unlisted": false,
-   "durationSec": 34,
-   "type": "映像のみ",
-   "experiment": "大気圧で缶を潰す",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -1764,23 +1741,6 @@
    "pair": []
   },
   {
-   "id": "ReNBV1jMbcs",
-   "title": "【字幕解説】鉛蓄電池は強力",
-   "publishedAt": "2026-05-04T02:17:35.000Z",
-   "unlisted": false,
-   "durationSec": 68,
-   "type": "字幕解説",
-   "experiment": "鉛蓄電池は強力",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "mkr3GoFYWVU"
-   ],
-   "pair": []
-  },
-  {
    "id": "vfwPPFJxPQQ",
    "title": "【映像のみ】ゆで卵の硫化鉄",
    "publishedAt": "2026-05-03T03:01:04.000Z",
@@ -1964,26 +1924,6 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
-   "pair": []
-  },
-  {
-   "id": "yHnTAy-OSSs",
-   "title": "【字幕解説】蒸留サバイバル",
-   "publishedAt": "2026-04-15T03:01:04.000Z",
-   "unlisted": false,
-   "durationSec": 38,
-   "type": "字幕解説",
-   "experiment": "蒸留サバイバル",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "qXdFqJ5eLMM",
-    "qXdFqJ5eLMM",
-    "qXdFqJ5eLMM",
-    "qXdFqJ5eLMM"
-   ],
    "pair": []
   },
   {
@@ -2371,9 +2311,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "G_SiLnUk4ck"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -2456,23 +2394,6 @@
    ],
    "variants": [
     "sfsDxb21ZWI"
-   ],
-   "pair": []
-  },
-  {
-   "id": "G_SiLnUk4ck",
-   "title": "【字幕解説】電球の中のアルゴン",
-   "publishedAt": "2025-12-24T23:37:51.000Z",
-   "unlisted": false,
-   "durationSec": 51,
-   "type": "字幕解説",
-   "experiment": "電球の中のアルゴン",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "UTR8wEaX1L4"
    ],
    "pair": []
   },
@@ -3189,21 +3110,6 @@
    "pair": []
   },
   {
-   "id": "MRrSpky77BI",
-   "title": "【字幕解説】水酸化ナトリウムの潮解性",
-   "publishedAt": "2025-10-11T22:44:25.000Z",
-   "unlisted": false,
-   "durationSec": 33,
-   "type": "字幕解説",
-   "experiment": "水酸化ナトリウムの潮解性",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "GYf17RSvz9U",
    "title": "【字幕解説】ライデンフロスト効果",
    "publishedAt": "2025-10-04T07:00:01.000Z",
@@ -3889,15 +3795,16 @@
    "pair": []
   },
   {
-   "id": "0Dnko4W-1d4",
-   "title": "【映像のみ】卵はどちらが乳化剤？",
-   "publishedAt": "2025-04-05T01:46:03.000Z",
+   "id": "GSLNw5JNt_s",
+   "title": "温泉ガスの硫黄",
+   "publishedAt": "2025-04-03T03:00:18.000Z",
    "unlisted": false,
-   "durationSec": 35,
-   "type": "映像のみ",
-   "experiment": "卵はどちらが乳化剤？",
+   "durationSec": 12,
+   "type": "ショート（推定）",
+   "experiment": "温泉ガスの硫黄",
    "subject": "",
    "playlists": [
+    "【字幕解説】化学　実験集",
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
@@ -4210,7 +4117,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "aE2XkbcYDyA"
+   ],
    "pair": []
   },
   {
@@ -4241,6 +4150,23 @@
     "【字幕解説】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "aE2XkbcYDyA",
+   "title": "【解説付き】積もった雪を融かすには…",
+   "publishedAt": "2025-01-12T02:41:41.000Z",
+   "unlisted": false,
+   "durationSec": 118,
+   "type": "ショート（推定）",
+   "experiment": "積もった雪を融かすには…",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "NpsEKc0PopQ"
+   ],
    "pair": []
   },
   {
@@ -4749,6 +4675,21 @@
    "pair": []
   },
   {
+   "id": "TKG8k1fXYp4",
+   "title": "塩酸とアンモニアの白煙",
+   "publishedAt": "2024-09-17T09:00:33.000Z",
+   "unlisted": false,
+   "durationSec": 39,
+   "type": "ショート（推定）",
+   "experiment": "塩酸とアンモニアの白煙",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "dK4E5A6ES3s",
    "title": "【映像のみ】水酸化ナトリウムの潮解性　Deliquescence of sodium hydroxide",
    "publishedAt": "2024-09-16T09:00:35.000Z",
@@ -4893,6 +4834,22 @@
    "experiment": "チューブを抜かずに加熱をやめると... Accident caused by leaving after heating in a closed container",
    "subject": "",
    "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "fAn41jCKInA",
+   "title": "ロウソクの煙",
+   "publishedAt": "2024-08-29T09:00:39.000Z",
+   "unlisted": false,
+   "durationSec": 34,
+   "type": "ショート（推定）",
+   "experiment": "ロウソクの煙",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集",
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
@@ -5402,6 +5359,21 @@
    "durationSec": 87,
    "type": "映像のみ",
    "experiment": "塩素の製法 塩素と銅の反応 Danger of mixing (Cl₂) × Copper (Cu) reaction",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "yv81SHoLwsk",
+   "title": "無機化学　炭酸水素Na(重曹)の熱分解　Inorganic chemistry Thermal decomposition of sodium bicarbonate (baking soda)",
+   "publishedAt": "2024-03-05T09:00:41.000Z",
+   "unlisted": false,
+   "durationSec": 147,
+   "type": "ショート（推定）",
+   "experiment": "無機化学 炭酸水素Na(重曹)の熱分解 Inorganic chemistry Thermal decomposition of sodium bicarbonate (baking soda)",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -6179,12 +6151,12 @@
   {
    "id": "PLEZq2Zot5tJ0HwolQ52Iil2YLTSMH4XNN",
    "name": "【字幕解説】化学　実験集",
-   "videoCount": 111
+   "videoCount": 110
   },
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 286
+   "videoCount": 288
   }
  ],
  "toc": [
@@ -6407,19 +6379,6 @@
    "explanation": "まわりの圧力が下がると、低い温度でも蒸気圧が外圧に届くため、水は低温で沸騰します。"
   },
   {
-   "id": "Q002",
-   "videoId": "sEvoo4AWpAg",
-   "format": "3択",
-   "question": "ルミノール反応で見られる光の色は？",
-   "choices": [
-    "青白い光",
-    "赤い光",
-    "黄色い光"
-   ],
-   "answer": "青白い光",
-   "explanation": "ルミノールが酸化されるときに青白く発光します（化学発光）。"
-  },
-  {
    "id": "Q004",
    "videoId": "NQdzpxsD2yo",
    "format": "3択",
@@ -6444,18 +6403,6 @@
    ],
    "answer": "二酸化硫黄",
    "explanation": "S + O2 → SO2。刺激臭のある有毒な気体です。"
-  },
-  {
-   "id": "Q007",
-   "videoId": "MRrSpky77BI",
-   "format": "○×",
-   "question": "水酸化ナトリウムの固体を空気中に置くと、水分を吸収して溶ける（潮解する）。",
-   "choices": [
-    "○",
-    "×"
-   ],
-   "answer": "○",
-   "explanation": "水酸化ナトリウムは潮解性があり、空気中の水分を吸って溶けていきます。"
   },
   {
    "id": "Q008",
@@ -6843,19 +6790,6 @@
    ],
    "answer": "ヘキサンの層に移る",
    "explanation": "ヨウ素は水よりヘキサンなどの無極性の溶媒によく溶けるので、ヘキサンの層に移ります（抽出）。"
-  },
-  {
-   "id": "Q047",
-   "videoId": "G_SiLnUk4ck",
-   "format": "3択",
-   "question": "電球の中にアルゴンを入れるのはなぜ？",
-   "choices": [
-    "ほかの物質と反応しにくく、フィラメントを守るため",
-    "光を明るくする色をつけるため",
-    "電気を通しやすくするため"
-   ],
-   "answer": "ほかの物質と反応しにくく、フィラメントを守るため",
-   "explanation": "アルゴンは貴ガスで反応しにくいので、高温のフィラメントが酸化されるのを防ぎます。"
   },
   {
    "id": "Q049",
@@ -7701,19 +7635,6 @@
    ],
    "answer": "約330℃",
    "explanation": "鉛の融点は約327℃で、金属としては低いほうです。銅は約1085℃、鉄は約1538℃です。"
-  },
-  {
-   "id": "Q126",
-   "videoId": "qvKoL_dISzk",
-   "format": "3択",
-   "question": "少量の水を入れて加熱した空き缶を、口を下にして冷水につけるとつぶれる。その理由は？",
-   "choices": [
-    "冷水の重さで外から押しつぶされるから",
-    "缶の中の水蒸気が水に戻り、中の圧力が下がるから",
-    "缶の金属が冷えて大きく縮むから"
-   ],
-   "answer": "缶の中の水蒸気が水に戻り、中の圧力が下がるから",
-   "explanation": "缶の中を満たしていた水蒸気が冷えて凝縮し、中の圧力が急に下がるので、外の大気圧に押しつぶされます。"
   },
   {
    "id": "Q128",
@@ -8588,6 +8509,19 @@
    "explanation": "黄鉄鉱の主成分は二硫化鉄FeS₂で、鉄と硫黄からなります。金色の光沢があり、金と見間違えられることがあります。"
   },
   {
+   "id": "Q204",
+   "videoId": "GSLNw5JNt_s",
+   "format": "3択",
+   "question": "温泉や火山のガスに含まれ、腐卵臭をもつ有毒な気体は？",
+   "choices": [
+    "硫化水素",
+    "二酸化炭素",
+    "一酸化炭素"
+   ],
+   "answer": "硫化水素",
+   "explanation": "硫化水素H₂Sは腐った卵のようなにおいの有毒な気体です。二酸化硫黄と反応すると 2H₂S + SO₂ → 3S + 2H₂O により硫黄が析出し、温泉地で黄色い硫黄が見られます。"
+  },
+  {
    "id": "Q206",
    "videoId": "rxp0Agf8iGI",
    "format": "3択",
@@ -8922,6 +8856,72 @@
    ],
    "answer": "温まった水は密度が小さくなるから",
    "explanation": "水は温まると膨張して密度が小さくなり、まわりの冷たい水より軽くなって上昇する。こうして水が循環し、全体に熱が伝わる（対流）。"
+  },
+  {
+   "id": "Q235",
+   "videoId": "c5nBEONNdkk",
+   "format": "3択",
+   "question": "容器の中の湿った空気を急にふくらませる（断熱膨張させる）と、中が白くくもって雲ができる。くもる理由は？",
+   "choices": [
+    "空気の温度が上がり、容器の中の水が蒸発して湯気になるから",
+    "空気の温度が下がり、水蒸気が凝縮して細かい水滴になるから",
+    "圧力が下がり、空気中の窒素や酸素が液体になるから"
+   ],
+   "answer": "空気の温度が下がり、水蒸気が凝縮して細かい水滴になるから",
+   "explanation": "断熱膨張では気体が外に仕事をするぶん温度が下がります。含みきれなくなった水蒸気が細かい水滴になり、雲のように見えます。"
+  },
+  {
+   "id": "Q236",
+   "videoId": "z8aduikqW2w",
+   "format": "3択",
+   "question": "金属を濃硝酸に入れると、溶けずに「不動態」になることがある。不動態とはどんな状態？",
+   "choices": [
+    "金属の表面に水素の泡がつき、酸と触れなくなった状態",
+    "金属が濃硝酸を吸い込んで、表面が固くなった状態",
+    "金属の表面にち密な酸化物の膜ができ、内部が反応しなくなった状態"
+   ],
+   "answer": "金属の表面にち密な酸化物の膜ができ、内部が反応しなくなった状態",
+   "explanation": "鉄・ニッケル・アルミニウムなどは、濃硝酸で表面に緻密な酸化被膜ができ、それ以上溶けなくなります。"
+  },
+  {
+   "id": "Q237",
+   "videoId": "XGllQO8t8no",
+   "format": "4択",
+   "question": "放電した鉛蓄電池を充電すると、正極の表面にできていた硫酸鉛(II)は何に戻る？",
+   "choices": [
+    "鉛",
+    "酸化鉛(IV)",
+    "酸化鉛(II)",
+    "硫酸鉛(II)のまま変わらない"
+   ],
+   "answer": "酸化鉛(IV)",
+   "explanation": "充電では放電と逆向きの反応が起こり、正極はPbO₂、負極はPbに戻ります。電解液の硫酸の濃度も元に戻ります。"
+  },
+  {
+   "id": "Q238",
+   "videoId": "hfqS0zoyTf4",
+   "format": "○×",
+   "question": "ボルタ電池は、電流を流し続けても電圧がほとんど下がらずに保たれる。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "×",
+   "explanation": "流し始めるとすぐに電圧が下がります（分極）。正極で発生した水素が銅板に付着することなどが原因とされます。"
+  },
+  {
+   "id": "Q239",
+   "videoId": "eBHE_wL2rT4",
+   "format": "4択",
+   "question": "ルミノール反応で、ルミノールを酸化して光らせるために加える物質は？",
+   "choices": [
+    "硫酸",
+    "塩化ナトリウム",
+    "過酸化水素",
+    "グルコース"
+   ],
+   "answer": "過酸化水素",
+   "explanation": "塩基性の溶液中で過酸化水素がルミノールを酸化し、青白く光ります。血液中の成分などが触媒としてはたらきます。"
   }
  ],
  "synonyms": [],
@@ -8976,6 +8976,26 @@
   "炭素の同素体 Theoretical Chemistry Allotropes of Carbon Science Museum",
   "ペーパークロマトグラフィー paper chromatography",
   "熱運動 二酸化窒素の拡散 Theoretical Chemistry Thermal Movement Diffusion of Nitrogen Dioxide",
-  "ウィスキーの蒸留"
+  "ウィスキーの蒸留",
+  "CODの測定(実験操作編)",
+  "砂糖は灰でよく燃える",
+  "気体の溶解度と圧力",
+  "せっけんと合成洗剤と硬水",
+  "酢酸と無水酢酸",
+  "針金は氷をすり抜ける（復氷）",
+  "斜方硫黄の作成",
+  "水素の実験室的製法",
+  "水酸化ナトリウムの潮解性",
+  "ウィスキーは凍らない？",
+  "水蒸気を水上置換すると... When water vapor is replaced with water...",
+  "硝酸カリウムの再結晶 Recrystallization of potassium nitrate",
+  "炭酸カルシウム CaCO₃ の反応 Reaction of calcium carbonate CaCO₃",
+  "活性炭による脱色 Decolorization with activated carbon",
+  "硫黄Sの同素体 単斜硫黄 ゴム状硫黄 norganic chemistry, sulfur allotrope, monoclinic sulfur, rubbery sulfur",
+  "ダイラタンシー現象 dilatancy phenomenon",
+  "ボルタ電池・局部電池",
+  "ニトロベンゼンの合成",
+  "メスフラスコによる溶液の調製",
+  "アルカリ金属の反応 Li Na K Alkali metal reaction Li Na K"
  ]
 }

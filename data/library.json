@@ -1,9 +1,24 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22T20:53:06.790Z",
+ "generatedAt": "2026-12-23T20:53:01.158Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "38o4JqLgYNQ",
+   "title": "【字幕解説】減圧噴水",
+   "publishedAt": "2026-12-22T22:00:32.000Z",
+   "unlisted": false,
+   "durationSec": 44,
+   "type": "字幕解説",
+   "experiment": "減圧噴水",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
   {
    "id": "9n4skemWE0s",
    "title": "【字幕解説】凍結乾燥とドライフルーツ",
@@ -266,6 +281,21 @@
    "durationSec": 267,
    "type": "字幕解説",
    "experiment": "電気分解 種々の溶液",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "nhIhOTdTMxU",
+   "title": "【字幕解説】ロータリーエバポレーター",
+   "publishedAt": "2026-11-15T03:08:44.000Z",
+   "unlisted": false,
+   "durationSec": 244,
+   "type": "字幕解説",
+   "experiment": "ロータリーエバポレーター",
    "subject": "",
    "playlists": [
     "【字幕解説】化学　実験集"
@@ -1019,7 +1049,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "7sjjEd-FwnU"
+   ],
    "pair": []
   },
   {
@@ -1597,6 +1629,24 @@
    "pair": []
   },
   {
+   "id": "7sjjEd-FwnU",
+   "title": "【字幕解説】卵は乳化剤",
+   "publishedAt": "2026-05-23T03:00:11.000Z",
+   "unlisted": false,
+   "durationSec": 48,
+   "type": "字幕解説",
+   "experiment": "卵は乳化剤",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "PrQlDZNrgXQ",
+    "PrQlDZNrgXQ"
+   ],
+   "pair": []
+  },
+  {
    "id": "DBpWCOTtQ_k",
    "title": "【字幕解説】ダイラタンシー（レイノルズ現象）",
    "publishedAt": "2026-05-20T03:00:08.000Z",
@@ -2068,21 +2118,6 @@
    "pair": []
   },
   {
-   "id": "NQdzpxsD2yo",
-   "title": "【字幕解説】アンモニアの検出反応（濃塩酸とアンモニアの反応）",
-   "publishedAt": "2026-03-23T00:00:23.000Z",
-   "unlisted": false,
-   "durationSec": 35,
-   "type": "字幕解説",
-   "experiment": "アンモニアの検出反応（濃塩酸とアンモニアの反応）",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "Yj71w2hEcVs",
    "title": "【字幕解説】保冷剤の中身について",
    "publishedAt": "2026-03-08T03:00:38.000Z",
@@ -2195,21 +2230,6 @@
    "durationSec": 60,
    "type": "字幕解説",
    "experiment": "鉄板の腐食実験（エバンスの局部電池）",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "mID9aN3Ozsg",
-   "title": "【字幕解説】鉄くぎの腐食実験（局部電池）",
-   "publishedAt": "2026-02-19T11:03:59.000Z",
-   "unlisted": false,
-   "durationSec": 105,
-   "type": "字幕解説",
-   "experiment": "鉄くぎの腐食実験（局部電池）",
    "subject": "",
    "playlists": [
     "【字幕解説】化学　実験集"
@@ -2783,21 +2803,6 @@
     "RfuhoE0MUOo",
     "RfuhoE0MUOo"
    ],
-   "pair": []
-  },
-  {
-   "id": "ZIgP5oWRl8w",
-   "title": "【字幕解説】血液にオキシドールをかけると…",
-   "publishedAt": "2025-11-08T02:42:44.000Z",
-   "unlisted": false,
-   "durationSec": 29,
-   "type": "字幕解説",
-   "experiment": "血液にオキシドールをかけると…",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
    "pair": []
   },
   {
@@ -3780,16 +3785,16 @@
    "pair": []
   },
   {
-   "id": "vpJ4elo1HBA",
-   "title": "【字幕解説】実験室の甘い花火",
-   "publishedAt": "2025-06-01T02:40:16.000Z",
+   "id": "BON9okX0kmk",
+   "title": "山頂で炭酸水を開くと...",
+   "publishedAt": "2025-07-06T06:33:38.000Z",
    "unlisted": false,
-   "durationSec": 74,
-   "type": "字幕解説",
-   "experiment": "実験室の甘い花火",
+   "durationSec": 27,
+   "type": "ショート（推定）",
+   "experiment": "山頂で炭酸水を開くと...",
    "subject": "",
    "playlists": [
-    "【字幕解説】化学　実験集"
+    "【映像のみ】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -4170,6 +4175,21 @@
    "pair": []
   },
   {
+   "id": "siLrFvGmXlU",
+   "title": "【解説付き】ポップコーンはなぜ爆ぜる",
+   "publishedAt": "2025-01-11T09:01:01.000Z",
+   "unlisted": false,
+   "durationSec": 80,
+   "type": "ショート（推定）",
+   "experiment": "ポップコーンはなぜ爆ぜる",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "2ykqIs7xvj8",
    "title": "【映像のみ】減圧沸騰",
    "publishedAt": "2025-01-11T03:00:01.000Z",
@@ -4444,21 +4464,6 @@
    "pair": []
   },
   {
-   "id": "TZuYliIeH-Q",
-   "title": "【映像のみ】二酸化窒素の溶解性",
-   "publishedAt": "2024-12-24T09:00:35.000Z",
-   "unlisted": false,
-   "durationSec": 76,
-   "type": "映像のみ",
-   "experiment": "二酸化窒素の溶解性",
-   "subject": "",
-   "playlists": [
-    "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "TeL8AwFt6tE",
    "title": "【解説付き】華麗な過冷却　brilliant supercooling",
    "publishedAt": "2024-10-10T09:00:25.000Z",
@@ -4622,6 +4627,22 @@
    "experiment": "キップの装置 Kipp's apparatus.",
    "subject": "",
    "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "29fqSou0nAw",
+   "title": "(旧)中和滴定のながれ　→安全ピペッターの使い方まで含めた新版へは概要欄から",
+   "publishedAt": "2024-09-20T09:00:02.000Z",
+   "unlisted": false,
+   "durationSec": 274,
+   "type": "通常",
+   "experiment": "(旧)中和滴定のながれ →安全ピペッターの使い方まで含めた新版へは概要欄から",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集",
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
@@ -4817,21 +4838,6 @@
    "durationSec": 100,
    "type": "映像のみ",
    "experiment": "マキネッタによる抽出 Extraction by using a moka pot",
-   "subject": "",
-   "playlists": [
-    "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "XCJK_0E_GBo",
-   "title": "【映像のみ】チューブを抜かずに加熱をやめると...　Accident caused by leaving after heating in a closed container",
-   "publishedAt": "2024-09-09T09:00:25.000Z",
-   "unlisted": false,
-   "durationSec": 83,
-   "type": "映像のみ",
-   "experiment": "チューブを抜かずに加熱をやめると... Accident caused by leaving after heating in a closed container",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -5352,21 +5358,6 @@
    "pair": []
   },
   {
-   "id": "7eaRQghHxS0",
-   "title": "【映像のみ】塩素の製法　塩素と銅の反応　Danger of mixing (Cl₂) × Copper (Cu) reaction",
-   "publishedAt": "2024-03-07T09:00:05.000Z",
-   "unlisted": false,
-   "durationSec": 87,
-   "type": "映像のみ",
-   "experiment": "塩素の製法 塩素と銅の反応 Danger of mixing (Cl₂) × Copper (Cu) reaction",
-   "subject": "",
-   "playlists": [
-    "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "yv81SHoLwsk",
    "title": "無機化学　炭酸水素Na(重曹)の熱分解　Inorganic chemistry Thermal decomposition of sodium bicarbonate (baking soda)",
    "publishedAt": "2024-03-05T09:00:41.000Z",
@@ -5554,21 +5545,6 @@
    "durationSec": 358,
    "type": "映像のみ",
    "experiment": "熱運動 二酸化窒素の拡散 Theoretical Chemistry Thermal Movement Diffusion of Nitrogen Dioxide",
-   "subject": "",
-   "playlists": [
-    "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "K-J5MxAp5tY",
-   "title": "鉛蓄電池の限界　Limits of lead-acid batteries",
-   "publishedAt": "2024-02-02T09:00:20.000Z",
-   "unlisted": false,
-   "durationSec": 331,
-   "type": "通常",
-   "experiment": "鉛蓄電池の限界 Limits of lead-acid batteries",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -6151,12 +6127,12 @@
   {
    "id": "PLEZq2Zot5tJ0HwolQ52Iil2YLTSMH4XNN",
    "name": "【字幕解説】化学　実験集",
-   "videoCount": 110
+   "videoCount": 111
   },
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 288
+   "videoCount": 286
   }
  ],
  "toc": [
@@ -6379,19 +6355,6 @@
    "explanation": "まわりの圧力が下がると、低い温度でも蒸気圧が外圧に届くため、水は低温で沸騰します。"
   },
   {
-   "id": "Q004",
-   "videoId": "NQdzpxsD2yo",
-   "format": "3択",
-   "question": "濃塩酸とアンモニアを近づけたときに出る白煙の主成分は？",
-   "choices": [
-    "塩化アンモニウム",
-    "塩化ナトリウム",
-    "炭酸アンモニウム"
-   ],
-   "answer": "塩化アンモニウム",
-   "explanation": "NH3 + HCl → NH4Cl。生じた固体の微粒子が白煙に見えます。"
-  },
-  {
    "id": "Q005",
    "videoId": "XACcSTX-tUY",
    "format": "3択",
@@ -6571,19 +6534,6 @@
    "explanation": "氷は加圧で融けやすくなります。針金の下で融け、通過後に再び凍るのが復氷です。"
   },
   {
-   "id": "Q024",
-   "videoId": "ZIgP5oWRl8w",
-   "format": "3択",
-   "question": "血液にオキシドール（過酸化水素水）をかけると出る泡の正体は？",
-   "choices": [
-    "酸素",
-    "水素",
-    "二酸化炭素"
-   ],
-   "answer": "酸素",
-   "explanation": "血液中の酵素カタラーゼが過酸化水素を分解し、酸素が発生します。"
-  },
-  {
    "id": "Q025",
    "videoId": "BHwNgx5diQo",
    "format": "3択",
@@ -6595,6 +6545,19 @@
    ],
    "answer": "電解質（イオンを含む液体）",
    "explanation": "果汁には酸などのイオンが溶けていて、電解液の役割をします。"
+  },
+  {
+   "id": "Q026",
+   "videoId": "nhIhOTdTMxU",
+   "format": "3択",
+   "question": "ロータリーエバポレーターで容器の中を減圧するのはなぜ？",
+   "choices": [
+    "低い温度で溶媒を蒸発させるため",
+    "溶液を冷やして結晶をつくるため",
+    "空気を入れて混ぜるため"
+   ],
+   "answer": "低い温度で溶媒を蒸発させるため",
+   "explanation": "圧力を下げると沸点が下がるので、熱に弱い物質を壊さずに溶媒だけを取り除けます。"
   },
   {
    "id": "Q027",
@@ -6712,6 +6675,19 @@
    ],
    "answer": "触媒",
    "explanation": "灰に含まれる成分が触媒としてはたらき、砂糖が燃える反応を進めやすくします。"
+  },
+  {
+   "id": "Q039",
+   "videoId": "7sjjEd-FwnU",
+   "format": "3択",
+   "question": "マヨネーズで、卵黄が油と酢を混ぜ合わせている。このはたらきを何という？",
+   "choices": [
+    "乳化",
+    "中和",
+    "凝析"
+   ],
+   "answer": "乳化",
+   "explanation": "卵黄に含まれるレシチンなどが、本来混ざらない油と水を細かく分散させます。"
   },
   {
    "id": "Q040",
@@ -7740,20 +7716,6 @@
    "explanation": "酸素が届きにくい中心部で鉄が電子を出して溶け、酸素の多い周辺部で酸素がその電子を受け取ります（局部電池）。"
   },
   {
-   "id": "Q136",
-   "videoId": "mID9aN3Ozsg",
-   "format": "4択",
-   "question": "鉄くぎが腐食するとき、鉄はまずどうなる？",
-   "choices": [
-    "電子を受け取って陰イオンになる",
-    "水素を発生して気体になる",
-    "鉄(II)イオンになって溶け出す",
-    "そのまま酸化鉄(III)の粉になる"
-   ],
-   "answer": "鉄(II)イオンになって溶け出す",
-   "explanation": "鉄は電子を放出してFe²⁺となって溶け出します（酸化）。この電子を水中の酸素などが受け取ります。"
-  },
-  {
    "id": "Q138",
    "videoId": "Pr4ZkOIwWKg",
    "format": "○×",
@@ -7816,19 +7778,6 @@
    ],
    "answer": "下方置換",
    "explanation": "塩素は水に溶けやすく、空気より重いので下方置換で集めます。"
-  },
-  {
-   "id": "Q143",
-   "videoId": "7eaRQghHxS0",
-   "format": "3択",
-   "question": "熱した銅線を塩素の中に入れると、激しく反応する。このとき生じる物質は？",
-   "choices": [
-    "酸化銅(II)",
-    "硫酸銅(II)",
-    "塩化銅(II)"
-   ],
-   "answer": "塩化銅(II)",
-   "explanation": "Cu + Cl₂ → CuCl₂。塩素は強い酸化作用をもち、銅とも直接反応します。"
   },
   {
    "id": "Q144",
@@ -8996,6 +8945,16 @@
   "ボルタ電池・局部電池",
   "ニトロベンゼンの合成",
   "メスフラスコによる溶液の調製",
-  "アルカリ金属の反応 Li Na K Alkali metal reaction Li Na K"
+  "アルカリ金属の反応 Li Na K Alkali metal reaction Li Na K",
+  "電球の中のアルゴン",
+  "陽イオンの系統分析（解答編）",
+  "セッコウと焼きセッコウ",
+  "色の元素クロム",
+  "十酸化四リンの潮解性",
+  "チンダル現象",
+  "マシュマロを減圧すると…",
+  "ステアリン酸の単分子膜",
+  "ビスコースレーヨン",
+  "種々の溶液の電気分解"
  ]
 }

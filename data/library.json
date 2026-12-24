@@ -1,9 +1,26 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T20:53:01.158Z",
+ "generatedAt": "2026-12-24T20:53:01.725Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "brosq-XW1Eo",
+   "title": "【字幕解説】水を減圧すると...",
+   "publishedAt": "2026-12-23T22:00:18.000Z",
+   "unlisted": false,
+   "durationSec": 66,
+   "type": "字幕解説",
+   "experiment": "水を減圧すると...",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "00ha6ftp-6w"
+   ],
+   "pair": []
+  },
   {
    "id": "38o4JqLgYNQ",
    "title": "【字幕解説】減圧噴水",
@@ -61,7 +78,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "brosq-XW1Eo"
+   ],
    "pair": []
   },
   {
@@ -1098,9 +1117,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "jJUNz5Zidf8"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -1546,24 +1563,6 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
-   "pair": []
-  },
-  {
-   "id": "jJUNz5Zidf8",
-   "title": "【字幕解説】あと2本入れたい",
-   "publishedAt": "2026-06-03T09:12:44.000Z",
-   "unlisted": false,
-   "durationSec": 91,
-   "type": "字幕解説",
-   "experiment": "あと2本入れたい",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "BRhnR4EvbRQ",
-    "BRhnR4EvbRQ"
-   ],
    "pair": []
   },
   {
@@ -2223,21 +2222,6 @@
    "pair": []
   },
   {
-   "id": "ZTBvfTneF80",
-   "title": "【字幕解説】鉄板の腐食実験（エバンスの局部電池）",
-   "publishedAt": "2026-02-19T23:17:51.000Z",
-   "unlisted": false,
-   "durationSec": 60,
-   "type": "字幕解説",
-   "experiment": "鉄板の腐食実験（エバンスの局部電池）",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "VLdxXnZSTO8",
    "title": "【字幕激励】合格祈願（奇岩）",
    "publishedAt": "2026-01-16T08:00:40.000Z",
@@ -2521,9 +2505,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "2SsvaKSFZ-s"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -2785,24 +2767,6 @@
     "【字幕解説】化学　実験集"
    ],
    "variants": [],
-   "pair": []
-  },
-  {
-   "id": "2SsvaKSFZ-s",
-   "title": "【字幕解説】吸水性ポリマー",
-   "publishedAt": "2025-11-09T03:00:07.000Z",
-   "unlisted": false,
-   "durationSec": 69,
-   "type": "字幕解説",
-   "experiment": "吸水性ポリマー",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "RfuhoE0MUOo",
-    "RfuhoE0MUOo"
-   ],
    "pair": []
   },
   {
@@ -3092,21 +3056,6 @@
    "durationSec": 48,
    "type": "字幕解説",
    "experiment": "チューブが絡まると…",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "1hSY3V8qac0",
-   "title": "【字幕解説】無声放電によるオゾンの製法",
-   "publishedAt": "2025-10-12T23:24:46.000Z",
-   "unlisted": false,
-   "durationSec": 77,
-   "type": "字幕解説",
-   "experiment": "無声放電によるオゾンの製法",
    "subject": "",
    "playlists": [
     "【字幕解説】化学　実験集"
@@ -3800,6 +3749,21 @@
    "pair": []
   },
   {
+   "id": "w1r95kfjnwI",
+   "title": "【字幕解説】ヨードホルム反応　iodoform reaction",
+   "publishedAt": "2025-06-02T21:00:31.000Z",
+   "unlisted": false,
+   "durationSec": 78,
+   "type": "字幕解説",
+   "experiment": "ヨードホルム反応 iodoform reaction",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "GSLNw5JNt_s",
    "title": "温泉ガスの硫黄",
    "publishedAt": "2025-04-03T03:00:18.000Z",
@@ -4143,6 +4107,23 @@
    "pair": []
   },
   {
+   "id": "v9wwIlTlwCc",
+   "title": "【映像のみ】ポップコーンはなぜ爆ぜる",
+   "publishedAt": "2025-01-14T09:01:03.000Z",
+   "unlisted": false,
+   "durationSec": 80,
+   "type": "映像のみ",
+   "experiment": "ポップコーンはなぜ爆ぜる",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "siLrFvGmXlU"
+   ],
+   "pair": []
+  },
+  {
    "id": "uAaHbFV-qwU",
    "title": "【解説付き】駅弁が温まる仕組み(生石灰)",
    "publishedAt": "2025-01-13T03:00:44.000Z",
@@ -4186,7 +4167,9 @@
    "playlists": [
     "【字幕解説】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "v9wwIlTlwCc"
+   ],
    "pair": []
   },
   {
@@ -4618,6 +4601,22 @@
    "pair": []
   },
   {
+   "id": "1NFXZStPX7M",
+   "title": "【字幕解説】ガラス管を抜き忘れると… If you forget to remove the glass tube...",
+   "publishedAt": "2024-09-23T06:34:53.000Z",
+   "unlisted": false,
+   "durationSec": 37,
+   "type": "字幕解説",
+   "experiment": "ガラス管を抜き忘れると… If you forget to remove the glass tube...",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集",
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "UAXcRnceN7k",
    "title": "【映像のみ】キップの装置　Kipp's apparatus.",
    "publishedAt": "2024-09-21T09:00:25.000Z",
@@ -4831,13 +4830,13 @@
    "pair": []
   },
   {
-   "id": "_WoR_otQO7w",
-   "title": "【映像のみ】マキネッタによる抽出　Extraction by using a moka pot",
-   "publishedAt": "2024-09-09T09:00:28.000Z",
+   "id": "iyrhdoERK9c",
+   "title": "【映像のみ】サイフォンによる抽出　Extraction with coffee siphon",
+   "publishedAt": "2024-09-01T09:00:39.000Z",
    "unlisted": false,
-   "durationSec": 100,
+   "durationSec": 97,
    "type": "映像のみ",
-   "experiment": "マキネッタによる抽出 Extraction by using a moka pot",
+   "experiment": "サイフォンによる抽出 Extraction with coffee siphon",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -5074,12 +5073,12 @@
   },
   {
    "id": "WoO85RycQYI",
-   "title": "(閲覧注意)　ゴキブリ　vs　熱濃硫酸　(Caution when viewing) Cockroach vs hot concentrated sulfuric acid",
+   "title": "【映像のみ】ゴキブリを熱濃硫酸に入れると...",
    "publishedAt": "2024-05-02T09:00:33.000Z",
    "unlisted": false,
    "durationSec": 66,
-   "type": "ショート（推定）",
-   "experiment": "(閲覧注意) ゴキブリ vs 熱濃硫酸 (Caution when viewing) Cockroach vs hot concentrated sulfuric acid",
+   "type": "映像のみ",
+   "experiment": "ゴキブリを熱濃硫酸に入れると...",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -5350,6 +5349,21 @@
    "durationSec": 57,
    "type": "映像のみ",
    "experiment": "カルシウム セッコウと焼きセッコウ Inorganic Chemistry Calcium Gypsum and Burnt Gypsum",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "7eaRQghHxS0",
+   "title": "【映像のみ】塩素の製法　塩素と銅の反応　Danger of mixing (Cl₂) × Copper (Cu) reaction",
+   "publishedAt": "2024-03-07T09:00:05.000Z",
+   "unlisted": false,
+   "durationSec": 87,
+   "type": "映像のみ",
+   "experiment": "塩素の製法 塩素と銅の反応 Danger of mixing (Cl₂) × Copper (Cu) reaction",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -6127,12 +6141,12 @@
   {
    "id": "PLEZq2Zot5tJ0HwolQ52Iil2YLTSMH4XNN",
    "name": "【字幕解説】化学　実験集",
-   "videoCount": 111
+   "videoCount": 110
   },
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 286
+   "videoCount": 289
   }
  ],
  "toc": [
@@ -7703,19 +7717,6 @@
    "explanation": "エタノールが自分は酸化されながら過マンガン酸イオンに電子を与え、赤紫色の過マンガン酸イオンを還元します。"
   },
   {
-   "id": "Q135",
-   "videoId": "ZTBvfTneF80",
-   "format": "3択",
-   "question": "鉄板に食塩水を1滴たらして置いておくと、鉄がおもに溶け出す（さびる）のは液滴のどこ？",
-   "choices": [
-    "中心部",
-    "周辺部",
-    "液滴全体で同じ"
-   ],
-   "answer": "中心部",
-   "explanation": "酸素が届きにくい中心部で鉄が電子を出して溶け、酸素の多い周辺部で酸素がその電子を受け取ります（局部電池）。"
-  },
-  {
    "id": "Q138",
    "videoId": "Pr4ZkOIwWKg",
    "format": "○×",
@@ -7780,6 +7781,19 @@
    "explanation": "塩素は水に溶けやすく、空気より重いので下方置換で集めます。"
   },
   {
+   "id": "Q143",
+   "videoId": "7eaRQghHxS0",
+   "format": "3択",
+   "question": "熱した銅線を塩素の中に入れると、激しく反応する。このとき生じる物質は？",
+   "choices": [
+    "酸化銅(II)",
+    "硫酸銅(II)",
+    "塩化銅(II)"
+   ],
+   "answer": "塩化銅(II)",
+   "explanation": "Cu + Cl₂ → CuCl₂。塩素は強い酸化作用をもち、銅とも直接反応します。"
+  },
+  {
    "id": "Q144",
    "videoId": "TSDBoJHBH-o",
    "format": "4択",
@@ -7792,19 +7806,6 @@
    ],
    "answer": "水酸化ナトリウム",
    "explanation": "CH₃COONa + NaOH → CH₄ + Na₂CO₃。実際には水酸化ナトリウムを含むソーダ石灰を使うことが多いです。"
-  },
-  {
-   "id": "Q145",
-   "videoId": "1hSY3V8qac0",
-   "format": "3択",
-   "question": "無声放電によって酸素からつくられるオゾンは、酸素から見て何にあたる？",
-   "choices": [
-    "同位体",
-    "同素体",
-    "異性体"
-   ],
-   "answer": "同素体",
-   "explanation": "オゾン(O₃)と酸素(O₂)は、同じ元素からできた性質の異なる単体なので同素体です。"
   },
   {
    "id": "Q146",
@@ -8062,20 +8063,6 @@
    ],
    "answer": "お湯",
    "explanation": "温度が高いほど分子の熱運動が激しくなるので、拡散が速く進みます。"
-  },
-  {
-   "id": "Q169",
-   "videoId": "2SsvaKSFZ-s",
-   "format": "4択",
-   "question": "紙おむつに使われる吸水性ポリマーの主成分は？",
-   "choices": [
-    "ポリ塩化ビニル",
-    "ポリスチレン",
-    "ポリアクリル酸ナトリウム",
-    "ポリエチレンテレフタラート"
-   ],
-   "answer": "ポリアクリル酸ナトリウム",
-   "explanation": "網目状の高分子で、水を吸うとイオンどうしが反発して網目が広がり、多量の水を取り込みます。"
   },
   {
    "id": "Q170",
@@ -8484,6 +8471,19 @@
    "explanation": "フラスコ内の水蒸気が冷やされて水に戻ると、内部の圧力が下がります。圧力が低いと沸点も下がるので、冷やしたのに沸騰が起こります。"
   },
   {
+   "id": "Q207",
+   "videoId": "1NFXZStPX7M",
+   "format": "3択",
+   "question": "試験管で固体を加熱し、発生した気体をガラス管を通して水上置換で集める。加熱をやめる前に必ず行う操作は？",
+   "choices": [
+    "ガラス管を水槽の水から抜く",
+    "試験管の口を上に向ける",
+    "水槽に水を足す"
+   ],
+   "answer": "ガラス管を水槽の水から抜く",
+   "explanation": "ガラス管を水中に入れたまま火を消すと、試験管内の気体が冷えて圧力が下がり、水が逆流して熱い試験管が割れるおそれがあります。"
+  },
+  {
    "id": "Q208",
    "videoId": "FkEpGCIICIc",
    "format": "○×",
@@ -8650,19 +8650,6 @@
    ],
    "answer": "冷め始めのころ",
    "explanation": "冷める速さは周囲との温度差にほぼ比例する（ニュートンの冷却法則）。温度差が大きい冷め始めほど速く下がり、室温に近づくほどゆっくりになる。"
-  },
-  {
-   "id": "Q222",
-   "videoId": "_WoR_otQO7w",
-   "format": "3択",
-   "question": "マキネッタ（直火式エスプレッソ器）を加熱すると、下の容器の湯がコーヒー粉の層を通って上の容器へ押し上げられる。湯を押し上げているのは何？",
-   "choices": [
-    "コーヒー粉が湯を吸い上げる力",
-    "上の容器が冷えて生じる減圧",
-    "下の容器にたまった水蒸気の圧力"
-   ],
-   "answer": "下の容器にたまった水蒸気の圧力",
-   "explanation": "密閉された下の容器で水が加熱されると水蒸気がふえ、内部の圧力が高くなる。その圧力が湯をコーヒー粉の層へ押し上げる。"
   },
   {
    "id": "Q224",
@@ -8955,6 +8942,16 @@
   "マシュマロを減圧すると…",
   "ステアリン酸の単分子膜",
   "ビスコースレーヨン",
-  "種々の溶液の電気分解"
+  "種々の溶液の電気分解",
+  "リンの太陽",
+  "無機化学 銅と濃硝酸・希硝酸の反応 Reaction between copper and concentrated nitric acid/dilute nitric acid",
+  "陽イオンの系統分析（問題編）",
+  "標高3000mの沸点は…",
+  "一酸化炭素の還元性 When you place a matchstick on copper oxide...",
+  "ヨウ素の抽出と分液漏斗",
+  "マグネシウムMgと二酸化炭素の反応",
+  "ボルタ電池（フルーツ）",
+  "銅Cuに詳しくなろう",
+  "鉄板の腐食実験（エバンスの局部電池）"
  ]
 }

@@ -1,9 +1,26 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T20:53:01.725Z",
+ "generatedAt": "2026-12-25T20:53:00.896Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "vXYPeLBpEM8",
+   "title": "【映像のみ】断熱膨張で雲をつくる",
+   "publishedAt": "2026-12-24T22:00:36.000Z",
+   "unlisted": false,
+   "durationSec": 42,
+   "type": "映像のみ",
+   "experiment": "断熱膨張で雲をつくる",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "c5nBEONNdkk"
+   ],
+   "pair": []
+  },
   {
    "id": "brosq-XW1Eo",
    "title": "【字幕解説】水を減圧すると...",
@@ -63,7 +80,9 @@
    "playlists": [
     "【字幕解説】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "vXYPeLBpEM8"
+   ],
    "pair": []
   },
   {
@@ -161,7 +180,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "sEvoo4AWpAg"
+   ],
    "pair": []
   },
   {
@@ -305,6 +326,23 @@
     "【字幕解説】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "sEvoo4AWpAg",
+   "title": "【字幕解説】ルミノール反応",
+   "publishedAt": "2026-11-17T05:53:20.000Z",
+   "unlisted": false,
+   "durationSec": 129,
+   "type": "字幕解説",
+   "experiment": "ルミノール反応",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "eBHE_wL2rT4"
+   ],
    "pair": []
   },
   {
@@ -463,7 +501,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "33LxgiEmkaI"
+   ],
    "pair": []
   },
   {
@@ -543,6 +583,23 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "33LxgiEmkaI",
+   "title": "【字幕解説】クレヨンは燃える",
+   "publishedAt": "2026-10-06T03:00:01.000Z",
+   "unlisted": false,
+   "durationSec": 35,
+   "type": "字幕解説",
+   "experiment": "クレヨンは燃える",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "XXwH-ad09cM"
+   ],
    "pair": []
   },
   {
@@ -1775,6 +1832,21 @@
    "pair": []
   },
   {
+   "id": "Yfo7IJupXlM",
+   "title": "【字幕解説】大気圧で缶を潰す",
+   "publishedAt": "2026-05-09T03:00:39.000Z",
+   "unlisted": false,
+   "durationSec": 34,
+   "type": "字幕解説",
+   "experiment": "大気圧で缶を潰す",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "R9npCAJ_TnY",
    "title": "【字幕解説】鉄の燃焼速度",
    "publishedAt": "2026-05-05T03:00:26.000Z",
@@ -1876,7 +1948,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "Ny2K2_SQcvU"
+   ],
    "pair": []
   },
   {
@@ -2087,6 +2161,23 @@
    "pair": []
   },
   {
+   "id": "Ny2K2_SQcvU",
+   "title": "【字幕解説】試験管の口を下に下げる理由",
+   "publishedAt": "2026-03-25T23:30:20.000Z",
+   "unlisted": false,
+   "durationSec": 24,
+   "type": "字幕解説",
+   "experiment": "試験管の口を下に下げる理由",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "9fTGNhFVOjQ"
+   ],
+   "pair": []
+  },
+  {
    "id": "-6EDw1IKQkg",
    "title": "【映像のみ】鉄くぎの腐食（局部電池）",
    "publishedAt": "2026-03-25T00:00:00.000Z",
@@ -2097,21 +2188,6 @@
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "DeOQsqx66bE",
-   "title": "【字幕解説】キップの装置",
-   "publishedAt": "2026-03-24T00:00:13.000Z",
-   "unlisted": false,
-   "durationSec": 52,
-   "type": "字幕解説",
-   "experiment": "キップの装置",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -2219,6 +2295,21 @@
    "variants": [
     "aXFIHNcEEbc"
    ],
+   "pair": []
+  },
+  {
+   "id": "mID9aN3Ozsg",
+   "title": "【字幕解説】鉄くぎの腐食実験（局部電池）",
+   "publishedAt": "2026-02-19T11:03:59.000Z",
+   "unlisted": false,
+   "durationSec": 105,
+   "type": "字幕解説",
+   "experiment": "鉄くぎの腐食実験（局部電池）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -2330,7 +2421,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "-18qWRbTEnw"
+   ],
    "pair": []
   },
   {
@@ -2415,6 +2508,23 @@
    ],
    "variants": [
     "w2wunPUtOJg"
+   ],
+   "pair": []
+  },
+  {
+   "id": "-18qWRbTEnw",
+   "title": "【字幕解説】66ナイロンみたいなお菓子",
+   "publishedAt": "2025-12-24T00:02:03.000Z",
+   "unlisted": false,
+   "durationSec": 104,
+   "type": "字幕解説",
+   "experiment": "66ナイロンみたいなお菓子",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "dbZWzhWOf1o"
    ],
    "pair": []
   },
@@ -3049,13 +3159,13 @@
    "pair": []
   },
   {
-   "id": "V0ZGWGJM2eQ",
-   "title": "【字幕解説】チューブが絡まると…",
-   "publishedAt": "2025-10-14T03:00:37.000Z",
+   "id": "xbXAIQHEZIA",
+   "title": "【字幕解説】液体窒素に詳しくなろう",
+   "publishedAt": "2025-10-07T13:09:02.000Z",
    "unlisted": false,
-   "durationSec": 48,
+   "durationSec": 246,
    "type": "字幕解説",
-   "experiment": "チューブが絡まると…",
+   "experiment": "液体窒素に詳しくなろう",
    "subject": "",
    "playlists": [
     "【字幕解説】化学　実験集"
@@ -3190,7 +3300,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "EN189Lazk6c"
+   ],
    "pair": []
   },
   {
@@ -3651,6 +3763,23 @@
    ],
    "variants": [
     "NOkwKgg6sGU"
+   ],
+   "pair": []
+  },
+  {
+   "id": "EN189Lazk6c",
+   "title": "【字幕解説】羽根車・回転車付きクルックス管",
+   "publishedAt": "2025-08-03T09:00:14.000Z",
+   "unlisted": false,
+   "durationSec": 45,
+   "type": "字幕解説",
+   "experiment": "羽根車・回転車付きクルックス管",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "fVSRyd_0MuY"
    ],
    "pair": []
   },
@@ -4458,9 +4587,7 @@
    "playlists": [
     "【字幕解説】化学　実験集"
    ],
-   "variants": [
-    "pLp0CKwtHos"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -4566,23 +4693,6 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
-   "pair": []
-  },
-  {
-   "id": "pLp0CKwtHos",
-   "title": "【映像のみ】華麗な過冷却　brilliant supercooling",
-   "publishedAt": "2024-09-27T08:29:41.000Z",
-   "unlisted": false,
-   "durationSec": 111,
-   "type": "映像のみ",
-   "experiment": "華麗な過冷却 brilliant supercooling",
-   "subject": "",
-   "playlists": [
-    "【映像のみ】化学　実験集"
-   ],
-   "variants": [
-    "TeL8AwFt6tE"
-   ],
    "pair": []
   },
   {
@@ -4822,6 +4932,21 @@
    "durationSec": 72,
    "type": "映像のみ",
    "experiment": "水蒸気を水上置換すると... When water vapor is replaced with water...",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "CE_G_1nty5c",
+   "title": "【映像のみ】シーチキンランプ　　sea ​​chicken lamp",
+   "publishedAt": "2024-09-02T09:00:12.000Z",
+   "unlisted": false,
+   "durationSec": 94,
+   "type": "映像のみ",
+   "experiment": "シーチキンランプ sea ​​chicken lamp",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -6141,12 +6266,12 @@
   {
    "id": "PLEZq2Zot5tJ0HwolQ52Iil2YLTSMH4XNN",
    "name": "【字幕解説】化学　実験集",
-   "videoCount": 110
+   "videoCount": 116
   },
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 289
+   "videoCount": 290
   }
  ],
  "toc": [
@@ -6367,6 +6492,19 @@
    ],
    "answer": "下がる",
    "explanation": "まわりの圧力が下がると、低い温度でも蒸気圧が外圧に届くため、水は低温で沸騰します。"
+  },
+  {
+   "id": "Q002",
+   "videoId": "sEvoo4AWpAg",
+   "format": "3択",
+   "question": "ルミノール反応で見られる光の色は？",
+   "choices": [
+    "青白い光",
+    "赤い光",
+    "黄色い光"
+   ],
+   "answer": "青白い光",
+   "explanation": "ルミノールが酸化されるときに青白く発光します（化学発光）。"
   },
   {
    "id": "Q005",
@@ -6754,19 +6892,6 @@
    ],
    "answer": "中の空気の部屋（気室）が大きくなるから",
    "explanation": "時間がたつと殻の穴から水分が抜け、気室が大きくなって卵全体の密度が小さくなります。"
-  },
-  {
-   "id": "Q044",
-   "videoId": "DeOQsqx66bE",
-   "format": "3択",
-   "question": "キップの装置の特徴として正しいものは？",
-   "choices": [
-    "コックの開け閉めで、気体の発生を始めたり止めたりできる",
-    "加熱しないと気体が発生しない",
-    "液体どうしを反応させるための装置"
-   ],
-   "answer": "コックの開け閉めで、気体の発生を始めたり止めたりできる",
-   "explanation": "コックを閉めると気体の圧力で液が押し下げられ、固体と液が離れて反応が止まります。"
   },
   {
    "id": "Q046",
@@ -7717,6 +7842,20 @@
    "explanation": "エタノールが自分は酸化されながら過マンガン酸イオンに電子を与え、赤紫色の過マンガン酸イオンを還元します。"
   },
   {
+   "id": "Q136",
+   "videoId": "mID9aN3Ozsg",
+   "format": "4択",
+   "question": "鉄くぎが腐食するとき、鉄はまずどうなる？",
+   "choices": [
+    "電子を受け取って陰イオンになる",
+    "水素を発生して気体になる",
+    "鉄(II)イオンになって溶け出す",
+    "そのまま酸化鉄(III)の粉になる"
+   ],
+   "answer": "鉄(II)イオンになって溶け出す",
+   "explanation": "鉄は電子を放出してFe²⁺となって溶け出します（酸化）。この電子を水中の酸素などが受け取ります。"
+  },
+  {
    "id": "Q138",
    "videoId": "Pr4ZkOIwWKg",
    "format": "○×",
@@ -8129,6 +8268,20 @@
    ],
    "answer": "メタン",
    "explanation": "都市ガスはメタンが主成分の天然ガスです。プロパンはLPガス（プロパンガス）の主成分です。"
+  },
+  {
+   "id": "Q177",
+   "videoId": "xbXAIQHEZIA",
+   "format": "4択",
+   "question": "液体窒素の沸点に最も近い温度は？",
+   "choices": [
+    "約−78℃",
+    "約−196℃",
+    "約−273℃",
+    "約−50℃"
+   ],
+   "answer": "約−196℃",
+   "explanation": "窒素の沸点は約−196℃です。−78℃はドライアイスの昇華点、−273℃は絶対零度に近い温度です。"
   },
   {
    "id": "Q178",
@@ -8952,6 +9105,16 @@
   "マグネシウムMgと二酸化炭素の反応",
   "ボルタ電池（フルーツ）",
   "銅Cuに詳しくなろう",
-  "鉄板の腐食実験（エバンスの局部電池）"
+  "鉄板の腐食実験（エバンスの局部電池）",
+  "無機化学 アンモニアの製法 アンモニア噴水 Inorganic chemistry Ammonia production method Ammonia fountain",
+  "セルロイドとプラスチック Celluloid and plastic",
+  "色の元素クロムCr",
+  "硫黄の青い炎",
+  "濃硫酸に水を加えると…",
+  "極性溶媒（水）と無極性物質（油）は混ざらない Polar solvents (water) and nonpolar substances (oil) do not mix.",
+  "幾何学の結晶 方解石",
+  "二酸化窒素の水溶性",
+  "マグネシウムMgと熱水の反応",
+  "アルコールの燃焼 Alcohol Combustion"
  ]
 }

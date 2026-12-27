@@ -1,9 +1,26 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T20:53:00.534Z",
+ "generatedAt": "2026-12-27T20:53:02.021Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "Z4lRfeuHk78",
+   "title": "【字幕解説】濃硫酸が手につくと...",
+   "publishedAt": "2026-12-26T22:56:27.000Z",
+   "unlisted": false,
+   "durationSec": 91,
+   "type": "字幕解説",
+   "experiment": "濃硫酸が手につくと...",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "Z3z_SXJEFaM"
+   ],
+   "pair": []
+  },
   {
    "id": "Z3z_SXJEFaM",
    "title": "【映像のみ】濃硫酸が手につくと...",
@@ -16,7 +33,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "Z4lRfeuHk78"
+   ],
    "pair": []
   },
   {
@@ -746,7 +765,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "oqB9eR67L5Q"
+   ],
    "pair": []
   },
   {
@@ -943,6 +964,24 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "oqB9eR67L5Q",
+   "title": "【字幕解説】メスフラスコによる溶液の調製",
+   "publishedAt": "2026-07-26T23:52:16.000Z",
+   "unlisted": false,
+   "durationSec": 77,
+   "type": "字幕解説",
+   "experiment": "メスフラスコによる溶液の調製",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "3G8bBINPvLE",
+    "3G8bBINPvLE"
+   ],
    "pair": []
   },
   {
@@ -1824,6 +1863,21 @@
    "pair": []
   },
   {
+   "id": "-7S2mHdzRsU",
+   "title": "【字幕解説】墨汁の保護コロイド",
+   "publishedAt": "2026-05-22T03:00:00.000Z",
+   "unlisted": false,
+   "durationSec": 44,
+   "type": "字幕解説",
+   "experiment": "墨汁の保護コロイド",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "DBpWCOTtQ_k",
    "title": "【字幕解説】ダイラタンシー（レイノルズ現象）",
    "publishedAt": "2026-05-20T03:00:08.000Z",
@@ -2073,9 +2127,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "Ny2K2_SQcvU"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -2282,23 +2334,6 @@
    "pair": []
   },
   {
-   "id": "Ny2K2_SQcvU",
-   "title": "【字幕解説】試験管の口を下に下げる理由",
-   "publishedAt": "2026-03-25T23:30:20.000Z",
-   "unlisted": false,
-   "durationSec": 24,
-   "type": "字幕解説",
-   "experiment": "試験管の口を下に下げる理由",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "9fTGNhFVOjQ"
-   ],
-   "pair": []
-  },
-  {
    "id": "-6EDw1IKQkg",
    "title": "【映像のみ】鉄くぎの腐食（局部電池）",
    "publishedAt": "2026-03-25T00:00:00.000Z",
@@ -2416,6 +2451,21 @@
    "variants": [
     "aXFIHNcEEbc"
    ],
+   "pair": []
+  },
+  {
+   "id": "ZTBvfTneF80",
+   "title": "【字幕解説】鉄板の腐食実験（エバンスの局部電池）",
+   "publishedAt": "2026-02-19T23:17:51.000Z",
+   "unlisted": false,
+   "durationSec": 60,
+   "type": "字幕解説",
+   "experiment": "鉄板の腐食実験（エバンスの局部電池）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -2990,21 +3040,6 @@
    "pair": []
   },
   {
-   "id": "9y2ct-xKbSU",
-   "title": "【切り抜き】塩酸で銀や鉛の白色沈殿",
-   "publishedAt": "2025-11-11T09:49:58.000Z",
-   "unlisted": false,
-   "durationSec": 143,
-   "type": "切り抜き",
-   "experiment": "塩酸で銀や鉛の白色沈殿",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "y2AlYr9jNHQ",
    "title": "【映像のみ】液体窒素の反応集",
    "publishedAt": "2025-11-06T03:01:13.000Z",
@@ -3015,6 +3050,21 @@
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "CTj4FqCZqBc",
+   "title": "【字幕解説】ユリア樹脂(尿素樹脂)",
+   "publishedAt": "2025-11-02T10:11:50.000Z",
+   "unlisted": false,
+   "durationSec": 86,
+   "type": "字幕解説",
+   "experiment": "ユリア樹脂(尿素樹脂)",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -3126,9 +3176,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "klaKw-cUdQ0"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -3254,21 +3302,6 @@
    "pair": []
   },
   {
-   "id": "RZQbfBPWo8A",
-   "title": "【字幕解説】二酸化窒素の製法　ルシャトリエの原理",
-   "publishedAt": "2025-10-16T03:00:33.000Z",
-   "unlisted": false,
-   "durationSec": 65,
-   "type": "字幕解説",
-   "experiment": "二酸化窒素の製法 ルシャトリエの原理",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "xbXAIQHEZIA",
    "title": "【字幕解説】液体窒素に詳しくなろう",
    "publishedAt": "2025-10-07T13:09:02.000Z",
@@ -3381,21 +3414,18 @@
    "pair": []
   },
   {
-   "id": "klaKw-cUdQ0",
-   "title": "【字幕解説】ニトロベンゼンの合成",
-   "publishedAt": "2025-09-24T03:00:59.000Z",
+   "id": "qk6pyjGunrk",
+   "title": "【映像のみ】酢酸は燃える",
+   "publishedAt": "2025-09-15T10:39:13.000Z",
    "unlisted": false,
-   "durationSec": 101,
-   "type": "字幕解説",
-   "experiment": "ニトロベンゼンの合成",
+   "durationSec": 116,
+   "type": "映像のみ",
+   "experiment": "酢酸は燃える",
    "subject": "",
    "playlists": [
-    "【字幕解説】化学　実験集"
+    "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "5SM2BO1xWk4",
-    "5SM2BO1xWk4"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -4779,6 +4809,23 @@
    "pair": []
   },
   {
+   "id": "jyUIhHPO3eU",
+   "title": "【解説付き】酸化銅の温度による違い　Differences depending on temperature of copper oxide",
+   "publishedAt": "2024-09-25T09:00:46.000Z",
+   "unlisted": false,
+   "durationSec": 56,
+   "type": "ショート（推定）",
+   "experiment": "酸化銅の温度による違い Differences depending on temperature of copper oxide",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "8iVWAX78b5s"
+   ],
+   "pair": []
+  },
+  {
    "id": "8iVWAX78b5s",
    "title": "【映像のみ】酸化銅の温度による違い　Differences depending on temperature of copper oxide",
    "publishedAt": "2024-09-24T09:00:07.000Z",
@@ -4790,7 +4837,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "jyUIhHPO3eU"
+   ],
    "pair": []
   },
   {
@@ -5016,6 +5065,21 @@
    "durationSec": 49,
    "type": "映像のみ",
    "experiment": "先に消えるのは... When you seal a tall candle and a low candle, which one goes out first?",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "6IneF2N88go",
+   "title": "せっけんの合成【前編】　Soap synthesis【First part】",
+   "publishedAt": "2024-09-06T09:00:11.000Z",
+   "unlisted": false,
+   "durationSec": 106,
+   "type": "ショート（推定）",
+   "experiment": "せっけんの合成 Soap synthesis",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -5761,6 +5825,21 @@
    "pair": []
   },
   {
+   "id": "ABDJtmlpw_U",
+   "title": "天然ゴム　natural rubber",
+   "publishedAt": "2024-01-26T09:00:11.000Z",
+   "unlisted": false,
+   "durationSec": 18,
+   "type": "ショート（推定）",
+   "experiment": "天然ゴム natural rubber",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "MzKg2u9Te94",
    "title": "【映像のみ】マグネシウムと熱水の反応　Reaction of Magnesium and Hydrothermal Water",
    "publishedAt": "2024-01-23T09:00:12.000Z",
@@ -6350,12 +6429,12 @@
   {
    "id": "PLEZq2Zot5tJ0HwolQ52Iil2YLTSMH4XNN",
    "name": "【字幕解説】化学　実験集",
-   "videoCount": 119
+   "videoCount": 121
   },
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 292
+   "videoCount": 295
   }
  ],
  "toc": [
@@ -6589,19 +6668,6 @@
    ],
    "answer": "青白い光",
    "explanation": "ルミノールが酸化されるときに青白く発光します（化学発光）。"
-  },
-  {
-   "id": "Q008",
-   "videoId": "RZQbfBPWo8A",
-   "format": "3択",
-   "question": "二酸化窒素（赤褐色）と四酸化二窒素（無色）の平衡混合気体を冷やすと、色はどうなる？",
-   "choices": [
-    "薄くなる",
-    "濃くなる",
-    "変わらない"
-   ],
-   "answer": "薄くなる",
-   "explanation": "2NO2 ⇄ N2O4 は右向きが発熱反応。冷やすと右に移動し、赤褐色のNO2が減ります。"
   },
   {
    "id": "Q009",
@@ -7069,19 +7135,6 @@
    "explanation": "うすい酸とうすい塩基に順につけて、薄皮の成分を分解して溶かします。"
   },
   {
-   "id": "Q056",
-   "videoId": "klaKw-cUdQ0",
-   "format": "3択",
-   "question": "ベンゼンからニトロベンゼンをつくるときに使う酸の組み合わせは？",
-   "choices": [
-    "濃硝酸と濃硫酸",
-    "濃塩酸と濃硫酸",
-    "酢酸と塩酸"
-   ],
-   "answer": "濃硝酸と濃硫酸",
-   "explanation": "濃硝酸と濃硫酸の混合物（混酸）を使ってニトロ化します。"
-  },
-  {
    "id": "Q057",
    "videoId": "UI0IXYUiw68",
    "format": "4択",
@@ -7133,19 +7186,6 @@
    ],
    "answer": "タンパク質を分解する酵素を含むから",
    "explanation": "パイナップルの酵素（ブロメライン）がタンパク質のゼラチンを分解します。加熱した缶詰なら酵素がはたらかず固まります。"
-  },
-  {
-   "id": "Q062",
-   "videoId": "9y2ct-xKbSU",
-   "format": "3択",
-   "question": "塩酸を加えると白色沈殿ができ、その沈殿が熱湯に溶けるのはどちら？",
-   "choices": [
-    "塩化鉛(II)",
-    "塩化銀",
-    "どちらも溶けない"
-   ],
-   "answer": "塩化鉛(II)",
-   "explanation": "塩化鉛(II)は熱湯に溶けますが、塩化銀は溶けません。陽イオンの分離に使われる性質です。"
   },
   {
    "id": "Q063",
@@ -7264,6 +7304,19 @@
    "explanation": "マッチ棒が燃えてできる一酸化炭素や炭素が酸化銅(II)を還元し、赤褐色の銅になります。"
   },
   {
+   "id": "Q074",
+   "videoId": "jyUIhHPO3eU",
+   "format": "3択",
+   "question": "黒色の酸化銅(II)を1000℃以上の高温で加熱すると、何色の酸化銅(I)に変わる？",
+   "choices": [
+    "赤色",
+    "青色",
+    "白色"
+   ],
+   "answer": "赤色",
+   "explanation": "高温では酸化銅(II)CuOが酸素を失い、赤色の酸化銅(I)Cu₂Oに変わります。"
+  },
+  {
    "id": "Q076",
    "videoId": "72wVrzLgszU",
    "format": "3択",
@@ -7275,6 +7328,19 @@
    ],
    "answer": "ろ過が速く、結晶の水分をよく切れる",
    "explanation": "下から吸引して圧力差をつけるので、ふつうのろ過より速く、結晶もよく乾きます。"
+  },
+  {
+   "id": "Q077",
+   "videoId": "6IneF2N88go",
+   "format": "3択",
+   "question": "油脂に水酸化ナトリウムを加えて加熱し、せっけんをつくる反応を何という？",
+   "choices": [
+    "けん化",
+    "中和",
+    "エステル化"
+   ],
+   "answer": "けん化",
+   "explanation": "油脂（エステル）が塩基で分解されて、せっけん（脂肪酸のナトリウム塩）とグリセリンができます。"
   },
   {
    "id": "Q078",
@@ -7952,6 +8018,19 @@
    "explanation": "エタノールが自分は酸化されながら過マンガン酸イオンに電子を与え、赤紫色の過マンガン酸イオンを還元します。"
   },
   {
+   "id": "Q135",
+   "videoId": "ZTBvfTneF80",
+   "format": "3択",
+   "question": "鉄板に食塩水を1滴たらして置いておくと、鉄がおもに溶け出す（さびる）のは液滴のどこ？",
+   "choices": [
+    "中心部",
+    "周辺部",
+    "液滴全体で同じ"
+   ],
+   "answer": "中心部",
+   "explanation": "酸素が届きにくい中心部で鉄が電子を出して溶け、酸素の多い周辺部で酸素がその電子を受け取ります（局部電池）。"
+  },
+  {
    "id": "Q136",
    "videoId": "mID9aN3Ozsg",
    "format": "4択",
@@ -8081,6 +8160,19 @@
    ],
    "answer": "キサントプロテイン反応",
    "explanation": "ベンゼン環をもつアミノ酸がニトロ化されて黄色になります。さらにアンモニア水を加えると橙黄色になります。"
+  },
+  {
+   "id": "Q150",
+   "videoId": "CTj4FqCZqBc",
+   "format": "3択",
+   "question": "ユリア樹脂（尿素樹脂）の原料の組み合わせは？",
+   "choices": [
+    "フェノールとホルムアルデヒド",
+    "メラミンとホルムアルデヒド",
+    "尿素とホルムアルデヒド"
+   ],
+   "answer": "尿素とホルムアルデヒド",
+   "explanation": "尿素とホルムアルデヒドが付加縮合してできる熱硬化性樹脂です。フェノールが原料ならフェノール樹脂になります。"
   },
   {
    "id": "Q151",
@@ -8273,6 +8365,19 @@
    ],
    "answer": "まぶしい白い光を出して燃える",
    "explanation": "マグネシウムは激しく燃えてまぶしい白い光を出し、白い酸化マグネシウムになります。"
+  },
+  {
+   "id": "Q174",
+   "videoId": "qk6pyjGunrk",
+   "format": "3択",
+   "question": "酢酸が完全燃焼したときに生じる物質は？",
+   "choices": [
+    "一酸化炭素と水素",
+    "炭素と水",
+    "二酸化炭素と水"
+   ],
+   "answer": "二酸化炭素と水",
+   "explanation": "CH₃COOH + 2O₂ → 2CO₂ + 2H₂O。炭素・水素・酸素からなる有機物は、完全燃焼すると二酸化炭素と水になります。"
   },
   {
    "id": "Q175",
@@ -9159,6 +9264,16 @@
   "観る沸点上昇",
   "缶詰みかんの作り方",
   "塩酸で銀や鉛の白色沈殿",
-  "バイルシュタイン試験"
+  "バイルシュタイン試験",
+  "66円電池",
+  "アンモニアの実験室的製法",
+  "水は冷やすと沸騰する",
+  "混ぜるな危険を可視化する",
+  "ゾル(豆乳)とゲル(豆腐)",
+  "憧れの黄鉄鉱",
+  "定性分析 蒸発乾固",
+  "コーラに牛乳を加えると…",
+  "ハイターによるコーラの脱色（次亜塩素酸イオンの漂白作用）",
+  "鉄くぎの腐食実験（局部電池）"
  ]
 }

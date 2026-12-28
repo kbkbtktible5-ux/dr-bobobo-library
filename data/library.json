@@ -1,9 +1,39 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T20:53:02.021Z",
+ "generatedAt": "2026-12-28T20:53:00.683Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "0Kez1KNnAWM",
+   "title": "【映像のみ】凍結乾燥でドライフルーツを",
+   "publishedAt": "2026-12-28T03:00:37.000Z",
+   "unlisted": false,
+   "durationSec": 94,
+   "type": "映像のみ",
+   "experiment": "凍結乾燥でドライフルーツを",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "4WcrLu1EPlc",
+   "title": "【映像のみ】濃硝酸が手につくと…",
+   "publishedAt": "2026-12-27T21:53:43.000Z",
+   "unlisted": false,
+   "durationSec": 107,
+   "type": "映像のみ",
+   "experiment": "濃硝酸が手につくと…",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
   {
    "id": "Z4lRfeuHk78",
    "title": "【字幕解説】濃硫酸が手につくと...",
@@ -619,6 +649,21 @@
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "qpxOYVpGqGQ",
+   "title": "【字幕解説】浸透圧の測定",
+   "publishedAt": "2026-10-14T14:39:31.000Z",
+   "unlisted": false,
+   "durationSec": 82,
+   "type": "字幕解説",
+   "experiment": "浸透圧の測定",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -1287,7 +1332,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "E5pJ-HCV1_g"
+   ],
    "pair": []
   },
   {
@@ -1781,6 +1828,23 @@
    "pair": []
   },
   {
+   "id": "MSjErHesLUI",
+   "title": "【映像のみ】墨汁の保護コロイド",
+   "publishedAt": "2026-05-30T03:00:03.000Z",
+   "unlisted": false,
+   "durationSec": 44,
+   "type": "映像のみ",
+   "experiment": "墨汁の保護コロイド",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "-7S2mHdzRsU"
+   ],
+   "pair": []
+  },
+  {
    "id": "aidMqoMaEdY",
    "title": "【映像のみ】シーチキンランプ",
    "publishedAt": "2026-05-29T03:00:02.000Z",
@@ -1874,7 +1938,9 @@
    "playlists": [
     "【字幕解説】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "MSjErHesLUI"
+   ],
    "pair": []
   },
   {
@@ -2097,7 +2163,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "l0Olx1RvyWw"
+   ],
    "pair": []
   },
   {
@@ -2301,6 +2369,23 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "l0Olx1RvyWw",
+   "title": "【字幕解説】ごま油の抽出",
+   "publishedAt": "2026-03-27T23:52:43.000Z",
+   "unlisted": false,
+   "durationSec": 143,
+   "type": "字幕解説",
+   "experiment": "ごま油の抽出",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "vFKMRt_Vboo"
+   ],
    "pair": []
   },
   {
@@ -3055,6 +3140,26 @@
    "pair": []
   },
   {
+   "id": "E5pJ-HCV1_g",
+   "title": "【字幕付き】陽イオンの系統分析（問題編）",
+   "publishedAt": "2025-11-03T00:47:49.000Z",
+   "unlisted": false,
+   "durationSec": 189,
+   "type": "通常",
+   "experiment": "陽イオンの系統分析（問題編）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "nymjoOJqNnM",
+    "nymjoOJqNnM",
+    "nymjoOJqNnM",
+    "nymjoOJqNnM"
+   ],
+   "pair": []
+  },
+  {
    "id": "CTj4FqCZqBc",
    "title": "【字幕解説】ユリア樹脂(尿素樹脂)",
    "publishedAt": "2025-11-02T10:11:50.000Z",
@@ -3299,6 +3404,21 @@
    "variants": [
     "XAyV_LfHyNQ"
    ],
+   "pair": []
+  },
+  {
+   "id": "F6jzkpKxIUU",
+   "title": "【字幕解説】ウィスキーは凍らない？",
+   "publishedAt": "2025-10-11T06:20:46.000Z",
+   "unlisted": false,
+   "durationSec": 65,
+   "type": "字幕解説",
+   "experiment": "ウィスキーは凍らない？",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -3594,21 +3714,6 @@
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "DIVKgGWEY34",
-   "title": "【字幕解説】牛乳(コロイド)からチーズをつくる",
-   "publishedAt": "2025-08-26T03:00:13.000Z",
-   "unlisted": false,
-   "durationSec": 134,
-   "type": "字幕解説",
-   "experiment": "牛乳(コロイド)からチーズをつくる",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -3915,21 +4020,6 @@
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "sM9fr2OEiVc",
-   "title": "【字幕解説】直線型クルックス管",
-   "publishedAt": "2025-08-04T09:01:18.000Z",
-   "unlisted": false,
-   "durationSec": 39,
-   "type": "字幕解説",
-   "experiment": "直線型クルックス管",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -4311,6 +4401,21 @@
     "wiIc_i8J9Xw",
     "wiIc_i8J9Xw"
    ],
+   "pair": []
+  },
+  {
+   "id": "1CdWtaK2XUk",
+   "title": "【字幕解説】黄鉄鉱に詳しくなろう",
+   "publishedAt": "2025-03-09T00:31:03.000Z",
+   "unlisted": false,
+   "durationSec": 154,
+   "type": "字幕解説",
+   "experiment": "黄鉄鉱に詳しくなろう",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -4794,6 +4899,21 @@
    "pair": []
   },
   {
+   "id": "e4wB4w4gN78",
+   "title": "原子の発光スペクトル　#国立科学博物館",
+   "publishedAt": "2024-09-28T04:04:28.000Z",
+   "unlisted": false,
+   "durationSec": 19,
+   "type": "ショート（推定）",
+   "experiment": "原子の発光スペクトル",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "zLWeSx-jvtM",
    "title": "【映像のみ】硫酸をつくる　Synthesize sulfuric acid from sulfur",
    "publishedAt": "2024-09-26T09:00:55.000Z",
@@ -5065,6 +5185,21 @@
    "durationSec": 49,
    "type": "映像のみ",
    "experiment": "先に消えるのは... When you seal a tall candle and a low candle, which one goes out first?",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "4vCdvo9CS54",
+   "title": "【映像のみ】チューブが絡まると…　Dangerous experimental operations (if the tube gets tangled...)",
+   "publishedAt": "2024-09-07T01:27:16.000Z",
+   "unlisted": false,
+   "durationSec": 48,
+   "type": "映像のみ",
+   "experiment": "チューブが絡まると… Dangerous experimental operations (if the tube gets tangled...)",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -5825,6 +5960,21 @@
    "pair": []
   },
   {
+   "id": "AMYlUTG-bCY",
+   "title": "ダイラタンシー現象　dilatancy phenomenon",
+   "publishedAt": "2024-01-27T09:00:07.000Z",
+   "unlisted": false,
+   "durationSec": 46,
+   "type": "ショート（推定）",
+   "experiment": "ダイラタンシー現象 dilatancy phenomenon",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "ABDJtmlpw_U",
    "title": "天然ゴム　natural rubber",
    "publishedAt": "2024-01-26T09:00:11.000Z",
@@ -5937,21 +6087,6 @@
    "durationSec": 85,
    "type": "ショート（推定）",
    "experiment": "気体の圧力 Theoretical chemistry gas pressure",
-   "subject": "",
-   "playlists": [
-    "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "ZA3_LFGbUCA",
-   "title": "氷と油の関係　Relationship between ice and oil",
-   "publishedAt": "2024-01-09T09:00:20.000Z",
-   "unlisted": false,
-   "durationSec": 63,
-   "type": "ショート（推定）",
-   "experiment": "氷と油の関係 Relationship between ice and oil",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -6429,12 +6564,12 @@
   {
    "id": "PLEZq2Zot5tJ0HwolQ52Iil2YLTSMH4XNN",
    "name": "【字幕解説】化学　実験集",
-   "videoCount": 121
+   "videoCount": 124
   },
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 295
+   "videoCount": 300
   }
  ],
  "toc": [
@@ -7122,6 +7257,19 @@
    "explanation": "はじめは青白色の水酸化銅(II)が沈殿し、さらに加えるとテトラアンミン銅(II)イオンができて深青色になります。"
   },
   {
+   "id": "Q052",
+   "videoId": "F6jzkpKxIUU",
+   "format": "3択",
+   "question": "ウイスキーが家庭の冷凍庫で凍りにくいのはなぜ？",
+   "choices": [
+    "エタノールが溶けていて凝固点が下がっているから",
+    "冷凍庫の温度が高いから",
+    "糖分が多いから"
+   ],
+   "answer": "エタノールが溶けていて凝固点が下がっているから",
+   "explanation": "水にエタノールが溶けていると凝固点が大きく下がり、家庭の冷凍庫では凍りにくくなります。"
+  },
+  {
    "id": "Q055",
    "videoId": "jLMzfbN7Thc",
    "format": "3択",
@@ -7147,19 +7295,6 @@
    ],
    "answer": "ビュレット",
    "explanation": "ビュレットの目盛りで、滴下した体積を正確に読み取ります。"
-  },
-  {
-   "id": "Q058",
-   "videoId": "DIVKgGWEY34",
-   "format": "3択",
-   "question": "牛乳に酸を加えると固まってくる。主に固まっているのはどの成分？",
-   "choices": [
-    "タンパク質（カゼイン）",
-    "脂肪",
-    "乳糖"
-   ],
-   "answer": "タンパク質（カゼイン）",
-   "explanation": "酸でカゼインが集まって沈殿します。これを利用してチーズがつくられます。"
   },
   {
    "id": "Q060",
@@ -7317,6 +7452,19 @@
    "explanation": "高温では酸化銅(II)CuOが酸素を失い、赤色の酸化銅(I)Cu₂Oに変わります。"
   },
   {
+   "id": "Q075",
+   "videoId": "e4wB4w4gN78",
+   "format": "3択",
+   "question": "原子が出す光（発光スペクトル）が、とびとびの線になるのはなぜ？",
+   "choices": [
+    "電子のエネルギーがとびとびの値しかとれないから",
+    "原子がとても小さいから",
+    "光が鏡で反射するから"
+   ],
+   "answer": "電子のエネルギーがとびとびの値しかとれないから",
+   "explanation": "電子が決まったエネルギーの間を移るときに光を出すので、決まった色（波長）の光だけが出ます。"
+  },
+  {
    "id": "Q076",
    "videoId": "72wVrzLgszU",
    "format": "3択",
@@ -7393,6 +7541,19 @@
    ],
    "answer": "白いまま、ろ紙を通り抜ける",
    "explanation": "牛乳はコロイドです。コロイド粒子はろ紙の目より小さいので、ろ紙では分けられません。"
+  },
+  {
+   "id": "Q082",
+   "videoId": "AMYlUTG-bCY",
+   "format": "3択",
+   "question": "片栗粉に少しの水を混ぜたものを、強くたたくとどうなる？",
+   "choices": [
+    "固くなる",
+    "さらさらの液体になる",
+    "泡立つ"
+   ],
+   "answer": "固くなる",
+   "explanation": "急に力を加えると粒子のすき間が広がって水が足りなくなり、固くなります（ダイラタンシー）。"
   },
   {
    "id": "Q083",
@@ -7926,6 +8087,20 @@
    ],
    "answer": "缶の中の水蒸気が水に戻り、中の圧力が下がるから",
    "explanation": "缶の中を満たしていた水蒸気が冷えて凝縮し、中の圧力が急に下がるので、外の大気圧に押しつぶされます。"
+  },
+  {
+   "id": "Q127",
+   "videoId": "MSjErHesLUI",
+   "format": "4択",
+   "question": "墨汁で、炭素のコロイド粒子を沈殿しにくくする保護コロイドとしてはたらいている物質は？",
+   "choices": [
+    "ミョウバン",
+    "にかわ",
+    "食塩",
+    "デンプン"
+   ],
+   "answer": "にかわ",
+   "explanation": "親水コロイドのにかわが疎水コロイドの炭素粒子を取り囲み、少量の電解質では凝析しにくくしています。"
   },
   {
    "id": "Q128",
@@ -9150,6 +9325,70 @@
    ],
    "answer": "過酸化水素",
    "explanation": "塩基性の溶液中で過酸化水素がルミノールを酸化し、青白く光ります。血液中の成分などが触媒としてはたらきます。"
+  },
+  {
+   "id": "Q240",
+   "videoId": "9n4skemWE0s",
+   "format": "3択",
+   "question": "凍結乾燥では、凍らせた果物を減圧した容器に入れて水分を取り除く。このとき果物の中の氷はどう変化している？",
+   "choices": [
+    "融けて水になり、そのあと蒸発する",
+    "液体にならず、直接水蒸気になる",
+    "果物の糖に取り込まれて消える"
+   ],
+   "answer": "液体にならず、直接水蒸気になる",
+   "explanation": "圧力が低いと、氷は液体を経ずに直接気体になります（昇華）。水が液体にならないので、果物の形や成分が崩れにくくなります。"
+  },
+  {
+   "id": "Q241",
+   "videoId": "4WcrLu1EPlc",
+   "format": "4択",
+   "question": "濃硝酸が皮膚につくと、その部分が黄色く変色する。皮膚の何が濃硝酸と反応しているから？",
+   "choices": [
+    "脂肪に含まれる二重結合",
+    "汗に含まれる塩分",
+    "皮膚に含まれる水分",
+    "タンパク質に含まれるベンゼン環"
+   ],
+   "answer": "タンパク質に含まれるベンゼン環",
+   "explanation": "ベンゼン環をもつアミノ酸がニトロ化されて黄色になります（キサントプロテイン反応）。濃硝酸は皮膚を激しく傷めるので、ついたらすぐ多量の水で洗い流します。"
+  },
+  {
+   "id": "Q242",
+   "videoId": "Z4lRfeuHk78",
+   "format": "○×",
+   "question": "濃硫酸が皮膚につくと危険なのは、濃硫酸が揮発しやすく、その蒸気が皮膚を傷めるからである。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "×",
+   "explanation": "濃硫酸は不揮発性です。皮膚から水を奪う脱水作用と、水に溶けるときの発熱で皮膚を傷めます。ついたらすぐ多量の流水で洗い流します。"
+  },
+  {
+   "id": "Q243",
+   "videoId": "brosq-XW1Eo",
+   "format": "3択",
+   "question": "室温の水を入れた容器の中を減圧していくと、水が沸騰し始めた。沸騰が始まったのはどんなとき？",
+   "choices": [
+    "水の温度が100℃に達したとき",
+    "水の蒸気圧が容器内の圧力と等しくなったとき",
+    "水に溶けていた空気がすべて抜けたとき"
+   ],
+   "answer": "水の蒸気圧が容器内の圧力と等しくなったとき",
+   "explanation": "沸騰は、液体の蒸気圧がまわりの圧力に等しくなると起こります。減圧すると室温の水の蒸気圧でも届くので、100℃でなくても沸騰します。"
+  },
+  {
+   "id": "Q244",
+   "videoId": "0Kez1KNnAWM",
+   "format": "○×",
+   "question": "水の三重点より低い圧力のもとでは、氷を温めても液体の水にはならず、直接水蒸気になる。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "○",
+   "explanation": "状態図で三重点より低い圧力では、固体と気体の境界しかありません。凍結乾燥はこの条件で氷を昇華させて水分を取り除きます。"
   }
  ],
  "synonyms": [],
@@ -9274,6 +9513,16 @@
   "定性分析 蒸発乾固",
   "コーラに牛乳を加えると…",
   "ハイターによるコーラの脱色（次亜塩素酸イオンの漂白作用）",
-  "鉄くぎの腐食実験（局部電池）"
+  "鉄くぎの腐食実験（局部電池）",
+  "都市ガスの燃焼と爆発 Theoretical Chemistry Combustion and explosion of city gas",
+  "鉛の融点",
+  "電気分解 種々の溶液",
+  "水素の還元性",
+  "過マンガン酸カリウムとエタノールの反応",
+  "たまごの殻を酢につける",
+  "濃硫酸によるスクロースの脱水 Concentrated sulfuric acid Dehydration of sucrose",
+  "温度による拡散速度の違い Differences in diffusion rate depending on temperature",
+  "ウミホタルの化学発光(生物発光)",
+  "濃硫酸は弱酸性？"
  ]
 }

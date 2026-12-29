@@ -1,9 +1,26 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T20:53:00.683Z",
+ "generatedAt": "2026-12-29T20:53:04.440Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "40zsPJZMIDU",
+   "title": "【字幕解説】濃硝酸が手につくと…",
+   "publishedAt": "2026-12-28T22:00:11.000Z",
+   "unlisted": false,
+   "durationSec": 107,
+   "type": "字幕解説",
+   "experiment": "濃硝酸が手につくと…",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "4WcrLu1EPlc"
+   ],
+   "pair": []
+  },
   {
    "id": "0Kez1KNnAWM",
    "title": "【映像のみ】凍結乾燥でドライフルーツを",
@@ -31,7 +48,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "40zsPJZMIDU"
+   ],
    "pair": []
   },
   {
@@ -6564,7 +6583,7 @@
   {
    "id": "PLEZq2Zot5tJ0HwolQ52Iil2YLTSMH4XNN",
    "name": "【字幕解説】化学　実験集",
-   "videoCount": 124
+   "videoCount": 125
   },
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
@@ -9523,6 +9542,16 @@
   "濃硫酸によるスクロースの脱水 Concentrated sulfuric acid Dehydration of sucrose",
   "温度による拡散速度の違い Differences in diffusion rate depending on temperature",
   "ウミホタルの化学発光(生物発光)",
-  "濃硫酸は弱酸性？"
+  "濃硫酸は弱酸性？",
+  "一酸化窒素と二酸化窒素の実験室的製法",
+  "二酸化炭素CO2の実験室的製法 炭酸水素ナトリウムの熱分解",
+  "アセチレンの製法と性質",
+  "液体窒素に詳しくなろう",
+  "気体のスペクトル",
+  "メタンの実験室的製法",
+  "軟水と硬水を煮沸すると",
+  "硫黄に詳しくなろう",
+  "原子の発光スペクトル",
+  "酸化銅の温度による違い Differences depending on temperature of copper oxide"
  ]
 }

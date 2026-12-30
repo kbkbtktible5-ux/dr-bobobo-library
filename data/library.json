@@ -1,9 +1,24 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T20:53:04.440Z",
+ "generatedAt": "2026-12-30T20:53:01.690Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "tHHaGI4K528",
+   "title": "【映像のみ】濃塩酸が手につくと…",
+   "publishedAt": "2026-12-30T01:24:40.000Z",
+   "unlisted": false,
+   "durationSec": 64,
+   "type": "映像のみ",
+   "experiment": "濃塩酸が手につくと…",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
   {
    "id": "40zsPJZMIDU",
    "title": "【字幕解説】濃硝酸が手につくと…",
@@ -416,21 +431,6 @@
    "pair": []
   },
   {
-   "id": "mKzg4ykrqu0",
-   "title": "【字幕解説】電気分解　種々の溶液",
-   "publishedAt": "2026-11-23T03:57:13.000Z",
-   "unlisted": false,
-   "durationSec": 267,
-   "type": "字幕解説",
-   "experiment": "電気分解 種々の溶液",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "sEvoo4AWpAg",
    "title": "【字幕解説】ルミノール反応",
    "publishedAt": "2026-11-17T05:53:20.000Z",
@@ -637,9 +637,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "ZGecfK_gilc"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -784,23 +782,6 @@
    "pair": []
   },
   {
-   "id": "ZGecfK_gilc",
-   "title": "【字幕解説】水素の燃焼",
-   "publishedAt": "2026-10-02T11:02:06.000Z",
-   "unlisted": false,
-   "durationSec": 25,
-   "type": "字幕解説",
-   "experiment": "水素の燃焼",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "QF2r_QlNK8M"
-   ],
-   "pair": []
-  },
-  {
    "id": "c6TeFPvV8Q8",
    "title": "【映像のみ】ウミホタルの化学発光(生物発光)",
    "publishedAt": "2026-09-06T03:00:13.000Z",
@@ -903,6 +884,22 @@
    "pair": []
   },
   {
+   "id": "sahdEZ2aTRg",
+   "title": "標高2667mで炭酸水を開けると…(ヘンリーの法則)",
+   "publishedAt": "2026-08-17T03:43:48.000Z",
+   "unlisted": false,
+   "durationSec": 30,
+   "type": "ショート（推定）",
+   "experiment": "標高2667mで炭酸水を開けると…(ヘンリーの法則)",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集",
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "ab_YiW8a098",
    "title": "【映像のみ】濃硫酸は弱酸性...?",
    "publishedAt": "2026-08-17T03:00:01.000Z",
@@ -946,9 +943,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "T4MbH0ekJdU"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -1187,24 +1182,6 @@
     "【字幕解説】化学　実験集"
    ],
    "variants": [],
-   "pair": []
-  },
-  {
-   "id": "T4MbH0ekJdU",
-   "title": "【字幕解説】針金は氷をすり抜ける（復氷）",
-   "publishedAt": "2026-07-11T07:32:55.000Z",
-   "unlisted": false,
-   "durationSec": 62,
-   "type": "字幕解説",
-   "experiment": "針金は氷をすり抜ける（復氷）",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "gG-zSLoFdnY",
-    "gG-zSLoFdnY"
-   ],
    "pair": []
   },
   {
@@ -1595,7 +1572,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "WYYz1wKJitg"
+   ],
    "pair": []
   },
   {
@@ -1841,9 +1820,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "Yfo7IJupXlM"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -1978,6 +1955,23 @@
    "pair": []
   },
   {
+   "id": "WYYz1wKJitg",
+   "title": "【字幕解説】コーラに牛乳を加えると…",
+   "publishedAt": "2026-05-19T03:00:21.000Z",
+   "unlisted": false,
+   "durationSec": 35,
+   "type": "字幕解説",
+   "experiment": "コーラに牛乳を加えると…",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "ynyDClZdMYA"
+   ],
+   "pair": []
+  },
+  {
    "id": "QYH5in-3yf4",
    "title": "【字幕解説】二酸化窒素の水溶性",
    "publishedAt": "2026-05-18T03:00:32.000Z",
@@ -2105,23 +2099,6 @@
    ],
    "variants": [
     "OkDe1gyM0EE"
-   ],
-   "pair": []
-  },
-  {
-   "id": "Yfo7IJupXlM",
-   "title": "【字幕解説】大気圧で缶を潰す",
-   "publishedAt": "2026-05-09T03:00:39.000Z",
-   "unlisted": false,
-   "durationSec": 34,
-   "type": "字幕解説",
-   "experiment": "大気圧で缶を潰す",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "qvKoL_dISzk"
    ],
    "pair": []
   },
@@ -2265,21 +2242,6 @@
    "pair": []
   },
   {
-   "id": "72wVrzLgszU",
-   "title": "【字幕解説】吸引ろ過",
-   "publishedAt": "2026-04-20T03:00:04.000Z",
-   "unlisted": false,
-   "durationSec": 66,
-   "type": "字幕解説",
-   "experiment": "吸引ろ過",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "O9u_UbZ_k8w",
    "title": "【映像のみ】アセチレンの製法と性質",
    "publishedAt": "2026-04-16T03:00:17.000Z",
@@ -2391,6 +2353,21 @@
    "pair": []
   },
   {
+   "id": "atGI26cLl-E",
+   "title": "【字幕解説】乾燥剤の再生（炭酸カルシウムの熱分解）",
+   "publishedAt": "2026-04-03T03:00:02.000Z",
+   "unlisted": false,
+   "durationSec": 88,
+   "type": "字幕解説",
+   "experiment": "乾燥剤の再生（炭酸カルシウムの熱分解）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "l0Olx1RvyWw",
    "title": "【字幕解説】ごま油の抽出",
    "publishedAt": "2026-03-27T23:52:43.000Z",
@@ -2405,21 +2382,6 @@
    "variants": [
     "vFKMRt_Vboo"
    ],
-   "pair": []
-  },
-  {
-   "id": "M11WogJCvQg",
-   "title": "【字幕解説】ハイターによるコーラの脱色　（次亜塩素酸の漂白作用）",
-   "publishedAt": "2026-03-27T02:24:48.000Z",
-   "unlisted": false,
-   "durationSec": 29,
-   "type": "字幕解説",
-   "experiment": "ハイターによるコーラの脱色 （次亜塩素酸の漂白作用）",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
    "pair": []
   },
   {
@@ -3409,20 +3371,33 @@
    "pair": []
   },
   {
-   "id": "bE9tS_4j6PA",
-   "title": "【字幕解説】リンの太陽",
-   "publishedAt": "2025-10-16T08:00:42.000Z",
+   "id": "1hSY3V8qac0",
+   "title": "【字幕解説】無声放電によるオゾンの製法",
+   "publishedAt": "2025-10-12T23:24:46.000Z",
    "unlisted": false,
-   "durationSec": 49,
+   "durationSec": 77,
    "type": "字幕解説",
-   "experiment": "リンの太陽",
+   "experiment": "無声放電によるオゾンの製法",
    "subject": "",
    "playlists": [
     "【字幕解説】化学　実験集"
    ],
-   "variants": [
-    "XAyV_LfHyNQ"
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "MRrSpky77BI",
+   "title": "【字幕解説】水酸化ナトリウムの潮解性",
+   "publishedAt": "2025-10-11T22:44:25.000Z",
+   "unlisted": false,
+   "durationSec": 33,
+   "type": "字幕解説",
+   "experiment": "水酸化ナトリウムの潮解性",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
    ],
+   "variants": [],
    "pair": []
   },
   {
@@ -3553,6 +3528,23 @@
    "pair": []
   },
   {
+   "id": "boTm01TCIVg",
+   "title": "【字幕解説】酢酸は燃える",
+   "publishedAt": "2025-09-16T03:20:01.000Z",
+   "unlisted": false,
+   "durationSec": 116,
+   "type": "字幕解説",
+   "experiment": "酢酸は燃える",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "qk6pyjGunrk"
+   ],
+   "pair": []
+  },
+  {
    "id": "qk6pyjGunrk",
    "title": "【映像のみ】酢酸は燃える",
    "publishedAt": "2025-09-15T10:39:13.000Z",
@@ -3564,7 +3556,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "boTm01TCIVg"
+   ],
    "pair": []
   },
   {
@@ -4358,36 +4352,6 @@
    "pair": []
   },
   {
-   "id": "id2aZ3rmgmc",
-   "title": "【字幕解説】濃硫酸の薄めかた",
-   "publishedAt": "2025-03-22T01:10:14.000Z",
-   "unlisted": false,
-   "durationSec": 107,
-   "type": "字幕解説",
-   "experiment": "濃硫酸の薄めかた",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "ShJTIjrTYIM",
-   "title": "【字幕解説】牛乳に濃硫酸を加えると",
-   "publishedAt": "2025-03-21T09:00:30.000Z",
-   "unlisted": false,
-   "durationSec": 33,
-   "type": "字幕解説",
-   "experiment": "牛乳に濃硫酸を加えると",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "rqVZvQPh0nA",
    "title": "【映像のみ】氷に硫酸を加えると",
    "publishedAt": "2025-03-20T09:01:06.000Z",
@@ -4420,6 +4384,21 @@
     "wiIc_i8J9Xw",
     "wiIc_i8J9Xw"
    ],
+   "pair": []
+  },
+  {
+   "id": "gQ730ci8qbg",
+   "title": "【映像のみ】BZ反応(ノーカット)",
+   "publishedAt": "2025-03-11T15:00:51.000Z",
+   "unlisted": false,
+   "durationSec": 375,
+   "type": "映像のみ",
+   "experiment": "BZ反応(ノーカット)",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -4497,9 +4476,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "aE2XkbcYDyA"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -4529,9 +4506,7 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [
-    "siLrFvGmXlU"
-   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -4547,40 +4522,6 @@
     "【字幕解説】化学　実験集"
    ],
    "variants": [],
-   "pair": []
-  },
-  {
-   "id": "aE2XkbcYDyA",
-   "title": "【解説付き】積もった雪を融かすには…",
-   "publishedAt": "2025-01-12T02:41:41.000Z",
-   "unlisted": false,
-   "durationSec": 118,
-   "type": "ショート（推定）",
-   "experiment": "積もった雪を融かすには…",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "NpsEKc0PopQ"
-   ],
-   "pair": []
-  },
-  {
-   "id": "siLrFvGmXlU",
-   "title": "【解説付き】ポップコーンはなぜ爆ぜる",
-   "publishedAt": "2025-01-11T09:01:01.000Z",
-   "unlisted": false,
-   "durationSec": 80,
-   "type": "ショート（推定）",
-   "experiment": "ポップコーンはなぜ爆ぜる",
-   "subject": "",
-   "playlists": [
-    "【字幕解説】化学　実験集"
-   ],
-   "variants": [
-    "v9wwIlTlwCc"
-   ],
    "pair": []
   },
   {
@@ -4839,7 +4780,9 @@
    "playlists": [
     "【字幕解説】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "pLp0CKwtHos"
+   ],
    "pair": []
   },
   {
@@ -4930,6 +4873,23 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "pLp0CKwtHos",
+   "title": "【映像のみ】華麗な過冷却　brilliant supercooling",
+   "publishedAt": "2024-09-27T08:29:41.000Z",
+   "unlisted": false,
+   "durationSec": 111,
+   "type": "映像のみ",
+   "experiment": "華麗な過冷却 brilliant supercooling",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "TeL8AwFt6tE"
+   ],
    "pair": []
   },
   {
@@ -5212,6 +5172,36 @@
    "pair": []
   },
   {
+   "id": "3oCH_lmxkF0",
+   "title": "【映像のみ】水蒸気を水上置換すると...　When water vapor is replaced with water...",
+   "publishedAt": "2024-09-10T09:00:02.000Z",
+   "unlisted": false,
+   "durationSec": 72,
+   "type": "映像のみ",
+   "experiment": "水蒸気を水上置換すると... When water vapor is replaced with water...",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "XCJK_0E_GBo",
+   "title": "【映像のみ】チューブを抜かずに加熱をやめると...　Accident caused by leaving after heating in a closed container",
+   "publishedAt": "2024-09-09T09:00:25.000Z",
+   "unlisted": false,
+   "durationSec": 83,
+   "type": "映像のみ",
+   "experiment": "チューブを抜かずに加熱をやめると... Accident caused by leaving after heating in a closed container",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "4vCdvo9CS54",
    "title": "【映像のみ】チューブが絡まると…　Dangerous experimental operations (if the tube gets tangled...)",
    "publishedAt": "2024-09-07T01:27:16.000Z",
@@ -5364,21 +5354,6 @@
    "pair": []
   },
   {
-   "id": "zvfG2r-5fG0",
-   "title": "【映像のみ】コーラの脱色　cola bleaching",
-   "publishedAt": "2024-08-10T04:40:41.000Z",
-   "unlisted": false,
-   "durationSec": 46,
-   "type": "映像のみ",
-   "experiment": "コーラの脱色 cola bleaching",
-   "subject": "",
-   "playlists": [
-    "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
    "id": "JMT9Deho1K0",
    "title": "標高による気圧の違い",
    "publishedAt": "2024-07-19T09:00:24.000Z",
@@ -5416,21 +5391,6 @@
    "durationSec": 9,
    "type": "ショート（推定）",
    "experiment": "スーパーカミオカンデ実物大模型",
-   "subject": "",
-   "playlists": [
-    "【映像のみ】化学　実験集"
-   ],
-   "variants": [],
-   "pair": []
-  },
-  {
-   "id": "zcne_fsAg8k",
-   "title": "【映像のみ】オゾンの製法　無声放電装置の作成　How to make ozone: How to make a silent discharge device",
-   "publishedAt": "2024-06-25T09:00:53.000Z",
-   "unlisted": false,
-   "durationSec": 165,
-   "type": "映像のみ",
-   "experiment": "オゾンの製法 無声放電装置の作成 How to make ozone: How to make a silent discharge device",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -6009,6 +5969,21 @@
    "pair": []
   },
   {
+   "id": "U5FOe_kh5TA",
+   "title": "酸素の助燃作用　Oxygen's auxiliary combustion effect",
+   "publishedAt": "2024-01-25T09:00:22.000Z",
+   "unlisted": false,
+   "durationSec": 22,
+   "type": "ショート（推定）",
+   "experiment": "酸素の助燃作用 Oxygen's auxiliary combustion effect",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "MzKg2u9Te94",
    "title": "【映像のみ】マグネシウムと熱水の反応　Reaction of Magnesium and Hydrothermal Water",
    "publishedAt": "2024-01-23T09:00:12.000Z",
@@ -6354,6 +6329,21 @@
    "pair": []
   },
   {
+   "id": "Ms4CJw1X9Qk",
+   "title": "酸化還元　エージレス",
+   "publishedAt": "2023-11-03T14:03:26.000Z",
+   "unlisted": false,
+   "durationSec": 39,
+   "type": "ショート（推定）",
+   "experiment": "酸化還元 エージレス",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "TbZIj9pxijU",
    "title": "【映像のみ】有機化学手品　Organic chemistry magic tricks",
    "publishedAt": "2023-11-02T09:00:17.000Z",
@@ -6583,12 +6573,12 @@
   {
    "id": "PLEZq2Zot5tJ0HwolQ52Iil2YLTSMH4XNN",
    "name": "【字幕解説】化学　実験集",
-   "videoCount": 125
+   "videoCount": 120
   },
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 300
+   "videoCount": 306
   }
  ],
  "toc": [
@@ -6824,6 +6814,18 @@
    "explanation": "ルミノールが酸化されるときに青白く発光します（化学発光）。"
   },
   {
+   "id": "Q007",
+   "videoId": "MRrSpky77BI",
+   "format": "○×",
+   "question": "水酸化ナトリウムの固体を空気中に置くと、水分を吸収して溶ける（潮解する）。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "○",
+   "explanation": "水酸化ナトリウムは潮解性があり、空気中の水分を吸って溶けていきます。"
+  },
+  {
    "id": "Q009",
    "videoId": "xfg7iQEwkpk",
    "format": "3択",
@@ -6848,18 +6850,6 @@
    ],
    "answer": "硫酸鉛(II)",
    "explanation": "放電すると負極・正極ともに白色の PbSO4 ができます。充電すると元に戻ります。"
-  },
-  {
-   "id": "Q011",
-   "videoId": "id2aZ3rmgmc",
-   "format": "○×",
-   "question": "濃硫酸を薄めるときは、濃硫酸に水を少しずつ加える。",
-   "choices": [
-    "○",
-    "×"
-   ],
-   "answer": "×",
-   "explanation": "水に濃硫酸を少しずつ加えます。逆にすると激しく発熱して飛び散り危険です。"
   },
   {
    "id": "Q012",
@@ -6976,18 +6966,6 @@
    ],
    "answer": "フェノールフタレイン",
    "explanation": "第一中和点は塩基性側にあるので、変色域が塩基性のフェノールフタレインを使います。"
-  },
-  {
-   "id": "Q021",
-   "videoId": "T4MbH0ekJdU",
-   "format": "○×",
-   "question": "氷に圧力を加えると、氷の融点は下がる。",
-   "choices": [
-    "○",
-    "×"
-   ],
-   "answer": "○",
-   "explanation": "氷は加圧で融けやすくなります。針金の下で融け、通過後に再び凍るのが復氷です。"
   },
   {
    "id": "Q025",
@@ -7484,19 +7462,6 @@
    "explanation": "電子が決まったエネルギーの間を移るときに光を出すので、決まった色（波長）の光だけが出ます。"
   },
   {
-   "id": "Q076",
-   "videoId": "72wVrzLgszU",
-   "format": "3択",
-   "question": "吸引ろ過の長所はどれ？",
-   "choices": [
-    "ろ過が速く、結晶の水分をよく切れる",
-    "溶液を加熱できる",
-    "溶液の色を消せる"
-   ],
-   "answer": "ろ過が速く、結晶の水分をよく切れる",
-   "explanation": "下から吸引して圧力差をつけるので、ふつうのろ過より速く、結晶もよく乾きます。"
-  },
-  {
    "id": "Q077",
    "videoId": "6IneF2N88go",
    "format": "3択",
@@ -7639,6 +7604,19 @@
    ],
    "answer": "上がる",
    "explanation": "熱が逃げるひまがないまま押し縮めると、加えた仕事の分だけ温度が上がります（断熱圧縮）。"
+  },
+  {
+   "id": "Q088",
+   "videoId": "Ms4CJw1X9Qk",
+   "format": "3択",
+   "question": "食品の袋に入っている脱酸素剤（エージレスなど）のおもな成分は？",
+   "choices": [
+    "鉄粉",
+    "食塩",
+    "シリカゲル"
+   ],
+   "answer": "鉄粉",
+   "explanation": "鉄粉がさびる（酸化される）ときに、袋の中の酸素を取り込みます。"
   },
   {
    "id": "Q089",
@@ -7860,19 +7838,6 @@
    ],
    "answer": "水素イオンが電子を受け取り水素が発生する",
    "explanation": "銅はイオン化傾向が小さく溶けません。亜鉛から導線を通って来た電子を水素イオンが受け取り、水素になります。"
-  },
-  {
-   "id": "Q106",
-   "videoId": "mKzg4ykrqu0",
-   "format": "3択",
-   "question": "水溶液の電気分解で、陰極で起こる反応はどれ？",
-   "choices": [
-    "酸化反応",
-    "中和反応",
-    "還元反応"
-   ],
-   "answer": "還元反応",
-   "explanation": "陰極には電源の負極から電子が流れ込むので、陽イオンや水が電子を受け取る還元反応が起こります。"
   },
   {
    "id": "Q107",
@@ -8303,6 +8268,19 @@
    "explanation": "CH₃COONa + NaOH → CH₄ + Na₂CO₃。実際には水酸化ナトリウムを含むソーダ石灰を使うことが多いです。"
   },
   {
+   "id": "Q145",
+   "videoId": "1hSY3V8qac0",
+   "format": "3択",
+   "question": "無声放電によって酸素からつくられるオゾンは、酸素から見て何にあたる？",
+   "choices": [
+    "同位体",
+    "同素体",
+    "異性体"
+   ],
+   "answer": "同素体",
+   "explanation": "オゾン(O₃)と酸素(O₂)は、同じ元素からできた性質の異なる単体なので同素体です。"
+  },
+  {
    "id": "Q146",
    "videoId": "H4DwW6N1SHk",
    "format": "3択",
@@ -8533,19 +8511,6 @@
    ],
    "answer": "濃硝酸と濃硫酸の混合物",
    "explanation": "セルロースのヒドロキシ基が硝酸エステルになります。非常に燃えやすく危険な物質です。"
-  },
-  {
-   "id": "Q171",
-   "videoId": "bE9tS_4j6PA",
-   "format": "3択",
-   "question": "リンが酸素中で燃えるとき、生じる白い物質は？",
-   "choices": [
-    "酸化マグネシウム",
-    "十酸化四リン",
-    "二酸化硫黄"
-   ],
-   "answer": "十酸化四リン",
-   "explanation": "4P + 5O₂ → P₄O₁₀。白い煙のように見え、吸湿性が強い物質です。"
   },
   {
    "id": "Q172",
@@ -8811,18 +8776,6 @@
    "explanation": "CaF₂ + H₂SO₄ → CaSO₄ + 2HF。フッ化水素はこの方法でつくられます。蛍石は加熱したり紫外線を当てたりすると光ることでも知られています。"
   },
   {
-   "id": "Q195",
-   "videoId": "ShJTIjrTYIM",
-   "format": "○×",
-   "question": "牛乳に濃硫酸を加えると黒っぽく変化するのは、牛乳に含まれる糖などから水素と酸素が水の形で奪われ、炭素が残るためである。",
-   "choices": [
-    "○",
-    "×"
-   ],
-   "answer": "○",
-   "explanation": "濃硫酸の脱水作用により、有機物からHとOがH₂Oとして取り除かれ、残った炭素で黒くなります。"
-  },
-  {
    "id": "Q196",
    "videoId": "NOkwKgg6sGU",
    "format": "3択",
@@ -8991,6 +8944,18 @@
    ],
    "answer": "水酸化カルシウムが分解し、酸化カルシウムと水になる",
    "explanation": "生石灰CaOは水を吸うと消石灰Ca(OH)₂になります。これを強く加熱すると Ca(OH)₂ → CaO + H₂O となり、乾燥剤として再び使えます。"
+  },
+  {
+   "id": "Q210",
+   "videoId": "3oCH_lmxkF0",
+   "format": "○×",
+   "question": "水を加熱して発生させた水蒸気は、水上置換で集めることができる。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "×",
+   "explanation": "水蒸気は水槽の水で冷やされると凝縮して水に戻るため、水上置換では集められません。"
   },
   {
    "id": "Q211",
@@ -9552,6 +9517,16 @@
   "軟水と硬水を煮沸すると",
   "硫黄に詳しくなろう",
   "原子の発光スペクトル",
-  "酸化銅の温度による違い Differences depending on temperature of copper oxide"
+  "酸化銅の温度による違い Differences depending on temperature of copper oxide",
+  "マッチはやすりで火がつくか",
+  "ガリレオ温度計",
+  "さらし粉を用いた塩素の製法",
+  "過酸化水素が手につくと",
+  "積もった雪を融かすには",
+  "酸素の実験室的製法（塩素酸カリウムと二酸化マンガン）",
+  "手持ち花火の反応(KClO3)",
+  "テルミット反応",
+  "蛍石に詳しくなろう",
+  "シーチキンランプ"
  ]
 }

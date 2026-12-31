@@ -1,9 +1,24 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T20:53:01.690Z",
+ "generatedAt": "2026-12-31T07:27:28.942Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "GPB7mDD2-cA",
+   "title": "【字幕解説】濃塩酸が手につくと...",
+   "publishedAt": "2026-12-30T21:56:31.000Z",
+   "unlisted": false,
+   "durationSec": 65,
+   "type": "字幕解説",
+   "experiment": "濃塩酸が手につくと...",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
   {
    "id": "tHHaGI4K528",
    "title": "【映像のみ】濃塩酸が手につくと…",
@@ -6573,7 +6588,7 @@
   {
    "id": "PLEZq2Zot5tJ0HwolQ52Iil2YLTSMH4XNN",
    "name": "【字幕解説】化学　実験集",
-   "videoCount": 120
+   "videoCount": 121
   },
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",

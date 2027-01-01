@@ -1,9 +1,24 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T20:53:02.661Z",
+ "generatedAt": "2027-01-01T20:53:02.895Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "ZCexSy60GoI",
+   "title": "【映像のみ】ダニエル電池と塩橋",
+   "publishedAt": "2027-01-01T03:00:35.000Z",
+   "unlisted": false,
+   "durationSec": 145,
+   "type": "映像のみ",
+   "experiment": "ダニエル電池と塩橋",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
   {
    "id": "GPB7mDD2-cA",
    "title": "【字幕解説】濃塩酸が手につくと...",
@@ -6593,7 +6608,7 @@
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 306
+   "videoCount": 307
   }
  ],
  "toc": [
@@ -9552,6 +9567,16 @@
   "保冷剤の中身について",
   "鉛蓄電池は強力",
   "酢酸は燃える",
-  "過マンガン酸カリウムと濃硫酸（七酸化ニマンガン）"
+  "過マンガン酸カリウムと濃硫酸（七酸化ニマンガン）",
+  "割れたガラスは〇〇性",
+  "サラダ油ランプ",
+  "オムツに詳しくなろう（吸水性ポリマー）",
+  "実験で見る滴定曲線",
+  "フェーリング液の還元（フェーリング反応）",
+  "ウィンクラー法 Winkler method",
+  "ヨウ素時計反応 コンパクトver",
+  "66ナイロン選手権",
+  "ヨウ素デンプン反応 加熱と冷却",
+  "ナトリウムランプの観察"
  ]
 }

@@ -278,7 +278,7 @@ function drawFail(){const c=$('xC').getContext('2d'),t=(performance.now()-xw)/10
 function miss(t,fall){const q=cur();if(q)q.fail=1;if(!fall&&SIGNS[lastQ])tally(SIGNS[lastQ].d,0);/* ボス2と3の外れ攻撃は、ライフも評価も減らさない。スライム（boss）は減る */if(fall||!/^boss[234]$/.test(q?.d||'')){misses++;if(!fall&&SIGNS[lastQ])mark(SIGNS[lastQ]);else keepCp();if(!window.chemrun?.god)life--}hud();bad(t);const fx=FAIL.find(f=>t.includes(f[0]));if(life<=0){mode='over';for(const k in K)K[k]=0;setTimeout(()=>fx?showFail(fx,t):over(),1000)}else if(fx)failQ={w:.95,fx,t}}
 function over(){let i;do i=Math.floor(Math.random()*JOKES.length);while(i==lastJoke);lastJoke=i;$('oJ').textContent=JOKES[i];$('over').hidden=false;$('oR').focus();beep(300,.7,'sawtooth',60)}
 const cur=()=>SIGNS.filter(q=>q.read&&!F[q.d]&&q.x>ROOM[R].x&&q.x<ROOM[R].X).pop();
-function goal(){if(GM.on)return GM.q?GM.q.s:'';if(SH.on)return SH.q?'正体は？　'+SH.q.t:'未知試料Ｘが姿を変える…';if(dgOn())return DG.wait>0?'竜が別の物質に変わる…':DG.t;const q=cur();return q?`問題${q.n}　${q.k}`+(q.fail?'（看板にヒントあり）':''):F.boss&&R==4?'小さなスライムの背中ではねて、ゴールへ進もう':F.boss2&&R==5?'未知試料Ｘのゴンドラに乗って、ゴールへ進もう':F.boss4&&R==7?'結晶の階段を登って、ゴールへ進もう':F.boss3&&R==6?'三相竜の背中に乗って、ゴールへ飛ぼう':'右へ進もう'}
+function goal(){if(GM.on)return GM.q?GM.q.s:'';if(SH.on)return SH.q?'正体は？　'+SH.q.t:'未知試料Ｘが姿を変える…';if(dgOn())return DG.wait>0?'竜が別の物質に変わる…':DG.t;const q=cur();return q?`問題${q.n}　${q.k}`+(q.fail?'（看板にヒントあり）':''):F.boss&&R==4?'小さなスライムの背中ではねて、ゴールへ進もう':F.boss2&&R==5?'未知試料Ｘのゴンドラに乗って、ゴールへ進もう':F.boss4&&R==7?'ゴーレムの背中と頭をふんで、ゴールへ進もう':F.boss3&&R==6?'三相竜の背中に乗って、ゴールへ飛ぼう':'右へ進もう'}
 const SUL=[['100℃',B1+2094,'#f2cf2e'],['120℃',B1+2150,'#f6d94a'],['250℃',B1+2206,'#7a2f16'],['450℃',B1+2262,'#4a1c12']];
 const STN=[
  {x:400,y:300,l:'くむ',on:()=>!F.pond,u(){P.liq='mud';good('pond','砂の混じった食塩水をくんだ。水と食塩と砂の混合物だ')}},
@@ -818,7 +818,7 @@ function drawBond(){const B=B3,lb=(t,x,y,c='#fff',z=12)=>txt(t,x,y,z,INK,c);
   if(!on||a<.9){const c={ろ紙:'#f4efdf',ティッシュ:'#fff',トイレットペーパー:'#fff'}[P.pap]||'#fff',w=sh?Math.min(1,(now-T.pap)/.9):0;g.beginPath();g.moveTo(B+2482,124);g.quadraticCurveTo((B+2482+tx)/2,128+w*12,tx,ty+6);L(13);L(9,on?mixw('#dfeaf0',.2):sh?'#dfeaf0':c);if(!T.pap)lb('？',(B+2482+tx)/2,118,'#ffcf3d',13)}
   if(on&&a>.5&&a<4)for(let i=0;i<20;i++){const u=Math.min(1,(a-.5)/1.3);g.save();g.translate(B+2486+(i*13)%44,128+u*u*(150+(i*7)%22));g.rotate(i+u*4);box(-5,-1.5,10,3,1,'#f4f8fa',1);g.restore()}
   lb(on?'ほぐれた繊維':'はね橋',on?B+2478:B+2590,on?330:345)}
- if(vis(B+3000,300)){if(F.boss4){for(let i=0;i<3;i++){const x=B+3060+i*60,y=stepY(i);for(let c=0;c<3;c++)for(let w=0;w<7;w++)orb(x+11+c*19,y+10+w*19,9.4,['#5fa9e6','#ffcf3d','#62b36b'][(c+w+i)%3],2)}if(age('boss4')>2.2){const x=B+3330,y=112;lb('ぴしっ！',B+3120,stepY(0)-60+Math.sin(now*3)*3,'#fff',13)}}else if(!GM.on){gmBody(B+3120,300,1,1,.25+Math.sin(now*1.5)*.15);lb('くずれた結晶',B+3120,327)}}}
+ if(vis(B+3000,300)){if(F.boss4){gmStair(B+3060)}else if(!GM.on){gmBody(B+3120,300,1,1,.25+Math.sin(now*1.5)*.15);lb('くずれた結晶',B+3120,327)}}}
 /* ===== ボス4：結晶ゴーレム。コマンドバトル＋手札。しらべて結晶の種類を見ぬき、同じ種類の結晶を作ってぶつける ===== */
 const GM={on:0};
 /* 手札 [表示, 電荷, 元素, 名前] */
@@ -835,6 +835,27 @@ const g4BE={el:['固体に電極をあてる',{ion:['電球は つかない。�
 const g4BA={Na:[[2,8,1],0,'Na+','電子を1個わたして、Ne と同じ電子配置の Na⁺ になった'],Mg:[[2,8,2],0,'Mg+','電子を2個わたして、Ne と同じ電子配置の Mg²⁺ になった'],Al:[[2,8,3],0,'Al+','電子を3個わたして、Ne と同じ電子配置の Al³⁺ になった'],Ca:[[2,8,8,2],0,'Ca+','電子を2個わたして、Ar と同じ電子配置の Ca²⁺ になった'],O:[[2,6],8,'O-','電子を2個もらって、Ne と同じ電子配置の O²⁻ になった'],Cl:[[2,8,7],8,'Cl-','電子を1個もらって、Ar と同じ電子配置の Cl⁻ になった'],Ar:[[2,8,8],8,'','Ar は貴ガス。はじめから安定なので、電子のやりとりはいらない']},g4BN={Na:11,Mg:12,Al:13,Ca:20,O:8,Cl:17,Ar:18};
 /* ひっさつ：極性。a=[元素,x,y,電子対を引くか] */
 const g4BP=[{f:'H₂O',a:[['O',100,42,1],['H',58,86],['H',142,86]],b:[[0,1],[0,2]],p:1,h:1,w:'O が電子対を引く。折れ線形なので、引っぱる力は打ち消し合わない'},{f:'CO₂',a:[['C',100,62],['O',42,62,1],['O',158,62,1]],b:[[0,1,2],[0,2,2]],p:0,w:'O が電子対を引く。でも直線形なので、左右の力が打ち消し合う'},{f:'NH₃',a:[['N',100,38,1],['H',52,78],['H',100,96],['H',148,78]],b:[[0,1],[0,2],[0,3]],p:1,h:1,w:'N が電子対を引く。三角錐形なので、力は打ち消し合わない'},{f:'HCl',a:[['H',62,62],['Cl',138,62,1]],b:[[0,1]],p:1,w:'Cl が電子対を引く。結合が1本だけなので、かたよりが残る'},{f:'CCl₄',a:[['C',100,64],['Cl',100,20,1],['Cl',44,78,1],['Cl',104,108,1],['Cl',156,78,1]],b:[[0,1],[0,2],[0,3],[0,4]],p:0,w:'Cl が電子対を引く。でも正四面体形なので、力は全部打ち消し合う'},{f:'N₂',a:[['N',64,62],['N',136,62]],b:[[0,1,3]],p:0,w:'同じ原子どうしなので、どちらも電子対を引かない'}],g4EN={H:'2.2',C:'2.6',N:'3.0',O:'3.4',Cl:'3.2'};
+/* ゴーレムのボケ [絵, せりふ, まちがい=1／正しい=0, ツッコミや解説] */
+const g4GG=[['🧂','食塩水ビーム！　食塩の 分子を くらえ〜！',1,'食塩に 分子は ない！　NaCl は、イオンの 数の比を 表す 組成式や！'],
+['💎','ダイヤモンドの よろいだ！　火の中でも 平気だぞ！',1,'ダイヤは 炭素や！　高温で 燃えて、CO₂ に なってしまうで！'],
+['🧊','ドライアイス投げ！　とけた水で びしょぬれに なれ！',1,'ドライアイスは 昇華する！　水には ならへん！'],
+['💍','オレは ネオンと 結婚する！　すえながく 結びつくのだ！',1,'ネオンは 貴ガス！　価電子0で、だれとも 結びつかへん！'],
+['🔱','水分子を まっすぐに のばして、ヤリに したぞ！',1,'水分子は 折れ線形！　まっすぐには ならへん！'],
+['🛁','ナトリウムを 水で よく洗ってから、投げてやる！',1,'ナトリウムは 水と 激しく反応する！　絶対に 洗ったら あかん！'],
+['⛓️','メタンの 水素結合で、おまえを しばってやる！',1,'メタンは 水素結合を つくらへん！　F・O・N に ついた H の 話や！'],
+['🔌','黒鉛の 手ぶくろだ！　電気なんて 通さないぞ…ビリビリビリ！',1,'黒鉛は 電気を 通す！　しびれとるやないか！'],
+['🌸','塩素の 香水を つけてきた。いい におい だろう？',1,'塩素は 有毒や！　香水に したら あかん！'],
+['🥇','金を たたくと 粉々に なるから、気をつけて 運んできた。',1,'金は うすく 広がる！　たたいて 金ぱくに なる 金属や！'],
+['🎈','ヘリウム分子 He₂ の 風船で、飛んで にげてやる！',1,'ヘリウムは 単原子分子！　He₂ には ならへん！'],
+['👊','必殺 電気陰性度パンチ！　いちばん 大きいのは 酸素だ！',1,'いちばん 大きいのは フッ素！　パンチの 前に 周期表を 見てきて！'],
+['🛶','氷の イカダで とうじょう！　氷は 水に うくのだ！',0,'氷は 水素結合で すき間の多い結晶に なる。だから 水より 密度が小さい。'],
+['🎸','銅の ギターだ！　金属は 電気も 熱も よく伝えるのだ！',0,'自由電子が 動きまわって、電気や 熱を 運ぶ。'],
+['🦸','二酸化炭素の マント！　直線形だから 無極性分子なのだ！',0,'C=O の かたよりが、左右で 打ち消し合う。'],
+['🤝','アンモニアと H⁺ が 手をつないだ！　これが 配位結合だ！',0,'非共有電子対を 一方だけが 出して できる 結合だ。'],
+['🍪','オレの ヨウ素クッキーが、いつのまにか 消えていく…。',0,'ヨウ素は 分子結晶。分子間力が 弱く、固体から 直接 気体に なりやすい。'],
+['🦷','ダイヤモンドの 入れ歯だ！　なんでも かみくだくぞ！',0,'共有結合の結晶は、とても かたい。ダイヤモンドは その代表だ。']];
+/* 投げる前のひとくせ、当たったときのひとこと */
+const g4TH={Na:'「電子が 1個 じゃまだ…」と ぼやきながら',Mg:'「電子を 2個 あげる」と 手紙を そえて',Al:'アルミホイルを 丸めて 本物だと 言いはり',Ca:'牛乳を 一気に 飲みほして',O:'大きく 息を 吸い、O₂ を 手で 半分に ちぎって',Cl:'プールの においを ただよわせて',Ar:'「だれも 仲よく してくれない…」と すねた'},g4TA={Na:'あまった 電子を 押しつけて、さわやかに 去っていった！',Mg:'電子を 2個 置いて、手を ふって 去っていった！',Al:'電子を 3個も 置いていった！　いらない！',Ca:'電子を 2個 置いていった！　牛乳くさい！',O:'電子を 2個 うばって、ごきげんで 去っていった！',Cl:'電子を 1個 うばって、目に しみる においを 残した！',Ar:'何も せず、ただ ぶつかって 落ちた！　ふつうに 痛い！'};
 /* 札の組を調べる */
 function gmJudge(K2){const n={};for(const k of K2)n[k]=(n[k]||0)+1;const T=Object.keys(n),N=K2.length,io=T.filter(k=>g4BC[k]&&k!='e'&&k!='H+'),at=T.filter(k=>HA[k]);if(!N)return{m:''};
  if(N==6&&n.N==1&&n.H==3&&n['H+']==1&&n['Cl-']==1)return{ok:1,t:'ion',f:'NH₄Cl',n:'塩化アンモニウム',c:'共有結合・配位結合・イオン結合を、すべてふくむ！',el:['N','H','Cl'],N,sp:1};
@@ -853,16 +874,17 @@ function gmFind(t){const G=GM;for(const q of shuf(g4BR[t])){const K2=q.split(' '
 function gmDeal(){const G=GM,t=gmTop(G);while(G.hand.length<9)G.hand.push({k:pickR(g4BG),nw:1});if(!gmFind(t)){const Q=shuf(g4BR[t]).map(q=>q.split(' ')).find(K2=>!G.used.has(gmJudge(K2).f));if(Q){const keep=[];for(const k of Q){let i=G.hand.findIndex((c,x)=>c.k==k&&!keep.includes(x));if(i<0){i=G.hand.findIndex((c,x)=>!keep.includes(x)&&!Q.includes(c.k));if(i<0)i=G.hand.findIndex((c,x)=>!keep.includes(x));G.hand[i]={k,nw:1}}keep.push(i)}}}G.hand.sort((a,b)=>g4BO.indexOf(a.k)-g4BO.indexOf(b.k));G.sel=[]}
 const gmLine=(t,f,s=1.5)=>GM.ln.push({t,f,s});
 function gmReset(){if(GM.on){GM.on=0;document.body.classList.remove('sh');size()}$('bt').hidden=true;Object.assign(GM,{n:0,q:null,fx:[],ln:[],hand:[],sel:[]})}
-function gmStart(){GM.on=1;P.hold='';P.vx=0;for(const k in K)K[k]=0;if(life<LC)life=LC;const A=shuf(['ion','mol']),B=shuf(['cov','met']);Object.assign(GM,{n:0,fm:[A[0],B[0],A[1],B[1]],q:{s:'結晶ゴーレムの正体を見ぬいて、たおそう'},hp:34,mx:34,known:0,tst:{},tc:0,raise:null,sp:0,ch:0,last:null,used:new Set(),hand:[],sel:[],ln:[],cur:'',t:0,st:'msg',end:0,fx:[],shot:null,pop:null,ex:null,ly:0,sh:0,fl:1,hitT:0,arm:0,miss:0});mode='gem';document.body.classList.add('sh');size();say(goal(),'',0);hud();gmDeal();$('bt').hidden=false;
+function gmStart(){GM.on=1;P.hold='';P.vx=0;for(const k in K)K[k]=0;if(life<LC)life=LC;const A=shuf(['ion','mol']),B=shuf(['cov','met']);Object.assign(GM,{n:0,fm:[A[0],B[0],A[1],B[1]],q:{s:'結晶ゴーレムの正体を見ぬいて、たおそう'},hp:34,mx:34,known:0,tst:{},tc:0,raise:null,sp:0,ch:0,last:null,used:new Set(),hand:[],sel:[],ln:[],cur:'',t:0,st:'msg',end:0,fx:[],shot:null,pop:null,ex:null,ly:0,gg:null,gq:null,gl:1,gt:0,nn:0,sh:0,fl:1,hitT:0,arm:0,miss:0});mode='gem';document.body.classList.add('sh');size();say(goal(),'',0);hud();gmDeal();$('bt').hidden=false;
  gmLine('結晶ゴーレムが あらわれた！',()=>beep(110,.7,'sawtooth',60),1.8);gmLine('体が どの種類の結晶で できているか、まだ わからない。まずは「しらべる」だ！',null,2.4);gmLine('',()=>{GM.st='cmd'},0);gmUI()}
 const gmCol=k=>g4BC[k]?k=='e'?'#ffe27a':k=='H+'?'#fff0b8':g4BC[k][1]>0?'#ffb98a':'#9fd0f7':{H:'#ffffff',O:'#f6aaa6',N:'#a9c4f9',C:'#b5c0c7',Si:'#d8c7a8',Cl:'#a5dfae'}[k];
 /* 札の絵（電子式：黄＝不対電子、灰＝電子対） */
 function gmCard(k){const t=gmShow(k),D={H:[0,0,1,0],O:[2,2,1,1],N:[2,1,1,1],C:[1,1,1,1],Si:[1,1,1,1],Cl:[2,2,2,1]}[k];let o=`<circle cx="30" cy="30" r="21" fill="${gmCol(k)}" stroke="#16324a" stroke-width="2.4"${k=='H+'?' stroke-dasharray="4 4"':''}/>`;if(D)D.forEach((n,i)=>{const[x,y]=[[30,13.5],[13.5,30],[46.5,30],[30,46.5]][i],v=i==0||i==3;if(n==1)o+=`<circle cx="${x}" cy="${y}" r="3.3" fill="#ffcf3d" stroke="#16324a" stroke-width="1.5"/>`;if(n==2)for(const q of[-3.6,3.6])o+=`<circle cx="${x+(v?q:0)}" cy="${y+(v?0:q)}" r="2.2" fill="#4d5e68"/>`});return`<svg viewBox="0 0 60 60" aria-hidden="true">${o}<text x="30" y="36" text-anchor="middle" font-size="${t.length>3?15:17}" font-weight="800" fill="#16324a">${t}</text></svg>`}
-function gmTell(){const G=GM,t=gmTop(G),n=Object.keys(G.tst).length;if(G.st=='msg'||G.ln.length)return;const x=G.st=='exm'?'実験を1つ選んで、体の性質をしらべよう':G.st=='atk'?(G.known?`札を組み合わせて、${g4BT[t]}になる物質を作ろう`:'ゴーレムと同じ種類の結晶になる物質を、札で作ろう'):G.st=='grd'?'いちばん外側の電子を足し引きして、貴ガスと同じ形にしよう':G.st=='spc'?'電子対を引く原子をタップ → 極性か無極性かを選ぼう':G.raise?`${G.raise}原子が飛んでくる！「ぼうぎょ」で受け止めよう`:G.sp>2?'「ひっさつ」が使える！ 大ダメージをねらおう':G.known?`弱点は${g4BT[t]}！ 同じ種類の物質を作って「こうげき」`:n?'わかったことから結晶の種類を考えて、「こうげき」しよう':'まず「しらべる」で、ゴーレムの結晶の種類を見ぬこう';if(G.q.s!=x){G.q.s=x;say(goal(),'',0)}}
+function gmTell(){const G=GM,t=gmTop(G),n=Object.keys(G.tst).length;if(G.st=='msg'||G.ln.length)return;const x=G.st=='gag'?'ゴーレムの言うことは正しい？ まちがいなら「つっこむ」！':G.st=='exm'?'実験を1つ選んで、体の性質をしらべよう':G.st=='atk'?(G.known?`札を組み合わせて、${g4BT[t]}になる物質を作ろう`:'ゴーレムと同じ種類の結晶になる物質を、札で作ろう'):G.st=='grd'?'いちばん外側の電子を足し引きして、貴ガスと同じ形にしよう':G.st=='spc'?'電子対を引く原子をタップ → 極性か無極性かを選ぼう':G.raise?`${G.raise}原子が飛んでくる！「ぼうぎょ」で受け止めよう`:G.sp>2?'「ひっさつ」が使える！ 大ダメージをねらおう':G.known?`弱点は${g4BT[t]}！ 同じ種類の物質を作って「こうげき」`:n?'わかったことから結晶の種類を考えて、「こうげき」しよう':'まず「しらべる」で、ゴーレムの結晶の種類を見ぬこう';if(G.q.s!=x){G.q.s=x;say(goal(),'',0)}}
 function gmUI(){const G=GM,e=$('bt');if(!G.on)return;gmTell();const B=(x,t,s='',c='')=>`<button data-x="${x}" class="${c}"><b>${t}</b>${s?`<small>${s}</small>`:''}</button>`;let h='';
  const kn=Object.keys(G.tst),hd=`<div class="bi"><span>${G.known?g4BT[gmTop(G)]:'正体：？？？'}</span><span>連鎖 ${G.last?G.ch+1:0}${G.last?`（${G.last.el.join('・')}）`:''}</span><span>ひっさつ ${'●'.repeat(G.sp)+'○'.repeat(3-G.sp)}</span></div>`;
  if(G.st=='msg'||G.ln.length)h=`<div class="bw" data-x="skip"><p>${G.cur}</p><i>▼</i></div>`;
  else if(G.st=='cmd')h=`<div class="bw sm"><p>${G.raise?`ゴーレムが ${G.raise}原子を 振りかぶっている！`:kn.length&&!G.known?'わかったこと':'どうする？'}</p>${kn.length&&!G.known?`<ul>${kn.map(k=>`<li>${g4BE[k][0]}：${g4BE[k][1][gmTop(G)][0]}</li>`).join('')}</ul>`:''}</div><div class="bc">${B('exm','しらべる','実験で正体を見ぬく',!kn.length&&!G.raise&&!G.known?'hot':'')}${B('atk','こうげき','札で物質を作る',(kn.length||G.known)&&!G.raise&&G.sp<3?'hot':'')}${B('grd','ぼうぎょ',G.raise?'今がチャンス！':'投げられたら使う',G.raise?'hot':'')}${B('spc','ひっさつ',G.sp>2?'極性ビーム！':'●が3つで使える',G.sp>2?'hot':'off')}</div>`;
+ else if(G.st=='gag')h=`<div class="bw sm"><p>ゴーレム「${G.gg[1]}」</p></div><div class="bc">${B('tuk','つっこむ！','それは まちがい！','hot')}${B('una','うなずく','たしかに 正しい','hot')}</div>`;
  else if(G.st=='exm')h=`<div class="bw sm"><p>${G.td?'しらべられるのは、1ターンに1回。':'どの実験を する？'}</p></div><div class="bc">${Object.keys(g4BE).map(k=>B('t_'+k,g4BE[k][0],G.tst[k]?'ずみ':'',G.tst[k]||G.td?'off':'')).join('')}</div><div class="bc one">${B('back','もどる')}</div>`;
  else if(G.st=='atk'){const j=gmJudge(gmSel()),u=j.ok&&G.used.has(j.f),sh=j.ok&&G.last&&j.el.some(x=>G.last.el.includes(x));h=`<div class="bw sm"><p>${G.sel.length?gmSel().map(gmShow).join(' ＋ ')+(j.ok?` → <b>${j.f}　${j.n}</b>`:''):'札をえらんで、物質を作ろう'}</p><p class="nt">${u?'もう使った物質。ほかの物を作ろう':j.ok?(sh?`同じ元素をふくむので、${G.ch+2}連鎖！`:G.last?'連鎖は とぎれる':'作れる！'):j.m||(G.last?`連鎖のコツ：${G.last.el.join('・')} をふくむ物質`:G.known?`弱点：${g4BT[gmTop(G)]}になる物質`:'')}</p></div><div class="bh">${G.hand.map((c,i)=>`<button data-x="c_${i}" aria-pressed="${G.sel.includes(i)}" class="${G.sel.includes(i)?'on':''}" aria-label="${gmShow(c.k)}">${gmCard(c.k)}</button>`).join('')}</div><div class="bc thr">${B('back','もどる')}${B('rdw','ひき直す','1ターン使う')}${B('fire','ぶつける！','',j.ok&&!u?'hot':'off')}</div>`}
  else if(G.st=='grd'){const d=G.gd,c=g4BA[d.k][0],R=c.slice(0,-1),Z=c.length;let o='';R.forEach((n,i)=>{const rr=24+i*13;o+=`<circle cx="100" cy="100" r="${rr}" fill="none" stroke="#6fa0c4" stroke-width="1.5"/>`;for(let q=0;q<n;q++){const a=q/n*6.283-1.57;o+=`<circle cx="${100+Math.cos(a)*rr}" cy="${100+Math.sin(a)*rr}" r="3.4" fill="#9fc7e6"/>`}});const rr=78;o+=`<circle cx="100" cy="100" r="${rr}" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="${d.n?'0':'5 6'}"/><circle cx="100" cy="100" r="16" fill="#ffb98a"/><text x="100" y="98" text-anchor="middle" font-size="13" font-weight="800" fill="#16324a">${d.k}</text><text x="100" y="110" text-anchor="middle" font-size="9" font-weight="700" fill="#16324a">${g4BN[d.k]}+</text>`;for(let q=0;q<8;q++){const a=q/8*6.283-1.57,on=q<d.n;o+=`<g data-x="e_${q}" style="cursor:pointer"><circle cx="${100+Math.cos(a)*rr}" cy="${100+Math.sin(a)*rr}" r="17" fill="transparent"/><circle cx="${100+Math.cos(a)*rr}" cy="${100+Math.sin(a)*rr}" r="10.5" fill="${on?'#ffcf3d':'#0b2c47'}" stroke="${on?'#16324a':'#9fc7e6'}" stroke-width="2"${on?'':' stroke-dasharray="3 3"'}/><text x="${100+Math.cos(a)*rr}" y="${104+Math.sin(a)*rr}" text-anchor="middle" font-size="12" font-weight="800" fill="${on?'#16324a':'#9fc7e6'}">${on?'−':'＋'}</text></g>`}
@@ -871,16 +893,22 @@ function gmUI(){const G=GM,e=$('bt');if(!G.on)return;gmTell();const B=(x,t,s='',
  e.innerHTML=hd+h}
 /* 1ターンの終わり：ゴーレムの番 */
 function gmTurn(ok){const G=GM;if(G.hp<=0)return;G.td=0;G.tc++;
- if(G.raise){const k=G.raise;if(!ok)gmLine(`ゴーレムの こうげき！　${k}原子が 飛んできた！`,()=>{G.sh=.6;G.fl=.25;G.raise=null;beep(70,.6,'sawtooth',36);if(!window.chemrun?.god)life--;hud();if(life<=0){G.ln=[];mode='over';setTimeout(over,900)}},1.5);G.raise=null;G.rs=k;if(!ok)G.raise=k}
- else if(G.tc%3==2){const k=pickR(Object.keys(g4BA).filter(x=>x!=G.rs));gmLine(`ゴーレムが ${k}原子を 振りかぶった！　つぎに 投げてくる！`,()=>{G.raise=k;beep(200,.5,'sawtooth',420)},1.9)}
+ if(G.raise){const k=G.raise;if(!ok)gmLine(`${k}原子が 直撃！　${g4TA[k]}`,()=>{G.sh=.6;G.fl=.25;G.raise=null;beep(70,.6,'sawtooth',36);if(!window.chemrun?.god)life--;hud();if(life<=0){G.ln=[];mode='over';setTimeout(over,900)}},2.3);G.raise=null;G.rs=k;if(!ok)G.raise=k}
+ else if(G.tc%3==2){const k=pickR(Object.keys(g4BA).filter(x=>x!=G.rs));gmLine(`ゴーレムは ${g4TH[k]}、${k}原子を 振りかぶった！`,()=>{G.raise=k;beep(200,.5,'sawtooth',420)},2.4)}
+ else if(G.tc%3==1){if(!G.gq?.length)G.gq=shuf(g4GG);let o=G.gq.pop();if(G.gl===0&&!o[2]){const i=G.gq.findIndex(q=>q[2]);if(i>=0){G.gq.push(o);o=G.gq.splice(i,1)[0]}}G.gl=o[2];gmLine('ゴーレムが 何か 言いだした…',()=>{G.gg=o;G.gt=0;beep(260,.25,'square',390)},1.2);gmLine('',()=>{if(G.on&&mode=='gem')G.st='gag'},0);return}
  gmLine('',()=>{if(G.on&&mode=='gem'){G.st='cmd';gmDeal()}},0)}
 function gmHit(d,o={}){const G=GM;G.hp-=d;G.hitT=.5;G.sh=.15+Math.min(.45,d*.008);G.fl=o.w?.25:0;G.pop={t:'−'+d,l:1.4,w:o.w};beep(o.w?95:140,.35,'sawtooth',45);if(G.hp<=0){G.raise=null;gmLine(`${g4BT[gmTop(G)]}の体が くずれおちた！`,()=>{G.fl=.5;beep(330,.5,'triangle',990)},1.7);gmLine(`${g4BT[gmTop(G)]}：${g4BY[gmTop(G)]}。`,null,2.8);
-  if(G.n>2)gmLine('結晶ゴーレムを たおした！',()=>{G.end=2.4;beep(440,.2);setTimeout(()=>beep(880,.5),180)},2);else gmLine('ゴーレムは べつの結晶で 体を組み直した！　ひと息ついて、ライフが1つ回復した。',()=>{G.n++;G.mx=G.hp=[34,38,42,46][G.n];G.known=0;G.tst={};G.td=0;G.tc=0;if(life<LC)life++;hud();beep(220,.6,'sawtooth',90);G.fl=.3},2.4),gmLine('',()=>{G.st='cmd';gmDeal()},0)}}
+  if(G.n>2)gmLine('ゴーレム「いい ツッコミだった…。おまえに 背中を あずけよう」',null,2.6),gmLine('結晶ゴーレムを たおした！',()=>{G.end=2.4;beep(440,.2);setTimeout(()=>beep(880,.5),180)},2);else gmLine('ゴーレムは べつの結晶で 体を組み直した！　ひと息ついて、ライフが1つ回復した。',()=>{G.n++;G.mx=G.hp=[34,38,42,46][G.n];G.known=0;G.tst={};G.td=0;G.tc=0;if(life<LC)life++;hud();beep(220,.6,'sawtooth',90);G.fl=.3},2.4),gmLine('',()=>{G.st='cmd';gmDeal()},0)}}
 /* ボタンの処理 */
 function gmAct(x){const G=GM;if(mode!='gem'||!G.on||G.end)return;if(G.st=='msg'||G.ln.length){if(x=='skip')G.t=0;return}
  const go=()=>{G.st='msg';G.cur='';G.t=0};
  if(x=='back'){G.st='cmd';G.sel=[]}else if(x=='exm'||x=='atk')G.st=x;
  else if(x.startsWith('t_')){const k=x.slice(2);if(G.td||G.tst[k])return;const t=gmTop(G),o=g4BE[k][1][t];G.td=1;go();gmLine(g4BE[k][0]+'！',()=>{G.ex={k,t:0,v:o[1],c:t};beep(k=='hm'?900:420,.2,'triangle',k=='hm'?400:700)},1.3);gmLine(o[0],()=>{G.tst[k]=1;if(o[1]&&(k=='el'||k=='aq'))beep(990,.25)},2.3);gmLine('',()=>{G.st='cmd'},0)}
+ else if(x=='tuk'||x=='una'){const o=G.gg,ok=(x=='tuk')==!!o[2],C=()=>{G.gg=null;if(G.hp>0)gmLine('',()=>{if(G.on&&mode=='gem'){G.st='cmd';gmDeal()}},0)};tally('boss4',ok?1:0);go();
+  if(ok&&o[2]){gmLine(`「${o[3]}」`,()=>{G.nn=1.5;G.gg=null;if(G.sp<3)G.sp++;gmHit(8,{w:1});beep(1200,.12,'square',300);C()},3)}
+  else if(ok){gmLine(`「たしかに！」　${o[3]}`,()=>{if(G.sp<3)G.sp++;beep(660,.3,'triangle',990)},3);gmLine('ゴーレムは てれて、ちょっと うれしそうだ。',C,1.5)}
+  else if(o[2]){gmLine('だれも つっこまないので、ゴーレムは 得意げだ。体力が 少し回復した。',()=>{G.hp=Math.min(G.mx,G.hp+5)},2);gmLine(`本当は… ${o[3]}`,C,3)}
+  else{gmLine(`「合ってるもん…」　${o[3]}`,()=>{G.hp=Math.min(G.mx,G.hp+5);beep(170,.3,'square',90)},3);gmLine('ゴーレムは すねて 体力が 少し回復した。',C,1.5)}}
  else if(x.startsWith('c_')){const i=+x.slice(2),q=G.sel.indexOf(i);if(q>=0)G.sel.splice(q,1);else if(G.sel.length<6)G.sel.push(i);beep(420+G.sel.length*60,.06)}
  else if(x=='rdw'){go();gmLine('札を ぜんぶ ひき直した。',()=>{G.hand=[];gmDeal()},1);gmTurn(0)}
  else if(x=='fire'){const j=gmJudge(gmSel());if(!j.ok||G.used.has(j.f))return;const t=gmTop(G),w=j.t==t,sh=G.last&&j.el.some(e=>G.last.el.includes(e));G.ch=sh?G.ch+1:0;const m=[1,1.5,2,2.5][Math.min(3,G.ch)],d=Math.round((11+(Math.min(j.N,6)-2)*3)*(w?1.7:j.t=='co'?1:.4)*(j.sp?1.6:1)*m);G.used.add(j.f);G.last=j;G.hand=G.hand.filter((_,i)=>!G.sel.includes(i));G.sel=[];tally('boss4',w?1:0);go();
@@ -897,8 +925,8 @@ function gmAct(x){const G=GM;if(mode!='gem'||!G.on||G.end)return;if(G.st=='msg'|
   if(ok){gmLine(`${q.f} は ${q.p?'極性':'無極性'}分子！　${q.p?'極性':'無極性'}ビーム はっしゃ！`,()=>{G.shot={t:0,f:q.f,w:1,bm:1};beep(300,.7,'sawtooth',1500)},1.5);gmLine(q.w+'。'+(q.h?`さらに 水素結合で 威力アップ！`:''),()=>{gmHit(q.h?36:30,{w:1});if(G.hp>0)gmTurn(0)},2.8)}
   else{gmLine(`ビームは 曲がって はずれた。${q.w}。${q.p?'極性':'無極性'}分子だ。`,()=>{beep(170,.3,'square',90);G.sp=1},3);gmTurn(0)}}
  gmUI()}
-function gmStep(dt){if(mode!='gem'||!GM.on)return;const G=GM;for(const k of['sh','fl','hitT'])if(G[k]>0)G[k]-=dt;if(G.pop&&(G.pop.l-=dt)<0)G.pop=null;if(G.ex&&(G.ex.t+=dt)>3.2)G.ex=null;if(G.shot&&(G.shot.t+=dt)>.6)G.shot=null;G.arm+=((G.raise?1:0)-G.arm)*Math.min(1,dt*5);{const l=gmLay(),v=Math.min(1,dt*7);G.ly+=(l.ty-G.ly)*v;G.lk+=(l.tk-G.lk)*v}
- if(G.end){if((G.end-=dt)<=0){G.end=0;gmReset();mode='play';P.x=B3+3000;P.vx=0;P.inv=now+1;cam=P.x-W*.42;good('boss4','ゴーレムの粒がきれいに積み重なって、結晶の階段になった。登ってゴールへ')}return}
+function gmStep(dt){if(mode!='gem'||!GM.on)return;const G=GM;for(const k of['sh','fl','hitT','nn'])if(G[k]>0)G[k]-=dt;G.gt+=dt;if(G.pop&&(G.pop.l-=dt)<0)G.pop=null;if(G.ex&&(G.ex.t+=dt)>3.2)G.ex=null;if(G.shot&&(G.shot.t+=dt)>.6)G.shot=null;G.arm+=((G.raise?1:0)-G.arm)*Math.min(1,dt*5);{const l=gmLay(),v=Math.min(1,dt*7);G.ly+=(l.ty-G.ly)*v;G.lk+=(l.tk-G.lk)*v}
+ if(G.end){if((G.end-=dt)<=0){G.end=0;gmReset();mode='play';P.x=B3+3000;P.vx=0;P.inv=now+1;cam=P.x-W*.42;good('boss4','粒が規則正しく並んで、ゴーレムはじょうぶな結晶になった。「オレを踏み台にしろ！」　登ってゴールへ')}return}
  if(G.st=='msg'||G.ln.length){G.st=G.st=='cmd'&&G.ln.length?'msg':G.st;G.t-=dt;if(G.t<=0){const o=G.ln.shift();if(!o){if(G.st=='msg'&&!G.end)G.st='cmd'}else{if(o.t)G.cur=o.t;G.t=o.s;o.f?.()}if(G.on&&mode=='gem')gmUI()}}}
 /* ゴーレムの体。d=くずれ具合（0〜1）、f=こぶしを上げる度合い */
 const GB=(()=>{const L=[],add=(t,x0,y0,nx,ny)=>{for(let y=0;y<ny;y++)for(let x=0;x<nx;x++)L.push([x0+x,y0+y,t])};add(0,-1.7,0,1,2);add(0,-.7,0,1,2);add(0,.7,0,1,2);add(0,1.7,0,1,2);add(0,-2,2,5,4);add(0,-2.5,6,6,1);add(1,-1,7.2,3,1);add(1,-1.5,8.2,4,2);return L})();
@@ -910,6 +938,18 @@ function gmBody(x,y,k,d,f,joy){const z=11.5*k,st=['#5b7686','#6b8899','#7f9cab']
  for(const[i,[a,b,t]]of GB.entries())ball(x+a*z*(t?1:1),y-(b+.55)*z+(b>2?br:0),i,a,b);
  const hy=y-8.95*z+br;box(x-1.75*z,hy-.62*z,3.5*z,1.25*z,.5*z,'#10262e',2);for(const s of[-1,1]){if(joy){g.beginPath();g.arc(x+s*z*.85,hy+.15*z,z*.38,Math.PI,0);L(3,'#ffe27a')}else{glow(x+s*z*.85,hy,z*.9,'#ff6a4a',.8);poly([[x+s*z*.3,hy+.1*z],[x+s*z*1.45,hy-.42*z],[x+s*z*1.3,hy+.34*z]],'#ffb08a',0)}}
  if(d>.3&&!joy)for(let i=0;i<5;i++){const u=(now*.5+i/5)%1;g.globalAlpha=1-u;circ(x+(i-2)*z*1.6,y-3*z+u*3*z,z*.18,'#9fb6c2',0);g.globalAlpha=1}}
+/* 倒したあと：四つんばいになって、足・背中・頭を階段に差し出すゴーレム */
+function gmStair(X){const dk='#24414c',cr=['#5fa9e6','#8fd0f5','#ffcf3d'],[a,b,c]=[0,1,2].map(stepY),T=age('boss4'),on=P.on&&P.x>X-8&&P.x<X+190&&P.y<290?Math.max(0,Math.min(2,Math.floor((P.x-X)/60))):-1,jy=T>2.2,
+ row=(x,y,n,m,q)=>{for(let w=0;w<m;w++)for(let i=0;i<n;i++)orb(x+10+i*20,y+10+w*19,9.8,cr[(i+w+q)%3],2)},B=(x,y,w,h,R)=>box(x,y,w,h,R,dk,3),limb=p=>{for(const[w,f]of[[25,INK],[19,dk]]){g.beginPath();p.forEach((q,i)=>i?g.lineTo(...q):g.moveTo(...q));g.lineWidth=w;g.strokeStyle=f;g.stroke()}},fist=(x,y)=>{circ(x,y,16,dk,3);for(const[i,[u,v]]of[[-7,-6],[7,-6],[-7,7],[7,7]].entries())orb(x+u,y+v,7.6,cr[i%3],2)};
+ g.save();g.beginPath();g.rect(X-40,-200,280,500);g.clip();g.lineJoin=g.lineCap='round';
+ if(T>1.8){const q=Math.min(1,(T-1.8)*2.5);limb([[X+150,c+62],[X+176,c+30],[X+176+q*4,c+40-q*56]]);fist(X+180,c+40-q*58)}/* 奥の手は、がけをつかむ */
+ B(X+66,b+14,104,62,20);B(X+44,b+30,40,70,14);/* 胴と太もも */
+ B(X-5,a-1,68,46,13);row(X,a,3,2,0);B(X+57,b-1,66,76,15);row(X+60,b,3,4,1);
+ limb([[X+138,c+70],[X+150,c+96],[X+142,290]]);orb(X+139,c+76,10.5,cr[1],2);orb(X+149,c+94,10.5,cr[2],2);fist(X+142,285);/* 手前の腕 */
+ B(X+117,c-1,66,62,16);row(X+120,c,3,3,2);/* 頭 */
+ const hy=c+33+(on==2?2:0),hx=X+150;box(hx-27,hy-10,54,20,8,'#10262e',2.5);for(const v of[-1,1]){if(jy&&on!=2){g.beginPath();g.arc(hx+v*13,hy+4,7,Math.PI,0);L(3.4,'#ffe27a')}else if(on==2){g.beginPath();g.moveTo(hx+v*18,hy-5);g.lineTo(hx+v*8,hy);g.lineTo(hx+v*18,hy+5);L(3.2,'#ffe27a')}else circ(hx+v*13,hy,4,'#ffe27a',0)}
+ if(on==2)for(const v of[-1,1])poly([[hx+v*33,hy-16],[hx+v*38,hy-9],[hx+v*33,hy-5],[hx+v*29,hy-9]],'#bfe9ff',1.5);g.restore();
+ if(jy){const t=on==0?'足は まだ よゆう！':on==1?'背中も がんじょうだぞ':on==2?'あ、頭は やさしく…！':P.x>X+190?'また つっこみに 来いよ！':'オレを ふんでいけ！';txt(t,on==2?X+150:X+70,(on>=0?300+26:b-46)+Math.sin(now*3)*2,13,INK,'#fff')}}
 function gmLay(){const G=GM,w=cv.clientWidth||390,h=cv.clientHeight||600,top=($('say').offsetHeight||34)+($('say').offsetTop||8)+4,ls=w>h*1.15&&h<430,e=$('bt');e.classList.toggle('ls',ls);const a=ls?h-8:e.offsetTop-4,y0=top+38,rm=a-y0,gx=ls?(w-e.offsetWidth)/2:w/2,k=Math.max(.5,Math.min(2.3,rm/134,(ls?w-e.offsetWidth:w)/150)),y=y0+rm/2+59*k;/* 敵は、上の文とコマンドのあいだの真ん中。窓の高さが変わっても、なめらかに動かす */
  if(!G.ly||G.lw!=w+'x'+h){G.ly=y;G.lk=k;G.lw=w+'x'+h}return{w,h,top,ls,gx,ty:y,tk:k,gy:G.ly,gk:G.lk}}
 function drawGem(){g=G0;const d=cv.width/(cv.clientWidth||1),l=gmLay(),{w,h}=l,G=GM;if(!G.q)return;const sx=G.sh>0?(Math.random()-.5)*22*G.sh:0,t=gmTop(G),C0={ion:['#0d2f33','#1f6f63'],mol:['#1a2b4a','#2c6a8f'],cov:['#22222e','#5a5a72'],met:['#3a2a1c','#8a6238']}[G.known?t:'ion'];g.setTransform(d,0,0,d,sx*d,(G.sh>0?(Math.random()-.5)*16*G.sh:0)*d);g.lineJoin=g.lineCap='round';
@@ -924,6 +964,8 @@ function drawGem(){g=G0;const d=cv.width/(cv.clientWidth||1),l=gmLay(),{w,h}=l,G
   if(o.k=='hm'){const a=q<.35?-1.2+q*3.6:.06;g.save();g.translate(l.gx-88*k,l.gy-46*k);g.rotate(a);box(0,-4,50*k,8,2,'#b57a45',2);box(44*k,-15*k,20*k,30*k,3,'#8897a3',2.6);g.restore();if(q>.35&&q<.9)for(let i=0;i<8;i++){const z=i*.8,v=(q-.35)*130;circ(l.gx-30*k+Math.cos(z)*v,l.gy-46*k+Math.sin(z)*v*.6,4,o.c=='cov'?'#ffcf3d':'#dfe7ec',1.3)}}}
  if(G.shot){const o=G.shot,v=Math.min(1,o.t/.55),X0=l.ls?w*.6:w/2,Y0=l.ls?h*.6:h-10;if(o.bm){g.globalAlpha=1-Math.max(0,v-.7)/.3;g.beginPath();g.moveTo(X0,Y0);g.lineTo(l.gx,cy);L(34*(1-v*.4),'#8fd0f5');L(15*(1-v*.4),'#fff');g.globalAlpha=1}else{const X=X0+(l.gx-X0)*v,Y=Y0+(cy-Y0)*v-Math.sin(v*3.14)*50;glow(X,Y,52,o.w?'#ffcf3d':'#bff0e0',.9);orb(X,Y,27,o.w?'#ffcf3d':'#dff6ee',3);txt(o.f,X,Y+6,16,INK)}}
  if(G.pop){const o=G.pop,z=1+Math.max(0,o.l-1.15)*2;txt(o.t,l.gx,cy-20*k-(1.4-o.l)*26,(o.w?30:21)*z,o.w?'#a3162c':INK,'#fff')}
+ if(G.gg&&!G.end){const q=Math.min(1,G.gt*3),X=l.gx+56*k,Y=l.gy-96*k+Math.sin(now*5)*4,R=Math.max(21,23*k)*q;circ(X-R*.9,Y+R*.95,R*.16,'#fff',2);circ(X,Y,R,'#fff',3);g.font=`${R*1.1}px system-ui,sans-serif`;g.textAlign='center';g.fillStyle=INK;g.fillText(G.gg[0],X,Y+R*.39)}
+ if(G.nn>0){const q=Math.min(1,(1.5-G.nn)*7);/* ハリセン */g.save();g.translate(l.gx-74*k,cy-50*k);g.rotate(-1.1+1.5*q);for(let i=0;i<5;i++)poly([[0,0],[58*k,-16*k+i*7*k],[58*k,-9*k+i*7*k]],i%2?'#dfe7ec':'#fff',1.6);box(-16*k,-4*k,20*k,8*k,2,'#d9402b',2);g.restore();g.save();g.translate(l.gx-8*k,cy+4*k);g.rotate(-.12);g.globalAlpha=Math.min(1,G.nn*3);txt('なんでやねん！',0,0,Math.min(w*.105,46)*(1.7-.7*q),'#a3162c','#ffcf3d');g.restore();g.globalAlpha=1}
  if(G.end)txt('たおした！',w/2,h*.5,Math.min(38,w*.09),'#ffcf3d');
  if(G.fl>0){g.globalAlpha=Math.min(.7,G.fl);g.fillStyle='#fff';g.fillRect(-20,-20,w+40,h+40);g.globalAlpha=1}}
 $('bt').addEventListener('click',e=>{const b=e.target.closest('[data-x]');if(b){const x=b.dataset.x;gmAct(x);if(!x.startsWith('e_')&&!x.startsWith('p_')&&x!='skip')$('bt').querySelector(`[data-x="${x}"]`)?.focus({preventScroll:true})}});

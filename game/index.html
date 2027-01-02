@@ -1092,7 +1092,7 @@ function progress(){const all=FILMS.length,got=film.size,p=Math.floor(got/all*10
 /* 横向きは大きく映すので、高い所へ上るとカメラが上についていく */
 function camUp(d){if(!LSq.matches||zm<.98)return;const t=Math.max(H-360,H*.62-P.y);oy+=(t-oy)*Math.min(1,d*6)}
 /* ===== ランキング：GAME_API に集計用スクリプトのURLを入れると始まる ===== */
-const GAME_API='';let RK=null,rkTab='month',pushT=0;
+const GAME_API='https://script.google.com/macros/s/AKfycbzMK_kYjfsINUqbTk0UIYQafl3bLWuN9T9gcjbZ8pMocM0K3IikkrT3rePbqch_Tw/exec';let RK=null,rkTab='month',pushT=0;
 /* 訪問者カウンター：この端末が何人目かを覚え、来た人の累計と今日の人数を出す（名前や端末番号は送らない） */
 if(SITE&&GAME_API)(async()=>{try{const K1='bobobo-game-no',K2='bobobo-game-day',no=+localStorage.getItem(K1)||0,d=new Date(Date.now()+324e5).toISOString().slice(0,10),day=localStorage.getItem(K2)!=d;const r=await(await fetch(GAME_API+'?action=visit'+(no?'':'&first=1')+(day?'&day=1':''))).json();if(!r.ok||!(r.total>0))return;localStorage.setItem(K2,d);if(r.no)localStorage.setItem(K1,r.no);const B=n=>Object.assign(document.createElement('b'),{textContent:n.toLocaleString()}),e=$('vis');e.replaceChildren(...(r.no?['あなたは',B(r.no),'人目の研究員']:['これまでに',B(r.total),'人が来ました']),'　今日',B(Math.max(1,r.today)),'人');e.hidden=false}catch(e){}})();
 const points=()=>{syncCh();const c=Object.values(REC.ch||{});return c.filter(x=>x.c).length*10+c.filter(x=>x.p).length*5+film.size*5+[0,1,2,3].filter(a=>REC.clear[a]?.m).length*20};

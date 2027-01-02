@@ -1,9 +1,26 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T20:53:02.895Z",
+ "generatedAt": "2027-01-02T03:29:11.341Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
+  {
+   "id": "fVlH_wc5SGo",
+   "title": "【映像のみ】減圧沸騰（真空ポンプ）",
+   "publishedAt": "2027-01-02T03:00:13.000Z",
+   "unlisted": false,
+   "durationSec": 45,
+   "type": "映像のみ",
+   "experiment": "減圧沸騰（真空ポンプ）",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "BovX8A5bHUw"
+   ],
+   "pair": []
+  },
   {
    "id": "ZCexSy60GoI",
    "title": "【映像のみ】ダニエル電池と塩橋",
@@ -374,7 +391,9 @@
    "playlists": [
     "【字幕解説】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "fVlH_wc5SGo"
+   ],
    "pair": []
   },
   {
@@ -6608,7 +6627,7 @@
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 307
+   "videoCount": 308
   }
  ],
  "toc": [
@@ -9578,5 +9597,6 @@
   "66ナイロン選手権",
   "ヨウ素デンプン反応 加熱と冷却",
   "ナトリウムランプの観察"
- ]
+ ],
+ "order": {}
 }

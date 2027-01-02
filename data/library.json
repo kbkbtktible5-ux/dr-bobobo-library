@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-02T03:29:11.341Z",
+ "generatedAt": "2027-01-02T04:30:54.091Z",
  "channelId": "UCagTO2jzIUeXFFwJQIVhBiA",
  "feedbackUrl": "https://script.google.com/macros/s/AKfycbwvPETGowptsbb6EDgF6OPD_bbqLrpSxbprKPRyjoxN8LnCTVs7/exec",
  "videos": [
@@ -480,6 +480,21 @@
    "pair": []
   },
   {
+   "id": "mKzg4ykrqu0",
+   "title": "【字幕解説】電気分解　種々の溶液",
+   "publishedAt": "2026-11-23T03:57:13.000Z",
+   "unlisted": false,
+   "durationSec": 267,
+   "type": "字幕解説",
+   "experiment": "電気分解 種々の溶液",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "sEvoo4AWpAg",
    "title": "【字幕解説】ルミノール反応",
    "publishedAt": "2026-11-17T05:53:20.000Z",
@@ -686,7 +701,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "ZGecfK_gilc"
+   ],
    "pair": []
   },
   {
@@ -701,7 +718,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "xqnd38SeaaU"
+   ],
    "pair": []
   },
   {
@@ -761,7 +780,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "dfVq4yPwYrQ"
+   ],
    "pair": []
   },
   {
@@ -828,6 +849,72 @@
     "【字幕解説】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "ZGecfK_gilc",
+   "title": "【字幕解説】水素の燃焼",
+   "publishedAt": "2026-10-02T11:02:06.000Z",
+   "unlisted": false,
+   "durationSec": 25,
+   "type": "字幕解説",
+   "experiment": "水素の燃焼",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "QF2r_QlNK8M"
+   ],
+   "pair": []
+  },
+  {
+   "id": "xqnd38SeaaU",
+   "title": "【字幕解説】実験装置の組み立て",
+   "publishedAt": "2026-09-24T03:19:32.000Z",
+   "unlisted": false,
+   "durationSec": 127,
+   "type": "字幕解説",
+   "experiment": "実験装置の組み立て",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "TXDytqc3e0E"
+   ],
+   "pair": []
+  },
+  {
+   "id": "Ajs8js14k18",
+   "title": "【字幕解説】ハーバー・ボッシュ法（実験室）",
+   "publishedAt": "2026-09-23T01:28:37.000Z",
+   "unlisted": false,
+   "durationSec": 113,
+   "type": "字幕解説",
+   "experiment": "ハーバー・ボッシュ法（実験室）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "dfVq4yPwYrQ",
+   "title": "【字幕解説】海外で石鹸は泡立たない",
+   "publishedAt": "2026-09-07T13:35:20.000Z",
+   "unlisted": false,
+   "durationSec": 78,
+   "type": "字幕解説",
+   "experiment": "海外で石鹸は泡立たない",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "XU-uNffx7uw"
+   ],
    "pair": []
   },
   {
@@ -916,6 +1003,22 @@
    "pair": []
   },
   {
+   "id": "NAg7v6MnHzw",
+   "title": "標高3500mで炭酸水を開けると...(ヘンリーの法則)",
+   "publishedAt": "2026-08-19T22:24:31.000Z",
+   "unlisted": false,
+   "durationSec": 26,
+   "type": "ショート（推定）",
+   "experiment": "標高3500mで炭酸水を開けると...(ヘンリーの法則)",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集",
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "7aZ1W1aaGrE",
    "title": "【映像のみ】硫酸の滴定曲線の形は？",
    "publishedAt": "2026-08-18T03:00:19.000Z",
@@ -992,7 +1095,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "T4MbH0ekJdU"
+   ],
    "pair": []
   },
   {
@@ -1052,6 +1157,36 @@
    "durationSec": 45,
    "type": "映像のみ",
    "experiment": "ビタミンCは酸化防止剤(還元剤)",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "JlXpjIfIAvw",
+   "title": "【字幕解説】都市ガスの爆発(燃焼)",
+   "publishedAt": "2026-07-30T09:51:07.000Z",
+   "unlisted": false,
+   "durationSec": 74,
+   "type": "字幕解説",
+   "experiment": "都市ガスの爆発(燃焼)",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "Hj6pIU1K-0I",
+   "title": "標高3193mで炭酸水を開けると...(ヘンリーの法則)",
+   "publishedAt": "2026-07-30T03:00:01.000Z",
+   "unlisted": false,
+   "durationSec": 24,
+   "type": "ショート（推定）",
+   "experiment": "標高3193mで炭酸水を開けると...(ヘンリーの法則)",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -1234,6 +1369,24 @@
    "pair": []
   },
   {
+   "id": "T4MbH0ekJdU",
+   "title": "【字幕解説】針金は氷をすり抜ける（復氷）",
+   "publishedAt": "2026-07-11T07:32:55.000Z",
+   "unlisted": false,
+   "durationSec": 62,
+   "type": "字幕解説",
+   "experiment": "針金は氷をすり抜ける（復氷）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "gG-zSLoFdnY",
+    "gG-zSLoFdnY"
+   ],
+   "pair": []
+  },
+  {
    "id": "EFmTSi84oKw",
    "title": "【映像のみ】マッチ棒の乾留",
    "publishedAt": "2026-07-11T03:52:48.000Z",
@@ -1292,7 +1445,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "yHnTAy-OSSs"
+   ],
    "pair": []
   },
   {
@@ -1394,7 +1549,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "jJUNz5Zidf8"
+   ],
    "pair": []
   },
   {
@@ -1424,7 +1581,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "gx3VKR6Zm4s"
+   ],
    "pair": []
   },
   {
@@ -1439,7 +1598,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "NQmadVsPTrM"
+   ],
    "pair": []
   },
   {
@@ -1454,7 +1615,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "Nifv9Y6Xa_4"
+   ],
    "pair": []
   },
   {
@@ -1546,7 +1709,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "VFvLIo3tEs0"
+   ],
    "pair": []
   },
   {
@@ -1591,7 +1756,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "3tCtKGtZW_4"
+   ],
    "pair": []
   },
   {
@@ -1606,7 +1773,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "klFRPBJ4pDQ"
+   ],
    "pair": []
   },
   {
@@ -1685,7 +1854,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "xE-UxtB4s7c"
+   ],
    "pair": []
   },
   {
@@ -1700,7 +1871,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "buCxyZz_tPE"
+   ],
    "pair": []
   },
   {
@@ -1747,7 +1920,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "XACcSTX-tUY"
+   ],
    "pair": []
   },
   {
@@ -1762,7 +1937,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "wFFAL5f84Gw"
+   ],
    "pair": []
   },
   {
@@ -1777,7 +1954,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "ReNBV1jMbcs"
+   ],
    "pair": []
   },
   {
@@ -1843,6 +2022,24 @@
    "pair": []
   },
   {
+   "id": "jJUNz5Zidf8",
+   "title": "【字幕解説】あと2本入れたい",
+   "publishedAt": "2026-06-03T09:12:44.000Z",
+   "unlisted": false,
+   "durationSec": 91,
+   "type": "字幕解説",
+   "experiment": "あと2本入れたい",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "BRhnR4EvbRQ",
+    "BRhnR4EvbRQ"
+   ],
+   "pair": []
+  },
+  {
    "id": "2mpthWgCMTI",
    "title": "【映像のみ】マイクロピペット",
    "publishedAt": "2026-06-03T03:00:00.000Z",
@@ -1869,7 +2066,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "Yfo7IJupXlM"
+   ],
    "pair": []
   },
   {
@@ -1900,6 +2099,23 @@
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "Y-yqofBxym0"
+   ],
+   "pair": []
+  },
+  {
+   "id": "etqW4PofrTw",
+   "title": "【字幕解説】貝殻（炭酸カルシウム）の弱酸遊離反応",
+   "publishedAt": "2026-05-28T03:00:32.000Z",
+   "unlisted": false,
+   "durationSec": 76,
+   "type": "字幕解説",
+   "experiment": "貝殻（炭酸カルシウム）の弱酸遊離反応",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -1954,6 +2170,23 @@
    "pair": []
   },
   {
+   "id": "klFRPBJ4pDQ",
+   "title": "【字幕解説】油の乳化",
+   "publishedAt": "2026-05-24T03:00:37.000Z",
+   "unlisted": false,
+   "durationSec": 76,
+   "type": "字幕解説",
+   "experiment": "油の乳化",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "IwBApetuVWc"
+   ],
+   "pair": []
+  },
+  {
    "id": "7sjjEd-FwnU",
    "title": "【字幕解説】卵は乳化剤",
    "publishedAt": "2026-05-23T03:00:11.000Z",
@@ -1986,6 +2219,21 @@
    "variants": [
     "MSjErHesLUI"
    ],
+   "pair": []
+  },
+  {
+   "id": "mHbzjs7Kpo4",
+   "title": "【字幕解説】一酸化窒素と二酸化窒素の実験室的製法　銅と硝酸の反応",
+   "publishedAt": "2026-05-21T03:00:40.000Z",
+   "unlisted": false,
+   "durationSec": 45,
+   "type": "字幕解説",
+   "experiment": "一酸化窒素と二酸化窒素の実験室的製法 銅と硝酸の反応",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
    "pair": []
   },
   {
@@ -2056,6 +2304,40 @@
    "pair": []
   },
   {
+   "id": "Nifv9Y6Xa_4",
+   "title": "【字幕解説】観る沸点上昇",
+   "publishedAt": "2026-05-16T03:00:32.000Z",
+   "unlisted": false,
+   "durationSec": 78,
+   "type": "字幕解説",
+   "experiment": "観る沸点上昇",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "sRR4JLxaS8k"
+   ],
+   "pair": []
+  },
+  {
+   "id": "VFvLIo3tEs0",
+   "title": "【字幕解説】観る凝固点降下",
+   "publishedAt": "2026-05-15T03:00:21.000Z",
+   "unlisted": false,
+   "durationSec": 84,
+   "type": "字幕解説",
+   "experiment": "観る凝固点降下",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "G6WUYVsD0ro"
+   ],
+   "pair": []
+  },
+  {
    "id": "RSsEl_pAEKo",
    "title": "【字幕解説】硫化水素の実験室的製法",
    "publishedAt": "2026-05-14T04:46:03.000Z",
@@ -2066,6 +2348,22 @@
    "subject": "",
    "playlists": [
     "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "hd1430xtVJ0",
+   "title": "加熱中の気泡(水蒸気)",
+   "publishedAt": "2026-05-14T03:00:40.000Z",
+   "unlisted": false,
+   "durationSec": 19,
+   "type": "ショート（推定）",
+   "experiment": "加熱中の気泡(水蒸気)",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集",
+    "【映像のみ】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -2152,6 +2450,106 @@
    "pair": []
   },
   {
+   "id": "Yfo7IJupXlM",
+   "title": "【字幕解説】大気圧で缶を潰す",
+   "publishedAt": "2026-05-09T03:00:39.000Z",
+   "unlisted": false,
+   "durationSec": 34,
+   "type": "字幕解説",
+   "experiment": "大気圧で缶を潰す",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "qvKoL_dISzk"
+   ],
+   "pair": []
+  },
+  {
+   "id": "NQmadVsPTrM",
+   "title": "【字幕解説】アンモニアの実験室的製法",
+   "publishedAt": "2026-05-08T03:25:33.000Z",
+   "unlisted": false,
+   "durationSec": 70,
+   "type": "字幕解説",
+   "experiment": "アンモニアの実験室的製法",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "OAu9__c1oXA",
+    "OAu9__c1oXA"
+   ],
+   "pair": []
+  },
+  {
+   "id": "i7CvPHfTLvg",
+   "title": "【字幕解説】アルカリの語源は「灰の性質」",
+   "publishedAt": "2026-05-07T03:00:48.000Z",
+   "unlisted": false,
+   "durationSec": 68,
+   "type": "字幕解説",
+   "experiment": "アルカリの語源は「灰の性質」",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "gx3VKR6Zm4s",
+   "title": "【字幕解説】電気を通す電解質",
+   "publishedAt": "2026-05-06T00:56:11.000Z",
+   "unlisted": false,
+   "durationSec": 47,
+   "type": "字幕解説",
+   "experiment": "電気を通す電解質",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "OKTNnqipv7A",
+    "OKTNnqipv7A"
+   ],
+   "pair": []
+  },
+  {
+   "id": "R9npCAJ_TnY",
+   "title": "【字幕解説】鉄の燃焼速度",
+   "publishedAt": "2026-05-05T03:00:26.000Z",
+   "unlisted": false,
+   "durationSec": 22,
+   "type": "字幕解説",
+   "experiment": "鉄の燃焼速度",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "ReNBV1jMbcs",
+   "title": "【字幕解説】鉛蓄電池は強力",
+   "publishedAt": "2026-05-04T02:17:35.000Z",
+   "unlisted": false,
+   "durationSec": 68,
+   "type": "字幕解説",
+   "experiment": "鉛蓄電池は強力",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "mkr3GoFYWVU"
+   ],
+   "pair": []
+  },
+  {
    "id": "vfwPPFJxPQQ",
    "title": "【映像のみ】ゆで卵の硫化鉄",
    "publishedAt": "2026-05-03T03:01:04.000Z",
@@ -2162,6 +2560,23 @@
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "QGyzQzxr_QE"
+   ],
+   "pair": []
+  },
+  {
+   "id": "8NOwSOFFoTU",
+   "title": "【字幕解説】マイクロピペットの使い方",
+   "publishedAt": "2026-05-02T02:37:13.000Z",
+   "unlisted": false,
+   "durationSec": 113,
+   "type": "字幕解説",
+   "experiment": "マイクロピペットの使い方",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -2178,7 +2593,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "JlNeEzO9oUQ"
+   ],
    "pair": []
   },
   {
@@ -2192,6 +2609,23 @@
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "ocn9WoOF7qc"
+   ],
+   "pair": []
+  },
+  {
+   "id": "ZV5Yr_0zHUk",
+   "title": "【字幕解説】蒸発乾固（定性分析）",
+   "publishedAt": "2026-04-30T03:00:39.000Z",
+   "unlisted": false,
+   "durationSec": 37,
+   "type": "字幕解説",
+   "experiment": "蒸発乾固（定性分析）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -2240,7 +2674,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "Ny2K2_SQcvU"
+   ],
    "pair": []
   },
   {
@@ -2287,7 +2723,43 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
+   "variants": [
+    "vn1FDRebG9I"
+   ],
+   "pair": []
+  },
+  {
+   "id": "72wVrzLgszU",
+   "title": "【字幕解説】吸引ろ過",
+   "publishedAt": "2026-04-20T03:00:04.000Z",
+   "unlisted": false,
+   "durationSec": 66,
+   "type": "字幕解説",
+   "experiment": "吸引ろ過",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "XACcSTX-tUY",
+   "title": "【字幕解説】硫黄の青い炎",
+   "publishedAt": "2026-04-19T03:00:37.000Z",
+   "unlisted": false,
+   "durationSec": 44,
+   "type": "字幕解説",
+   "experiment": "硫黄の青い炎",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "uMTk5s0eQ7Y",
+    "uMTk5s0eQ7Y",
+    "uMTk5s0eQ7Y"
+   ],
    "pair": []
   },
   {
@@ -2303,6 +2775,26 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "yHnTAy-OSSs",
+   "title": "【字幕解説】蒸留サバイバル",
+   "publishedAt": "2026-04-15T03:01:04.000Z",
+   "unlisted": false,
+   "durationSec": 38,
+   "type": "字幕解説",
+   "experiment": "蒸留サバイバル",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "qXdFqJ5eLMM",
+    "qXdFqJ5eLMM",
+    "qXdFqJ5eLMM",
+    "qXdFqJ5eLMM"
+   ],
    "pair": []
   },
   {
@@ -2334,7 +2826,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "SiEpan6OpNs"
+   ],
    "pair": []
   },
   {
@@ -2402,6 +2896,96 @@
    "pair": []
   },
   {
+   "id": "j443QXmn1H8",
+   "title": "【字幕解説】油火災は水では消えない　極性分子と無極性分子",
+   "publishedAt": "2026-04-08T02:30:35.000Z",
+   "unlisted": false,
+   "durationSec": 27,
+   "type": "字幕解説",
+   "experiment": "油火災は水では消えない 極性分子と無極性分子",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "xE-UxtB4s7c",
+   "title": "【字幕解説】過酸化水素が手につくと",
+   "publishedAt": "2026-04-07T03:01:01.000Z",
+   "unlisted": false,
+   "durationSec": 31,
+   "type": "字幕解説",
+   "experiment": "過酸化水素が手につくと",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "TqiPtXvzWnY",
+    "TqiPtXvzWnY",
+    "TqiPtXvzWnY"
+   ],
+   "pair": []
+  },
+  {
+   "id": "buCxyZz_tPE",
+   "title": "【字幕解説】再結晶法",
+   "publishedAt": "2026-04-06T00:57:16.000Z",
+   "unlisted": false,
+   "durationSec": 31,
+   "type": "字幕解説",
+   "experiment": "再結晶法",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "cruSuVgQZ_E",
+    "cruSuVgQZ_E",
+    "cruSuVgQZ_E"
+   ],
+   "pair": []
+  },
+  {
+   "id": "3tCtKGtZW_4",
+   "title": "【字幕解説】テルミット反応",
+   "publishedAt": "2026-04-05T03:00:06.000Z",
+   "unlisted": false,
+   "durationSec": 29,
+   "type": "字幕解説",
+   "experiment": "テルミット反応",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "kR0Lzq6bwuQ",
+    "kR0Lzq6bwuQ",
+    "kR0Lzq6bwuQ"
+   ],
+   "pair": []
+  },
+  {
+   "id": "QGyzQzxr_QE",
+   "title": "【字幕解説】ゆで卵の硫化鉄",
+   "publishedAt": "2026-04-04T01:33:51.000Z",
+   "unlisted": false,
+   "durationSec": 23,
+   "type": "字幕解説",
+   "experiment": "ゆで卵の硫化鉄",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "vfwPPFJxPQQ",
+    "vfwPPFJxPQQ"
+   ],
+   "pair": []
+  },
+  {
    "id": "atGI26cLl-E",
    "title": "【字幕解説】乾燥剤の再生（炭酸カルシウムの熱分解）",
    "publishedAt": "2026-04-03T03:00:02.000Z",
@@ -2414,6 +2998,94 @@
     "【字幕解説】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "OfWADAvVGEQ",
+   "title": "【字幕解説】ペーパークロマトグラフィー",
+   "publishedAt": "2026-04-02T00:33:45.000Z",
+   "unlisted": false,
+   "durationSec": 53,
+   "type": "字幕解説",
+   "experiment": "ペーパークロマトグラフィー",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "Y-yqofBxym0",
+   "title": "【字幕解説】シーチキンランプ",
+   "publishedAt": "2026-04-01T00:34:16.000Z",
+   "unlisted": false,
+   "durationSec": 49,
+   "type": "字幕解説",
+   "experiment": "シーチキンランプ",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "aidMqoMaEdY",
+    "aidMqoMaEdY",
+    "aidMqoMaEdY"
+   ],
+   "pair": []
+  },
+  {
+   "id": "JlNeEzO9oUQ",
+   "title": "【字幕解説】サラダ油ランプ",
+   "publishedAt": "2026-03-30T22:53:55.000Z",
+   "unlisted": false,
+   "durationSec": 30,
+   "type": "字幕解説",
+   "experiment": "サラダ油ランプ",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "EoGOItEu5yk",
+    "EoGOItEu5yk"
+   ],
+   "pair": []
+  },
+  {
+   "id": "ocn9WoOF7qc",
+   "title": "【字幕解説】活性炭による色素の吸着",
+   "publishedAt": "2026-03-30T03:00:38.000Z",
+   "unlisted": false,
+   "durationSec": 32,
+   "type": "字幕解説",
+   "experiment": "活性炭による色素の吸着",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "nGmSfhrnxZU"
+   ],
+   "pair": []
+  },
+  {
+   "id": "wFFAL5f84Gw",
+   "title": "【字幕解説】昆布のヨウ素を可視化する",
+   "publishedAt": "2026-03-28T23:47:40.000Z",
+   "unlisted": false,
+   "durationSec": 70,
+   "type": "字幕解説",
+   "experiment": "昆布のヨウ素を可視化する",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "4ZUAJIDul0s",
+    "4ZUAJIDul0s",
+    "4ZUAJIDul0s"
+   ],
    "pair": []
   },
   {
@@ -2434,6 +3106,21 @@
    "pair": []
   },
   {
+   "id": "M11WogJCvQg",
+   "title": "【字幕解説】ハイターによるコーラの脱色　（次亜塩素酸の漂白作用）",
+   "publishedAt": "2026-03-27T02:24:48.000Z",
+   "unlisted": false,
+   "durationSec": 29,
+   "type": "字幕解説",
+   "experiment": "ハイターによるコーラの脱色 （次亜塩素酸の漂白作用）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "MhccExcjTLo",
    "title": "【映像のみ】鉄板の腐食実験（エバンスの実験）",
    "publishedAt": "2026-03-26T00:00:20.000Z",
@@ -2449,6 +3136,23 @@
    "pair": []
   },
   {
+   "id": "Ny2K2_SQcvU",
+   "title": "【字幕解説】試験管の口を下に下げる理由",
+   "publishedAt": "2026-03-25T23:30:20.000Z",
+   "unlisted": false,
+   "durationSec": 24,
+   "type": "字幕解説",
+   "experiment": "試験管の口を下に下げる理由",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "9fTGNhFVOjQ"
+   ],
+   "pair": []
+  },
+  {
    "id": "-6EDw1IKQkg",
    "title": "【映像のみ】鉄くぎの腐食（局部電池）",
    "publishedAt": "2026-03-25T00:00:00.000Z",
@@ -2461,6 +3165,162 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "DeOQsqx66bE",
+   "title": "【字幕解説】キップの装置",
+   "publishedAt": "2026-03-24T00:00:13.000Z",
+   "unlisted": false,
+   "durationSec": 52,
+   "type": "字幕解説",
+   "experiment": "キップの装置",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "NQdzpxsD2yo",
+   "title": "【字幕解説】アンモニアの検出反応（濃塩酸とアンモニアの反応）",
+   "publishedAt": "2026-03-23T00:00:23.000Z",
+   "unlisted": false,
+   "durationSec": 35,
+   "type": "字幕解説",
+   "experiment": "アンモニアの検出反応（濃塩酸とアンモニアの反応）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "bQvQDRixK0E",
+   "title": "【字幕解説】ガス中でのろうそくの炎",
+   "publishedAt": "2026-03-22T00:00:38.000Z",
+   "unlisted": false,
+   "durationSec": 33,
+   "type": "字幕解説",
+   "experiment": "ガス中でのろうそくの炎",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "Yv_XpqsUt7M",
+   "title": "【字幕解説】牛脂ろうそくを作る",
+   "publishedAt": "2026-03-21T00:00:39.000Z",
+   "unlisted": false,
+   "durationSec": 90,
+   "type": "字幕解説",
+   "experiment": "牛脂ろうそくを作る",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "vn1FDRebG9I",
+   "title": "【字幕解説】ウィスキーの蒸留",
+   "publishedAt": "2026-03-20T00:02:06.000Z",
+   "unlisted": false,
+   "durationSec": 91,
+   "type": "字幕解説",
+   "experiment": "ウィスキーの蒸留",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "8cqbUpE7NXQ",
+    "8cqbUpE7NXQ"
+   ],
+   "pair": []
+  },
+  {
+   "id": "6c9hobrxO8I",
+   "title": "【字幕解説】ゴム栓の穴あけ",
+   "publishedAt": "2026-03-19T05:30:27.000Z",
+   "unlisted": false,
+   "durationSec": 64,
+   "type": "字幕解説",
+   "experiment": "ゴム栓の穴あけ",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "Q-xnD05BE9k",
+   "title": "【字幕解説】せっけんと合成洗剤と硬水",
+   "publishedAt": "2026-03-18T10:12:59.000Z",
+   "unlisted": false,
+   "durationSec": 88,
+   "type": "字幕解説",
+   "experiment": "せっけんと合成洗剤と硬水",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "iZRECd1K-6U",
+   "title": "【字幕解説】アセチレンの性質と製法（カルシウムカーバイドと水の反応）",
+   "publishedAt": "2026-03-16T02:40:06.000Z",
+   "unlisted": false,
+   "durationSec": 94,
+   "type": "字幕解説",
+   "experiment": "アセチレンの性質と製法（カルシウムカーバイドと水の反応）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "no3pqNpA9bo",
+   "title": "【字幕解説】フェーリング反応（フェーリング液の還元）",
+   "publishedAt": "2026-03-14T05:09:06.000Z",
+   "unlisted": false,
+   "durationSec": 64,
+   "type": "字幕解説",
+   "experiment": "フェーリング反応（フェーリング液の還元）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "SiEpan6OpNs",
+   "title": "【字幕解説】ウィンクラー法　Winkler method",
+   "publishedAt": "2026-03-11T10:10:42.000Z",
+   "unlisted": false,
+   "durationSec": 156,
+   "type": "字幕解説",
+   "experiment": "ウィンクラー法 Winkler method",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "Kq7pvm5hfCE",
+    "Kq7pvm5hfCE"
+   ],
    "pair": []
   },
   {
@@ -2626,7 +3486,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "CMEPRTm2QR8"
+   ],
    "pair": []
   },
   {
@@ -2920,7 +3782,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "2SsvaKSFZ-s"
+   ],
    "pair": []
   },
   {
@@ -2950,7 +3814,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "PX0eVIOAjSI"
+   ],
    "pair": []
   },
   {
@@ -3155,6 +4021,72 @@
    "pair": []
   },
   {
+   "id": "9y2ct-xKbSU",
+   "title": "【字幕解説】オムツの吸水性ポリマー",
+   "publishedAt": "2025-11-11T09:49:58.000Z",
+   "unlisted": false,
+   "durationSec": 143,
+   "type": "字幕解説",
+   "experiment": "オムツの吸水性ポリマー",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "kzvbCPxhDsE",
+   "title": "【字幕付き】本当に混ざってる？",
+   "publishedAt": "2025-11-10T03:01:01.000Z",
+   "unlisted": false,
+   "durationSec": 61,
+   "type": "ショート（推定）",
+   "experiment": "本当に混ざってる？",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "2SsvaKSFZ-s",
+   "title": "【字幕解説】吸水性ポリマー",
+   "publishedAt": "2025-11-09T03:00:07.000Z",
+   "unlisted": false,
+   "durationSec": 69,
+   "type": "字幕解説",
+   "experiment": "吸水性ポリマー",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "RfuhoE0MUOo",
+    "RfuhoE0MUOo"
+   ],
+   "pair": []
+  },
+  {
+   "id": "ZIgP5oWRl8w",
+   "title": "【字幕解説】血液にオキシドールをかけると…",
+   "publishedAt": "2025-11-08T02:42:44.000Z",
+   "unlisted": false,
+   "durationSec": 29,
+   "type": "字幕解説",
+   "experiment": "血液にオキシドールをかけると…",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "B-h66uPbHJM",
+    "yygFXpg3jfM"
+   ],
+   "pair": []
+  },
+  {
    "id": "y2AlYr9jNHQ",
    "title": "【映像のみ】液体窒素の反応集",
    "publishedAt": "2025-11-06T03:01:13.000Z",
@@ -3167,6 +4099,44 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "CMEPRTm2QR8",
+   "title": "【字幕解説】陽イオンの系統分析（解答編）",
+   "publishedAt": "2025-11-05T03:00:26.000Z",
+   "unlisted": false,
+   "durationSec": 193,
+   "type": "字幕解説",
+   "experiment": "陽イオンの系統分析（解答編）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "5Vg3J_T_7N4",
+    "5Vg3J_T_7N4",
+    "5Vg3J_T_7N4",
+    "5Vg3J_T_7N4"
+   ],
+   "pair": []
+  },
+  {
+   "id": "PX0eVIOAjSI",
+   "title": "【字幕解説】66ナイロンの合成",
+   "publishedAt": "2025-11-04T03:00:36.000Z",
+   "unlisted": false,
+   "durationSec": 100,
+   "type": "字幕解説",
+   "experiment": "66ナイロンの合成",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "VHf4o6qykeA",
+    "VHf4o6qykeA"
+   ],
    "pair": []
   },
   {
@@ -3311,7 +4281,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "klaKw-cUdQ0"
+   ],
    "pair": []
   },
   {
@@ -3412,6 +4384,68 @@
    "durationSec": 54,
    "type": "字幕解説",
    "experiment": "混ぜるな危険を可視化する",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "bE9tS_4j6PA",
+   "title": "【字幕解説】リンの太陽",
+   "publishedAt": "2025-10-16T08:00:42.000Z",
+   "unlisted": false,
+   "durationSec": 49,
+   "type": "字幕解説",
+   "experiment": "リンの太陽",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "XAyV_LfHyNQ"
+   ],
+   "pair": []
+  },
+  {
+   "id": "RZQbfBPWo8A",
+   "title": "【字幕解説】二酸化窒素の製法　ルシャトリエの原理",
+   "publishedAt": "2025-10-16T03:00:33.000Z",
+   "unlisted": false,
+   "durationSec": 65,
+   "type": "字幕解説",
+   "experiment": "二酸化窒素の製法 ルシャトリエの原理",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "xx-Anbys31w",
+   "title": "【字幕解説】斜方硫黄の作成",
+   "publishedAt": "2025-10-15T03:01:19.000Z",
+   "unlisted": false,
+   "durationSec": 64,
+   "type": "字幕解説",
+   "experiment": "斜方硫黄の作成",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "V0ZGWGJM2eQ",
+   "title": "【字幕解説】チューブが絡まると…",
+   "publishedAt": "2025-10-14T03:00:37.000Z",
+   "unlisted": false,
+   "durationSec": 48,
+   "type": "字幕解説",
+   "experiment": "チューブが絡まると…",
    "subject": "",
    "playlists": [
     "【字幕解説】化学　実験集"
@@ -3577,6 +4611,24 @@
    "pair": []
   },
   {
+   "id": "klaKw-cUdQ0",
+   "title": "【字幕解説】ニトロベンゼンの合成",
+   "publishedAt": "2025-09-24T03:00:59.000Z",
+   "unlisted": false,
+   "durationSec": 101,
+   "type": "字幕解説",
+   "experiment": "ニトロベンゼンの合成",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "5SM2BO1xWk4",
+    "5SM2BO1xWk4"
+   ],
+   "pair": []
+  },
+  {
    "id": "boTm01TCIVg",
    "title": "【字幕解説】酢酸は燃える",
    "publishedAt": "2025-09-16T03:20:01.000Z",
@@ -3652,7 +4704,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "EN189Lazk6c"
+   ],
    "pair": []
   },
   {
@@ -3747,7 +4801,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "UK3JvGpT-cY"
+   ],
    "pair": []
   },
   {
@@ -3762,7 +4818,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "6MzLI-7aFXc"
+   ],
    "pair": []
   },
   {
@@ -3781,6 +4839,21 @@
    "pair": []
   },
   {
+   "id": "DIVKgGWEY34",
+   "title": "【字幕解説】牛乳(コロイド)からチーズをつくる",
+   "publishedAt": "2025-08-26T03:00:13.000Z",
+   "unlisted": false,
+   "durationSec": 134,
+   "type": "字幕解説",
+   "experiment": "牛乳(コロイド)からチーズをつくる",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "XcMZYU7c2jM",
    "title": "【映像のみ】マシュマロを減圧すると…",
    "publishedAt": "2025-08-25T03:00:36.000Z",
@@ -3792,7 +4865,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "9Rhlin1DHK4"
+   ],
    "pair": []
   },
   {
@@ -3807,7 +4882,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "uZ6-_ek7QF0"
+   ],
    "pair": []
   },
   {
@@ -3837,7 +4914,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "Kj40mGrZP7E"
+   ],
    "pair": []
   },
   {
@@ -3884,7 +4963,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "Z48Jm8rxdL8"
+   ],
    "pair": []
   },
   {
@@ -3914,7 +4995,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "gRn-VYLGGKA"
+   ],
    "pair": []
   },
   {
@@ -3929,7 +5012,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "nb4z2I7iJnM"
+   ],
    "pair": []
   },
   {
@@ -3959,7 +5044,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "npstNaNSUeQ"
+   ],
    "pair": []
   },
   {
@@ -4038,7 +5125,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "18IS-HWYAaE"
+   ],
    "pair": []
   },
   {
@@ -4087,6 +5176,21 @@
    "pair": []
   },
   {
+   "id": "sM9fr2OEiVc",
+   "title": "【字幕解説】直線型クルックス管",
+   "publishedAt": "2025-08-04T09:01:18.000Z",
+   "unlisted": false,
+   "durationSec": 39,
+   "type": "字幕解説",
+   "experiment": "直線型クルックス管",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "moSXaduz2s8",
    "title": "【映像のみ】セロハンテープに濃硫酸を加えると…",
    "publishedAt": "2025-08-04T03:01:00.000Z",
@@ -4104,6 +5208,23 @@
    "pair": []
   },
   {
+   "id": "EN189Lazk6c",
+   "title": "【字幕解説】羽根車・回転車付きクルックス管",
+   "publishedAt": "2025-08-03T09:00:14.000Z",
+   "unlisted": false,
+   "durationSec": 45,
+   "type": "字幕解説",
+   "experiment": "羽根車・回転車付きクルックス管",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "fVSRyd_0MuY"
+   ],
+   "pair": []
+  },
+  {
    "id": "ucDwGpXoKg0",
    "title": "【映像のみ】脱脂綿に濃硫酸を加えると…",
    "publishedAt": "2025-08-03T03:01:02.000Z",
@@ -4117,6 +5238,24 @@
    ],
    "variants": [
     "CtJc7tEyseQ"
+   ],
+   "pair": []
+  },
+  {
+   "id": "UK3JvGpT-cY",
+   "title": "【字幕解説】気体のスペクトル",
+   "publishedAt": "2025-08-02T10:55:27.000Z",
+   "unlisted": false,
+   "durationSec": 136,
+   "type": "字幕解説",
+   "experiment": "気体のスペクトル",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "2q2-zkHxxrw",
+    "2q2-zkHxxrw"
    ],
    "pair": []
   },
@@ -4153,6 +5292,39 @@
    "pair": []
   },
   {
+   "id": "95dgP0LSl1Y",
+   "title": "【映像のみ】レーザーポインターを人に向けてはいけない",
+   "publishedAt": "2025-07-27T02:06:59.000Z",
+   "unlisted": false,
+   "durationSec": 23,
+   "type": "映像のみ",
+   "experiment": "レーザーポインターを人に向けてはいけない",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "6MzLI-7aFXc",
+   "title": "【字幕解説】ナトリウムランプの観察",
+   "publishedAt": "2025-07-26T10:52:57.000Z",
+   "unlisted": false,
+   "durationSec": 89,
+   "type": "字幕解説",
+   "experiment": "ナトリウムランプの観察",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "IffKxNNKvFU",
+    "IffKxNNKvFU"
+   ],
+   "pair": []
+  },
+  {
    "id": "eNP62EyrKdI",
    "title": "標高3000mで炭酸水を開ける（ヘンリーの法則）",
    "publishedAt": "2025-07-22T06:29:06.000Z",
@@ -4168,6 +5340,21 @@
    "pair": []
   },
   {
+   "id": "piFmSF19wzA",
+   "title": "【字幕解説】デュマ法による分子量測定　Molecular weight measurement by Dumas method",
+   "publishedAt": "2025-07-17T01:26:38.000Z",
+   "unlisted": false,
+   "durationSec": 157,
+   "type": "字幕解説",
+   "experiment": "デュマ法による分子量測定 Molecular weight measurement by Dumas method",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "BON9okX0kmk",
    "title": "山頂で炭酸水を開くと...",
    "publishedAt": "2025-07-06T06:33:38.000Z",
@@ -4178,6 +5365,306 @@
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "9Rhlin1DHK4",
+   "title": "【字幕解説】マシュマロを減圧すると…",
+   "publishedAt": "2025-06-21T07:45:47.000Z",
+   "unlisted": false,
+   "durationSec": 89,
+   "type": "字幕解説",
+   "experiment": "マシュマロを減圧すると…",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "XcMZYU7c2jM",
+    "XcMZYU7c2jM",
+    "XcMZYU7c2jM",
+    "XcMZYU7c2jM"
+   ],
+   "pair": []
+  },
+  {
+   "id": "w1r95kfjnwI",
+   "title": "【字幕解説】ヨードホルム反応　iodoform reaction",
+   "publishedAt": "2025-06-02T21:00:31.000Z",
+   "unlisted": false,
+   "durationSec": 78,
+   "type": "字幕解説",
+   "experiment": "ヨードホルム反応 iodoform reaction",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "vpJ4elo1HBA",
+   "title": "【字幕解説】実験室の甘い花火",
+   "publishedAt": "2025-06-01T02:40:16.000Z",
+   "unlisted": false,
+   "durationSec": 74,
+   "type": "字幕解説",
+   "experiment": "実験室の甘い花火",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "kzJ4-vqCZ-c",
+   "title": "【字幕解説】手のひら水素燃焼",
+   "publishedAt": "2025-05-31T07:08:04.000Z",
+   "unlisted": false,
+   "durationSec": 37,
+   "type": "字幕解説",
+   "experiment": "手のひら水素燃焼",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "Z73NnIkhX6w",
+   "title": "【字幕解説】銀鏡反応",
+   "publishedAt": "2025-05-28T07:11:49.000Z",
+   "unlisted": false,
+   "durationSec": 160,
+   "type": "字幕解説",
+   "experiment": "銀鏡反応",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "GOEAxhI0a88",
+   "title": "【字幕解説】エタノールの分子内脱水",
+   "publishedAt": "2025-05-27T10:17:44.000Z",
+   "unlisted": false,
+   "durationSec": 241,
+   "type": "字幕解説",
+   "experiment": "エタノールの分子内脱水",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "Z48Jm8rxdL8",
+   "title": "【字幕解説】メタンの実験室的製法",
+   "publishedAt": "2025-05-16T23:56:22.000Z",
+   "unlisted": false,
+   "durationSec": 86,
+   "type": "字幕解説",
+   "experiment": "メタンの実験室的製法",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "TSDBoJHBH-o",
+    "TSDBoJHBH-o",
+    "TSDBoJHBH-o",
+    "TSDBoJHBH-o"
+   ],
+   "pair": []
+  },
+  {
+   "id": "H9ggKcQMDDQ",
+   "title": "【字幕解説】酢酸と無水酢酸2",
+   "publishedAt": "2025-05-16T02:51:58.000Z",
+   "unlisted": false,
+   "durationSec": 109,
+   "type": "字幕解説",
+   "experiment": "酢酸と無水酢酸2",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "o4XhQRIbCzs",
+   "title": "【字幕解説】酢酸と無水酢酸1",
+   "publishedAt": "2025-05-15T11:25:17.000Z",
+   "unlisted": false,
+   "durationSec": 96,
+   "type": "字幕解説",
+   "experiment": "酢酸と無水酢酸1",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "uZ6-_ek7QF0",
+   "title": "【映像のみ】酢酸と無水酢酸",
+   "publishedAt": "2025-05-15T10:23:12.000Z",
+   "unlisted": false,
+   "durationSec": 208,
+   "type": "映像のみ",
+   "experiment": "酢酸と無水酢酸",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "bCBkN8yLb8M",
+    "bCBkN8yLb8M",
+    "bCBkN8yLb8M",
+    "bCBkN8yLb8M"
+   ],
+   "pair": []
+  },
+  {
+   "id": "Kj40mGrZP7E",
+   "title": "【字幕解説】マッチはやすりで火がつくか",
+   "publishedAt": "2025-05-06T02:03:01.000Z",
+   "unlisted": false,
+   "durationSec": 80,
+   "type": "字幕解説",
+   "experiment": "マッチはやすりで火がつくか",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "9FaDUjbmtCk",
+    "9FaDUjbmtCk",
+    "9FaDUjbmtCk",
+    "9FaDUjbmtCk"
+   ],
+   "pair": []
+  },
+  {
+   "id": "EW_Rcg5BksA",
+   "title": "【字幕解説】マッチのカッコいいつけかた",
+   "publishedAt": "2025-05-05T02:11:26.000Z",
+   "unlisted": false,
+   "durationSec": 115,
+   "type": "字幕解説",
+   "experiment": "マッチのカッコいいつけかた",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "uJ5RkNXBPvg",
+   "title": "【字幕解説】硬水と軟水を加熱すると…",
+   "publishedAt": "2025-05-04T23:52:55.000Z",
+   "unlisted": false,
+   "durationSec": 56,
+   "type": "字幕解説",
+   "experiment": "硬水と軟水を加熱すると…",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "gRn-VYLGGKA",
+   "title": "【字幕解説】銀箔は本当に銀なのか",
+   "publishedAt": "2025-05-03T03:05:07.000Z",
+   "unlisted": false,
+   "durationSec": 65,
+   "type": "字幕解説",
+   "experiment": "銀箔は本当に銀なのか",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "b_uV5nRNNmY",
+    "b_uV5nRNNmY",
+    "b_uV5nRNNmY",
+    "b_uV5nRNNmY"
+   ],
+   "pair": []
+  },
+  {
+   "id": "OFrLAqU0XhM",
+   "title": "【字幕解説】ニトロ化合物（TNT）の性質",
+   "publishedAt": "2025-04-29T11:18:11.000Z",
+   "unlisted": false,
+   "durationSec": 141,
+   "type": "字幕解説",
+   "experiment": "ニトロ化合物（TNT）の性質",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "mcYYUQcLc4c",
+   "title": "【字幕解説】トリニトロトルエン（TNT）",
+   "publishedAt": "2025-04-29T04:20:37.000Z",
+   "unlisted": false,
+   "durationSec": 26,
+   "type": "字幕解説",
+   "experiment": "トリニトロトルエン（TNT）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "nb4z2I7iJnM",
+   "title": "【字幕解説】失敗しない単斜硫黄の作り方",
+   "publishedAt": "2025-04-24T03:00:49.000Z",
+   "unlisted": false,
+   "durationSec": 111,
+   "type": "字幕解説",
+   "experiment": "失敗しない単斜硫黄の作り方",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "9mbytATa1f0",
+    "9mbytATa1f0",
+    "9mbytATa1f0",
+    "9mbytATa1f0"
+   ],
+   "pair": []
+  },
+  {
+   "id": "nRgIy_pGoKg",
+   "title": "【字幕解説】ひだおりろ紙の折り方",
+   "publishedAt": "2025-04-22T12:26:49.000Z",
+   "unlisted": false,
+   "durationSec": 80,
+   "type": "字幕解説",
+   "experiment": "ひだおりろ紙の折り方",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -4203,6 +5690,21 @@
    "pair": []
   },
   {
+   "id": "0Dnko4W-1d4",
+   "title": "【映像のみ】卵はどちらが乳化剤？",
+   "publishedAt": "2025-04-05T01:46:03.000Z",
+   "unlisted": false,
+   "durationSec": 35,
+   "type": "映像のみ",
+   "experiment": "卵はどちらが乳化剤？",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "GSLNw5JNt_s",
    "title": "温泉ガスの硫黄",
    "publishedAt": "2025-04-03T03:00:18.000Z",
@@ -4216,6 +5718,26 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "npstNaNSUeQ",
+   "title": "【字幕解説】信号反応",
+   "publishedAt": "2025-04-02T03:00:44.000Z",
+   "unlisted": false,
+   "durationSec": 113,
+   "type": "字幕解説",
+   "experiment": "信号反応",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "k5DBWGFXRAQ",
+    "k5DBWGFXRAQ",
+    "k5DBWGFXRAQ",
+    "k5DBWGFXRAQ"
+   ],
    "pair": []
   },
   {
@@ -4243,6 +5765,24 @@
    "experiment": "ジオードは地球の宝箱",
    "subject": "",
    "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "C2HnPAgloZI"
+   ],
+   "pair": []
+  },
+  {
+   "id": "87vki4SKTnk",
+   "title": "飛行機の防除雪氷作業　#アルコール #プロピレングリコール",
+   "publishedAt": "2025-03-31T03:00:05.000Z",
+   "unlisted": false,
+   "durationSec": 26,
+   "type": "ショート（推定）",
+   "experiment": "飛行機の防除雪氷作業",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集",
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
@@ -4322,7 +5862,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "Q2pHyTnnLRA"
+   ],
    "pair": []
   },
   {
@@ -4401,6 +5943,36 @@
    "pair": []
   },
   {
+   "id": "id2aZ3rmgmc",
+   "title": "【字幕解説】濃硫酸の薄めかた",
+   "publishedAt": "2025-03-22T01:10:14.000Z",
+   "unlisted": false,
+   "durationSec": 107,
+   "type": "字幕解説",
+   "experiment": "濃硫酸の薄めかた",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "ShJTIjrTYIM",
+   "title": "【字幕解説】牛乳に濃硫酸を加えると",
+   "publishedAt": "2025-03-21T09:00:30.000Z",
+   "unlisted": false,
+   "durationSec": 33,
+   "type": "字幕解説",
+   "experiment": "牛乳に濃硫酸を加えると",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "rqVZvQPh0nA",
    "title": "【映像のみ】氷に硫酸を加えると",
    "publishedAt": "2025-03-20T09:01:06.000Z",
@@ -4436,6 +6008,41 @@
    "pair": []
   },
   {
+   "id": "zdcVNhUXRzo",
+   "title": "【映像のみ】BZ反応（倍速版）",
+   "publishedAt": "2025-03-13T09:01:21.000Z",
+   "unlisted": false,
+   "durationSec": 114,
+   "type": "映像のみ",
+   "experiment": "BZ反応（倍速版）",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "18IS-HWYAaE",
+   "title": "【字幕解説】幾何学の結晶　方解石",
+   "publishedAt": "2025-03-12T08:17:55.000Z",
+   "unlisted": false,
+   "durationSec": 100,
+   "type": "字幕解説",
+   "experiment": "幾何学の結晶 方解石",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "vX-k_tsAHQA",
+    "vX-k_tsAHQA",
+    "vX-k_tsAHQA",
+    "vX-k_tsAHQA"
+   ],
+   "pair": []
+  },
+  {
    "id": "gQ730ci8qbg",
    "title": "【映像のみ】BZ反応(ノーカット)",
    "publishedAt": "2025-03-11T15:00:51.000Z",
@@ -4448,6 +6055,23 @@
     "【映像のみ】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "C2HnPAgloZI",
+   "title": "【字幕解説】ジオードは地球の宝箱",
+   "publishedAt": "2025-03-11T13:10:44.000Z",
+   "unlisted": false,
+   "durationSec": 62,
+   "type": "字幕解説",
+   "experiment": "ジオードは地球の宝箱",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "aQxMU-785k0"
+   ],
    "pair": []
   },
   {
@@ -4499,6 +6123,51 @@
    "pair": []
   },
   {
+   "id": "G7Dha0agSMA",
+   "title": "鍾乳洞の石筍　#龍ヶ岩洞",
+   "publishedAt": "2025-02-23T03:00:12.000Z",
+   "unlisted": false,
+   "durationSec": 15,
+   "type": "ショート（推定）",
+   "experiment": "鍾乳洞の石筍",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "XCYe2PbF4No",
+   "title": "硫化鉄と黄鉄鉱",
+   "publishedAt": "2025-02-22T06:21:35.000Z",
+   "unlisted": false,
+   "durationSec": 12,
+   "type": "ショート（推定）",
+   "experiment": "硫化鉄と黄鉄鉱",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "ZI8zhdQkfkY",
+   "title": "【字幕付き】水の色を変える魔法！（試薬が余ったので）",
+   "publishedAt": "2025-02-20T03:09:14.000Z",
+   "unlisted": false,
+   "durationSec": 66,
+   "type": "ショート（推定）",
+   "experiment": "水の色を変える魔法！（試薬が余ったので）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "EVkosJhES6Y",
    "title": "ホウケイ酸ガラス　#名古屋市科学館",
    "publishedAt": "2025-02-20T03:00:16.000Z",
@@ -4509,6 +6178,163 @@
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "nwu1zgIXFRk",
+   "title": "【字幕解説】蛍石CaF2に詳しくなろう",
+   "publishedAt": "2025-02-15T11:33:43.000Z",
+   "unlisted": false,
+   "durationSec": 240,
+   "type": "字幕解説",
+   "experiment": "蛍石CaF2に詳しくなろう",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "W4BA89RQGtQ",
+   "title": "煙と凝結　#かまど地獄",
+   "publishedAt": "2025-02-11T02:54:20.000Z",
+   "unlisted": false,
+   "durationSec": 33,
+   "type": "ショート（推定）",
+   "experiment": "煙と凝結",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "vIdpycbRwsk",
+   "title": "竜巻ラボ　#名古屋市科学館",
+   "publishedAt": "2025-02-10T03:00:46.000Z",
+   "unlisted": false,
+   "durationSec": 11,
+   "type": "ショート（推定）",
+   "experiment": "竜巻ラボ",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "IKcIVfRtHOQ",
+   "title": "【字幕解説】シリカゲルに詳しくなろう",
+   "publishedAt": "2025-02-04T08:00:18.000Z",
+   "unlisted": false,
+   "durationSec": 364,
+   "type": "字幕解説",
+   "experiment": "シリカゲルに詳しくなろう",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "fBmbnuFTDoI",
+   "title": "【字幕解説】ヨウ素時計反応",
+   "publishedAt": "2025-02-02T23:17:53.000Z",
+   "unlisted": false,
+   "durationSec": 319,
+   "type": "字幕解説",
+   "experiment": "ヨウ素時計反応",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "Q2pHyTnnLRA",
+   "title": "【字幕解説】硫黄に詳しくなろう",
+   "publishedAt": "2025-02-02T22:10:35.000Z",
+   "unlisted": false,
+   "durationSec": 358,
+   "type": "字幕解説",
+   "experiment": "硫黄に詳しくなろう",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "Vl8ZcPYTJtQ",
+    "Vl8ZcPYTJtQ"
+   ],
+   "pair": []
+  },
+  {
+   "id": "cX2VJjyHxWQ",
+   "title": "【映像のみ】時計反応　ノーカットver",
+   "publishedAt": "2025-01-31T13:57:40.000Z",
+   "unlisted": false,
+   "durationSec": 388,
+   "type": "映像のみ",
+   "experiment": "時計反応 ノーカットver",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "4ztNwcWk5HI",
+   "title": "【字幕解説】ガラスをつくる　Make  glass",
+   "publishedAt": "2025-01-26T01:27:42.000Z",
+   "unlisted": false,
+   "durationSec": 150,
+   "type": "字幕解説",
+   "experiment": "ガラスをつくる Make glass",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "f72d9VDimDE"
+   ],
+   "pair": []
+  },
+  {
+   "id": "f72d9VDimDE",
+   "title": "【映像のみ】ガラスをつくる　Make glass",
+   "publishedAt": "2025-01-24T23:09:04.000Z",
+   "unlisted": false,
+   "durationSec": 150,
+   "type": "映像のみ",
+   "experiment": "ガラスをつくる Make glass",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "4ztNwcWk5HI"
+   ],
+   "pair": []
+  },
+  {
+   "id": "fTixYT3Am9s",
+   "title": "【字幕付き】しょうゆに塩酸を加えると",
+   "publishedAt": "2025-01-18T09:59:02.000Z",
+   "unlisted": false,
+   "durationSec": 84,
+   "type": "ショート（推定）",
+   "experiment": "しょうゆに塩酸を加えると",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
    ],
    "variants": [],
    "pair": []
@@ -4525,7 +6351,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "aE2XkbcYDyA"
+   ],
    "pair": []
   },
   {
@@ -4555,7 +6383,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "siLrFvGmXlU"
+   ],
    "pair": []
   },
   {
@@ -4571,6 +6401,40 @@
     "【字幕解説】化学　実験集"
    ],
    "variants": [],
+   "pair": []
+  },
+  {
+   "id": "aE2XkbcYDyA",
+   "title": "【解説付き】積もった雪を融かすには…",
+   "publishedAt": "2025-01-12T02:41:41.000Z",
+   "unlisted": false,
+   "durationSec": 118,
+   "type": "ショート（推定）",
+   "experiment": "積もった雪を融かすには…",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "NpsEKc0PopQ"
+   ],
+   "pair": []
+  },
+  {
+   "id": "siLrFvGmXlU",
+   "title": "【解説付き】ポップコーンはなぜ爆ぜる",
+   "publishedAt": "2025-01-11T09:01:01.000Z",
+   "unlisted": false,
+   "durationSec": 80,
+   "type": "ショート（推定）",
+   "experiment": "ポップコーンはなぜ爆ぜる",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "v9wwIlTlwCc"
+   ],
    "pair": []
   },
   {
@@ -4677,7 +6541,9 @@
    "playlists": [
     "【映像のみ】化学　実験集"
    ],
-   "variants": [],
+   "variants": [
+    "CmQI79W-5ic"
+   ],
    "pair": []
   },
   {
@@ -4818,6 +6684,950 @@
    "pair": []
   },
   {
+   "id": "XaUSTRMQbbI",
+   "title": "【映像のみ】バイルシュタイン試験",
+   "publishedAt": "2024-12-26T09:00:28.000Z",
+   "unlisted": false,
+   "durationSec": 40,
+   "type": "映像のみ",
+   "experiment": "バイルシュタイン試験",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "C4I_2sdMSlM"
+   ],
+   "pair": []
+  },
+  {
+   "id": "pT_qPkYRfI8",
+   "title": "【映像のみ】酸素の製法　オキシドールの分解",
+   "publishedAt": "2024-12-25T09:00:52.000Z",
+   "unlisted": false,
+   "durationSec": 57,
+   "type": "映像のみ",
+   "experiment": "酸素の製法 オキシドールの分解",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "TZuYliIeH-Q",
+   "title": "【映像のみ】二酸化窒素の溶解性",
+   "publishedAt": "2024-12-24T09:00:35.000Z",
+   "unlisted": false,
+   "durationSec": 76,
+   "type": "映像のみ",
+   "experiment": "二酸化窒素の溶解性",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "6bReQPs6GS4"
+   ],
+   "pair": []
+  },
+  {
+   "id": "qVw2xgKli6A",
+   "title": "【解説付き】酸素の実験室的製法　（塩素酸カリウム＋酸化マンガン）",
+   "publishedAt": "2024-12-23T08:00:41.000Z",
+   "unlisted": false,
+   "durationSec": 53,
+   "type": "ショート（推定）",
+   "experiment": "酸素の実験室的製法 （塩素酸カリウム＋酸化マンガン）",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "YPzay860mho",
+   "title": "【映像のみ】メタノールによる酸化銅の還元",
+   "publishedAt": "2024-12-22T05:37:31.000Z",
+   "unlisted": false,
+   "durationSec": 52,
+   "type": "映像のみ",
+   "experiment": "メタノールによる酸化銅の還元",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "WwFcZjQb6n4"
+   ],
+   "pair": []
+  },
+  {
+   "id": "D1gEGPYzVI4",
+   "title": "【解説付き】サイフォンによるコーヒー抽出",
+   "publishedAt": "2024-12-21T03:00:14.000Z",
+   "unlisted": false,
+   "durationSec": 97,
+   "type": "ショート（推定）",
+   "experiment": "サイフォンによるコーヒー抽出",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "O8FrrRqFwTE",
+   "title": "【解説付き】酸素の実験室的製法　酸化マンガンによるオキシドールの分解",
+   "publishedAt": "2024-12-20T03:00:18.000Z",
+   "unlisted": false,
+   "durationSec": 67,
+   "type": "ショート（推定）",
+   "experiment": "酸素の実験室的製法 酸化マンガンによるオキシドールの分解",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "6bReQPs6GS4",
+   "title": "【字幕解説】二酸化窒素の溶解性",
+   "publishedAt": "2024-12-19T08:28:32.000Z",
+   "unlisted": false,
+   "durationSec": 75,
+   "type": "字幕解説",
+   "experiment": "二酸化窒素の溶解性",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "TZuYliIeH-Q"
+   ],
+   "pair": []
+  },
+  {
+   "id": "C4I_2sdMSlM",
+   "title": "【解説付き】バイルシュタイン試験",
+   "publishedAt": "2024-12-18T08:00:15.000Z",
+   "unlisted": false,
+   "durationSec": 40,
+   "type": "ショート（推定）",
+   "experiment": "バイルシュタイン試験",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "XaUSTRMQbbI"
+   ],
+   "pair": []
+  },
+  {
+   "id": "CmQI79W-5ic",
+   "title": "【解説付き】さらし粉を用いた塩素の製法",
+   "publishedAt": "2024-12-17T09:00:20.000Z",
+   "unlisted": false,
+   "durationSec": 79,
+   "type": "ショート（推定）",
+   "experiment": "さらし粉を用いた塩素の製法",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "RHjbY5xHvBM",
+    "RHjbY5xHvBM",
+    "RHjbY5xHvBM",
+    "RHjbY5xHvBM"
+   ],
+   "pair": []
+  },
+  {
+   "id": "pb4N7y_PkA4",
+   "title": "【字幕解説】温度による二酸化窒素の平衡移動",
+   "publishedAt": "2024-12-16T08:00:38.000Z",
+   "unlisted": false,
+   "durationSec": 110,
+   "type": "字幕解説",
+   "experiment": "温度による二酸化窒素の平衡移動",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "WwFcZjQb6n4",
+   "title": "【解説付き】メタノールによる酸化銅の還元",
+   "publishedAt": "2024-12-15T05:27:55.000Z",
+   "unlisted": false,
+   "durationSec": 51,
+   "type": "ショート（推定）",
+   "experiment": "メタノールによる酸化銅の還元",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "YPzay860mho"
+   ],
+   "pair": []
+  },
+  {
+   "id": "9_xKdBDWopM",
+   "title": "【映像のみ】ネスラー試薬の反応",
+   "publishedAt": "2024-12-13T09:00:08.000Z",
+   "unlisted": false,
+   "durationSec": 42,
+   "type": "映像のみ",
+   "experiment": "ネスラー試薬の反応",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "dIKKWnJ0VHk"
+   ],
+   "pair": []
+  },
+  {
+   "id": "dIKKWnJ0VHk",
+   "title": "【解説付き】ネスラー試薬の反応",
+   "publishedAt": "2024-12-11T09:06:30.000Z",
+   "unlisted": false,
+   "durationSec": 42,
+   "type": "ショート（推定）",
+   "experiment": "ネスラー試薬の反応",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "9_xKdBDWopM"
+   ],
+   "pair": []
+  },
+  {
+   "id": "u2uRwadI6o8",
+   "title": "【映像のみ】手指消毒ジェット　FINGER DISINFECTION JET",
+   "publishedAt": "2024-12-01T09:01:01.000Z",
+   "unlisted": false,
+   "durationSec": 68,
+   "type": "映像のみ",
+   "experiment": "手指消毒ジェット FINGER DISINFECTION JET",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "0QgpgGigJpU"
+   ],
+   "pair": []
+  },
+  {
+   "id": "xgdFyCuE8Z4",
+   "title": "【映像のみ】温度による拡散速度の違い",
+   "publishedAt": "2024-12-01T09:00:58.000Z",
+   "unlisted": false,
+   "durationSec": 25,
+   "type": "映像のみ",
+   "experiment": "温度による拡散速度の違い",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "yygFXpg3jfM",
+   "title": "【映像のみ】血液にオキシドールをかけると…",
+   "publishedAt": "2024-12-01T09:00:56.000Z",
+   "unlisted": false,
+   "durationSec": 29,
+   "type": "映像のみ",
+   "experiment": "血液にオキシドールをかけると…",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "ZIgP5oWRl8w",
+    "B-h66uPbHJM"
+   ],
+   "pair": []
+  },
+  {
+   "id": "tVzS0LaBExE",
+   "title": "【映像のみ】都市ガスの燃焼と爆発",
+   "publishedAt": "2024-12-01T09:00:54.000Z",
+   "unlisted": false,
+   "durationSec": 66,
+   "type": "映像のみ",
+   "experiment": "都市ガスの燃焼と爆発",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "xDD9_8lus_8",
+   "title": "【映像のみ】カニ缶からの学び　Learning from canned crabs",
+   "publishedAt": "2024-12-01T09:00:54.000Z",
+   "unlisted": false,
+   "durationSec": 116,
+   "type": "映像のみ",
+   "experiment": "カニ缶からの学び Learning from canned crabs",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "p2tyUm5c1AA",
+   "title": "【映像のみ】カルキ抜きの還元作用",
+   "publishedAt": "2024-12-01T09:00:50.000Z",
+   "unlisted": false,
+   "durationSec": 32,
+   "type": "映像のみ",
+   "experiment": "カルキ抜きの還元作用",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "o8AJErkK8Ro",
+   "title": "【映像のみ】オキシクリーンの二段階中和（炭酸ナトリウムの2段階中和）",
+   "publishedAt": "2024-12-01T09:00:50.000Z",
+   "unlisted": false,
+   "durationSec": 108,
+   "type": "映像のみ",
+   "experiment": "オキシクリーンの二段階中和（炭酸ナトリウムの2段階中和）",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "ctvMgNtrMTE",
+   "title": "【映像のみ】燃料電池の観察",
+   "publishedAt": "2024-12-01T09:00:40.000Z",
+   "unlisted": false,
+   "durationSec": 42,
+   "type": "映像のみ",
+   "experiment": "燃料電池の観察",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "PUwijFrdIPo",
+   "title": "【映像のみ】チョーク(炭酸カルシウム)に塩酸をかけると…（弱酸遊離）",
+   "publishedAt": "2024-12-01T09:00:33.000Z",
+   "unlisted": false,
+   "durationSec": 60,
+   "type": "映像のみ",
+   "experiment": "チョーク(炭酸カルシウム)に塩酸をかけると…（弱酸遊離）",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "V4WbYCn2Tpg",
+   "title": "【映像のみ】パインでゼリーは作れない You can't make jelly out of pineapple.",
+   "publishedAt": "2024-12-01T09:00:28.000Z",
+   "unlisted": false,
+   "durationSec": 70,
+   "type": "映像のみ",
+   "experiment": "パインでゼリーは作れない You can't make jelly out of pineapple.",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "bwRnGEUXNa0"
+   ],
+   "pair": []
+  },
+  {
+   "id": "UT-J5zD8aLM",
+   "title": "【映像のみ】様々な溶液の電気分解　Electrolysis of various solutions",
+   "publishedAt": "2024-12-01T09:00:28.000Z",
+   "unlisted": false,
+   "durationSec": 166,
+   "type": "映像のみ",
+   "experiment": "様々な溶液の電気分解 Electrolysis of various solutions",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "wA5ySup_4iE"
+   ],
+   "pair": []
+  },
+  {
+   "id": "G9x7zJZjfHY",
+   "title": "【映像のみ】ヨウ素の昇華　Iodine sublimation",
+   "publishedAt": "2024-12-01T09:00:26.000Z",
+   "unlisted": false,
+   "durationSec": 40,
+   "type": "映像のみ",
+   "experiment": "ヨウ素の昇華 Iodine sublimation",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "VHxUSuoj1EE"
+   ],
+   "pair": []
+  },
+  {
+   "id": "SXpOkx9I_oM",
+   "title": "【映像のみ】無電解メッキで黄銅をつくる　Making brass with electroless plating",
+   "publishedAt": "2024-12-01T09:00:23.000Z",
+   "unlisted": false,
+   "durationSec": 80,
+   "type": "映像のみ",
+   "experiment": "無電解メッキで黄銅をつくる Making brass with electroless plating",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "tmjfDJFR-KY"
+   ],
+   "pair": []
+  },
+  {
+   "id": "SL18EN-MLBE",
+   "title": "【映像のみ】ヨウ素によるチオ硫酸イオンの濃度決定",
+   "publishedAt": "2024-12-01T09:00:23.000Z",
+   "unlisted": false,
+   "durationSec": 49,
+   "type": "映像のみ",
+   "experiment": "ヨウ素によるチオ硫酸イオンの濃度決定",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "HYybylcitx4",
+   "title": "【映像のみ】ボルタ電池をつくる",
+   "publishedAt": "2024-12-01T09:00:22.000Z",
+   "unlisted": false,
+   "durationSec": 49,
+   "type": "映像のみ",
+   "experiment": "ボルタ電池をつくる",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "bAOdeQHmnpE"
+   ],
+   "pair": []
+  },
+  {
+   "id": "LEhZTCg5E38",
+   "title": "【映像のみ】ガスバーナーは友達　Gas burners are friends",
+   "publishedAt": "2024-12-01T09:00:19.000Z",
+   "unlisted": false,
+   "durationSec": 79,
+   "type": "映像のみ",
+   "experiment": "ガスバーナーは友達 Gas burners are friends",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "06OgvyJfHlE"
+   ],
+   "pair": []
+  },
+  {
+   "id": "Af-xf8bFRJ0",
+   "title": "【映像のみ】アルカリ金属の反応",
+   "publishedAt": "2024-12-01T09:00:17.000Z",
+   "unlisted": false,
+   "durationSec": 200,
+   "type": "映像のみ",
+   "experiment": "アルカリ金属の反応",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "Eojg_AY5X6Y",
+   "title": "【映像のみ】ヨウ素滴定　Iodometric titration",
+   "publishedAt": "2024-12-01T09:00:14.000Z",
+   "unlisted": false,
+   "durationSec": 117,
+   "type": "映像のみ",
+   "experiment": "ヨウ素滴定 Iodometric titration",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "GCg76jGux5Y"
+   ],
+   "pair": []
+  },
+  {
+   "id": "DzNwWuoWyGo",
+   "title": "【映像のみ】スクロースと濃硫酸の反応",
+   "publishedAt": "2024-12-01T09:00:13.000Z",
+   "unlisted": false,
+   "durationSec": 80,
+   "type": "映像のみ",
+   "experiment": "スクロースと濃硫酸の反応",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "4oTXxQTgjA8",
+   "title": "【映像のみ】超音波洗浄機の力を可視化する　Visualizing the power of ultrasonic cleaning machines",
+   "publishedAt": "2024-12-01T09:00:04.000Z",
+   "unlisted": false,
+   "durationSec": 51,
+   "type": "映像のみ",
+   "experiment": "超音波洗浄機の力を可視化する Visualizing the power of ultrasonic cleaning machines",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "ay-pb2Vr5vM",
+   "title": "【解説付き】マキネッタの原理",
+   "publishedAt": "2024-11-28T08:00:02.000Z",
+   "unlisted": false,
+   "durationSec": 114,
+   "type": "ショート（推定）",
+   "experiment": "マキネッタの原理",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "CZ0JF6OxM6Q",
+   "title": "【解説付き】燃料電池を眺める",
+   "publishedAt": "2024-11-26T09:00:19.000Z",
+   "unlisted": false,
+   "durationSec": 42,
+   "type": "ショート（推定）",
+   "experiment": "燃料電池を眺める",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "wA5ySup_4iE",
+   "title": "【解説付き】様々な溶液の電気分解　Electrolysis of various solutions",
+   "publishedAt": "2024-11-22T23:45:04.000Z",
+   "unlisted": false,
+   "durationSec": 162,
+   "type": "ショート（推定）",
+   "experiment": "様々な溶液の電気分解 Electrolysis of various solutions",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "UT-J5zD8aLM"
+   ],
+   "pair": []
+  },
+  {
+   "id": "p12Gr9TqI0I",
+   "title": "【解説付き】チョーク(炭酸カルシウム)に塩酸をかけると…（弱酸遊離）　Ingredients of chalk",
+   "publishedAt": "2024-11-20T09:01:01.000Z",
+   "unlisted": false,
+   "durationSec": 60,
+   "type": "ショート（推定）",
+   "experiment": "チョーク(炭酸カルシウム)に塩酸をかけると…（弱酸遊離） Ingredients of chalk",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "bwRnGEUXNa0",
+   "title": "【解説付き】パインでゼリーは作れない You can't make jelly out of pineapple.",
+   "publishedAt": "2024-11-18T09:00:40.000Z",
+   "unlisted": false,
+   "durationSec": 70,
+   "type": "ショート（推定）",
+   "experiment": "パインでゼリーは作れない You can't make jelly out of pineapple.",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "V4WbYCn2Tpg"
+   ],
+   "pair": []
+  },
+  {
+   "id": "B-h66uPbHJM",
+   "title": "【解説付き】血液にオキシドールをかけると…",
+   "publishedAt": "2024-11-16T09:00:10.000Z",
+   "unlisted": false,
+   "durationSec": 29,
+   "type": "ショート（推定）",
+   "experiment": "血液にオキシドールをかけると…",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "ZIgP5oWRl8w",
+    "yygFXpg3jfM"
+   ],
+   "pair": []
+  },
+  {
+   "id": "dGehVkixles",
+   "title": "【解説付き】カニ缶から学ぶ　Learning from canned crabs",
+   "publishedAt": "2024-11-15T09:00:43.000Z",
+   "unlisted": false,
+   "durationSec": 100,
+   "type": "ショート（推定）",
+   "experiment": "カニ缶から学ぶ Learning from canned crabs",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "sE-jBxjjq64",
+   "title": "【解説付き】※音量注意　超音波洗浄機の力を可視化する　Visualizing the power of ultrasonic cleaning machines",
+   "publishedAt": "2024-11-14T09:01:01.000Z",
+   "unlisted": false,
+   "durationSec": 76,
+   "type": "ショート（推定）",
+   "experiment": "※音量注意 超音波洗浄機の力を可視化する Visualizing the power of ultrasonic cleaning machines",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "tmjfDJFR-KY",
+   "title": "【解説付き】無電解メッキで黄銅をつくる　Making brass with electroless plating",
+   "publishedAt": "2024-11-13T10:05:39.000Z",
+   "unlisted": false,
+   "durationSec": 88,
+   "type": "ショート（推定）",
+   "experiment": "無電解メッキで黄銅をつくる Making brass with electroless plating",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "SXpOkx9I_oM"
+   ],
+   "pair": []
+  },
+  {
+   "id": "xIy0N5nxfqg",
+   "title": "2024　電気分解の実験(操作確認のみ)",
+   "publishedAt": "2024-11-12T09:01:03.000Z",
+   "unlisted": false,
+   "durationSec": 79,
+   "type": "ショート（推定）",
+   "experiment": "2024 電気分解の実験(操作確認のみ)",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "G_nb00jqHMM",
+   "title": "【解説付き】アルカリ金属の反応　Alkali metal reaction",
+   "publishedAt": "2024-11-09T05:48:23.000Z",
+   "unlisted": false,
+   "durationSec": 200,
+   "type": "通常",
+   "experiment": "アルカリ金属の反応 Alkali metal reaction",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "HRpTFYNTYeI",
+   "title": "【解説付き】ヨウ素によるカルキ抜きの濃度決定",
+   "publishedAt": "2024-11-07T09:00:20.000Z",
+   "unlisted": false,
+   "durationSec": 88,
+   "type": "ショート（推定）",
+   "experiment": "ヨウ素によるカルキ抜きの濃度決定",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "BBEKzwNEb8E",
+   "title": "【解説付き】カルキ抜きの作用",
+   "publishedAt": "2024-11-06T09:00:16.000Z",
+   "unlisted": false,
+   "durationSec": 32,
+   "type": "ショート（推定）",
+   "experiment": "カルキ抜きの作用",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "VHxUSuoj1EE",
+   "title": "【解説付き】ヨウ素の昇華　Iodine sublimation",
+   "publishedAt": "2024-11-05T03:00:21.000Z",
+   "unlisted": false,
+   "durationSec": 40,
+   "type": "ショート（推定）",
+   "experiment": "ヨウ素の昇華 Iodine sublimation",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "G9x7zJZjfHY"
+   ],
+   "pair": []
+  },
+  {
+   "id": "0QgpgGigJpU",
+   "title": "【解説付き】手指消毒ジェット　FINGER DISINFECTION JET",
+   "publishedAt": "2024-11-04T03:00:01.000Z",
+   "unlisted": false,
+   "durationSec": 68,
+   "type": "ショート（推定）",
+   "experiment": "手指消毒ジェット FINGER DISINFECTION JET",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "u2uRwadI6o8"
+   ],
+   "pair": []
+  },
+  {
+   "id": "06OgvyJfHlE",
+   "title": "【字幕解説】ガスバーナーは友達　Gas burners are friends",
+   "publishedAt": "2024-11-03T02:07:58.000Z",
+   "unlisted": false,
+   "durationSec": 86,
+   "type": "字幕解説",
+   "experiment": "ガスバーナーは友達 Gas burners are friends",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "LEhZTCg5E38"
+   ],
+   "pair": []
+  },
+  {
+   "id": "u3QK6aV_HPA",
+   "title": "【解説付き】爆鳴気　oxygen-hydrogen blast",
+   "publishedAt": "2024-10-27T05:18:26.000Z",
+   "unlisted": false,
+   "durationSec": 42,
+   "type": "ショート（推定）",
+   "experiment": "爆鳴気 oxygen-hydrogen blast",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "bAOdeQHmnpE",
+   "title": "【解説付き】ボルタ電池をつくる",
+   "publishedAt": "2024-10-23T10:30:17.000Z",
+   "unlisted": false,
+   "durationSec": 49,
+   "type": "ショート（推定）",
+   "experiment": "ボルタ電池をつくる",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "HYybylcitx4"
+   ],
+   "pair": []
+  },
+  {
+   "id": "mumhrzxGHyU",
+   "title": "【字幕解説】オキシクリーンの二段階中和（炭酸ナトリウムの2段階中和)　Two-step neutralization of sodium carbonate",
+   "publishedAt": "2024-10-21T09:00:52.000Z",
+   "unlisted": false,
+   "durationSec": 75,
+   "type": "字幕解説",
+   "experiment": "オキシクリーンの二段階中和（炭酸ナトリウムの2段階中和) Two-step neutralization of sodium carbonate",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "l3SDqL1Cj8o",
+   "title": "【映像のみ】実験室の甘い花火　Sweet fireworks in the laboratory",
+   "publishedAt": "2024-10-20T03:00:38.000Z",
+   "unlisted": false,
+   "durationSec": 79,
+   "type": "映像のみ",
+   "experiment": "実験室の甘い花火 Sweet fireworks in the laboratory",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "GCg76jGux5Y",
+   "title": "【解説付き】ヨウ素滴定　Iodometric titration",
+   "publishedAt": "2024-10-19T05:29:53.000Z",
+   "unlisted": false,
+   "durationSec": 110,
+   "type": "ショート（推定）",
+   "experiment": "ヨウ素滴定 Iodometric titration",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "Eojg_AY5X6Y"
+   ],
+   "pair": []
+  },
+  {
+   "id": "d-dqOZsswXg",
+   "title": "【解説付き】セルロイドとプラスチックのちがい",
+   "publishedAt": "2024-10-17T09:00:43.000Z",
+   "unlisted": false,
+   "durationSec": 48,
+   "type": "ショート（推定）",
+   "experiment": "セルロイドとプラスチックのちがい",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "zbjp8h4UmIg",
+   "title": "【解説付き】濃硫酸とスクロースの反応",
+   "publishedAt": "2024-10-16T09:01:03.000Z",
+   "unlisted": false,
+   "durationSec": 83,
+   "type": "ショート（推定）",
+   "experiment": "濃硫酸とスクロースの反応",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "og5oj-1t8dU",
+   "title": "【解説付き】温度による拡散速度の違い　Difference in diffusion rate due to temperature",
+   "publishedAt": "2024-10-14T09:00:53.000Z",
+   "unlisted": false,
+   "durationSec": 25,
+   "type": "ショート（推定）",
+   "experiment": "温度による拡散速度の違い Difference in diffusion rate due to temperature",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "KFjlKDRej84",
+   "title": "硬水で緑茶を抽出すると…",
+   "publishedAt": "2024-10-11T09:00:28.000Z",
+   "unlisted": false,
+   "durationSec": 47,
+   "type": "ショート（推定）",
+   "experiment": "硬水で緑茶を抽出すると…",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "TeL8AwFt6tE",
    "title": "【解説付き】華麗な過冷却　brilliant supercooling",
    "publishedAt": "2024-10-10T09:00:25.000Z",
@@ -4831,6 +7641,23 @@
    ],
    "variants": [
     "pLp0CKwtHos"
+   ],
+   "pair": []
+  },
+  {
+   "id": "Ko_xVqvC5Tc",
+   "title": "【解説付き】ビタミンCとヨウ素の反応　Reaction between vitamin C and iodine",
+   "publishedAt": "2024-10-09T09:00:18.000Z",
+   "unlisted": false,
+   "durationSec": 44,
+   "type": "ショート（推定）",
+   "experiment": "ビタミンCとヨウ素の反応 Reaction between vitamin C and iodine",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [
+    "8PjRp4CxB38"
    ],
    "pair": []
   },
@@ -4850,6 +7677,68 @@
    "pair": []
   },
   {
+   "id": "SQvb4bk7AnQ",
+   "title": "【映像のみ】硬水とせっけん・合成洗剤の反応　Reaction between hard water and soap/synthetic detergent",
+   "publishedAt": "2024-10-06T03:08:17.000Z",
+   "unlisted": false,
+   "durationSec": 88,
+   "type": "映像のみ",
+   "experiment": "硬水とせっけん・合成洗剤の反応 Reaction between hard water and soap/synthetic detergent",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "z8HB8ReWLkU",
+   "title": "【映像のみ】手の上で水素を燃焼すると...　hydrogen combustion on the hand",
+   "publishedAt": "2024-10-05T02:00:40.000Z",
+   "unlisted": false,
+   "durationSec": 50,
+   "type": "映像のみ",
+   "experiment": "手の上で水素を燃焼すると... hydrogen combustion on the hand",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "AX4OKSSqt0A",
+   "title": "【解説付き】塩化水素の実験室的製法について【揮発性酸の遊離反応】　Sodium chloride and sulfuric acid [Volatile acid release reaction]",
+   "publishedAt": "2024-10-04T09:00:12.000Z",
+   "unlisted": false,
+   "durationSec": 63,
+   "type": "ショート（推定）",
+   "experiment": "塩化水素の実験室的製法について Sodium chloride and sulfuric acid [Volatile acid release reaction]",
+   "subject": "",
+   "playlists": [
+    "【字幕解説】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "8PjRp4CxB38",
+   "title": "【映像のみ】ビタミンCとヨウ素の反応　Reaction between vitamin C and iodine",
+   "publishedAt": "2024-10-03T09:00:13.000Z",
+   "unlisted": false,
+   "durationSec": 38,
+   "type": "映像のみ",
+   "experiment": "ビタミンCとヨウ素の反応 Reaction between vitamin C and iodine",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [
+    "Ko_xVqvC5Tc"
+   ],
+   "pair": []
+  },
+  {
    "id": "xaMWuG1x2E4",
    "title": "溶液の吸収スペクトル　#国立科学博物館",
    "publishedAt": "2024-10-02T09:01:02.000Z",
@@ -4857,6 +7746,21 @@
    "durationSec": 21,
    "type": "ショート（推定）",
    "experiment": "溶液の吸収スペクトル",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "kI-N6fyLdbg",
+   "title": "【映像のみ】塩化水素の実験室的製法?【揮発性酸の遊離反応?】　Sodium chloride and sulfuric acid [Volatile acid release reaction?]",
+   "publishedAt": "2024-10-02T09:00:46.000Z",
+   "unlisted": false,
+   "durationSec": 61,
+   "type": "映像のみ",
+   "experiment": "塩化水素の実験室的製法? Sodium chloride and sulfuric acid [Volatile acid release reaction?]",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -4902,6 +7806,21 @@
    "durationSec": 118,
    "type": "映像のみ",
    "experiment": "アロマキャンドル 焼肉の香り Aroma candle (Yakiniku restaurant)",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "1hB4i7-M3VU",
+   "title": "【映像のみ】CuOにマッチ棒を乗せると…　When you place a matchstick on copper oxide...",
+   "publishedAt": "2024-09-28T04:19:42.000Z",
+   "unlisted": false,
+   "durationSec": 65,
+   "type": "映像のみ",
+   "experiment": "CuOにマッチ棒を乗せると… When you place a matchstick on copper oxide...",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -5236,6 +8155,21 @@
    "pair": []
   },
   {
+   "id": "_WoR_otQO7w",
+   "title": "【映像のみ】マキネッタによる抽出　Extraction by using a moka pot",
+   "publishedAt": "2024-09-09T09:00:28.000Z",
+   "unlisted": false,
+   "durationSec": 100,
+   "type": "映像のみ",
+   "experiment": "マキネッタによる抽出 Extraction by using a moka pot",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "XCJK_0E_GBo",
    "title": "【映像のみ】チューブを抜かずに加熱をやめると...　Accident caused by leaving after heating in a closed container",
    "publishedAt": "2024-09-09T09:00:25.000Z",
@@ -5243,6 +8177,21 @@
    "durationSec": 83,
    "type": "映像のみ",
    "experiment": "チューブを抜かずに加熱をやめると... Accident caused by leaving after heating in a closed container",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "AEqo77XvIXA",
+   "title": "【映像のみ】マグネシウムMgの燃焼と水蒸気　Combustion of Mg and water vapor",
+   "publishedAt": "2024-09-08T05:17:47.000Z",
+   "unlisted": false,
+   "durationSec": 50,
+   "type": "映像のみ",
+   "experiment": "マグネシウムMgの燃焼と水蒸気 Combustion of Mg and water vapor",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -5403,6 +8352,21 @@
    "pair": []
   },
   {
+   "id": "zvfG2r-5fG0",
+   "title": "【映像のみ】コーラの脱色　cola bleaching",
+   "publishedAt": "2024-08-10T04:40:41.000Z",
+   "unlisted": false,
+   "durationSec": 46,
+   "type": "映像のみ",
+   "experiment": "コーラの脱色 cola bleaching",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "JMT9Deho1K0",
    "title": "標高による気圧の違い",
    "publishedAt": "2024-07-19T09:00:24.000Z",
@@ -5440,6 +8404,36 @@
    "durationSec": 9,
    "type": "ショート（推定）",
    "experiment": "スーパーカミオカンデ実物大模型",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "zcne_fsAg8k",
+   "title": "【映像のみ】オゾンの製法　無声放電装置の作成　How to make ozone: How to make a silent discharge device",
+   "publishedAt": "2024-06-25T09:00:53.000Z",
+   "unlisted": false,
+   "durationSec": 165,
+   "type": "映像のみ",
+   "experiment": "オゾンの製法 無声放電装置の作成 How to make ozone: How to make a silent discharge device",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "bXLHDzJktEc",
+   "title": "【映像のみ】塩化コバルトの色の変化　Cobalt chloride color change",
+   "publishedAt": "2024-06-24T09:00:34.000Z",
+   "unlisted": false,
+   "durationSec": 137,
+   "type": "映像のみ",
+   "experiment": "塩化コバルトの色の変化 Cobalt chloride color change",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -5763,6 +8757,21 @@
    "pair": []
   },
   {
+   "id": "5-twVxwFME0",
+   "title": "【映像のみ】テルミット反応　分量と反応　Inorganic chemistry thermite reaction quantity and reaction",
+   "publishedAt": "2024-03-15T09:00:03.000Z",
+   "unlisted": false,
+   "durationSec": 37,
+   "type": "映像のみ",
+   "experiment": "テルミット反応 分量と反応 Inorganic chemistry thermite reaction quantity and reaction",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "CZXS7vhOVyk",
    "title": "【映像のみ】ウイスキーは凍らない？　Organic Chemistry　 Doesn't whiskey freeze?",
    "publishedAt": "2024-03-10T02:36:34.000Z",
@@ -5988,6 +8997,51 @@
    "pair": []
   },
   {
+   "id": "4-mVcq-W9cY",
+   "title": "【映像のみ】二酸化窒素の製法　温度による平衡移動　～Nitrogen dioxide production method Equilibrium shift due to temperature～",
+   "publishedAt": "2024-02-03T15:00:03.000Z",
+   "unlisted": false,
+   "durationSec": 145,
+   "type": "映像のみ",
+   "experiment": "二酸化窒素の製法 温度による平衡移動 ～Nitrogen dioxide production method Equilibrium shift due to temperature～",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "Aao0z8lBN5o",
+   "title": "【映像のみ】熱運動　二酸化窒素の拡散　Theoretical Chemistry Thermal Movement Diffusion of Nitrogen Dioxide",
+   "publishedAt": "2024-02-03T09:00:08.000Z",
+   "unlisted": false,
+   "durationSec": 358,
+   "type": "映像のみ",
+   "experiment": "熱運動 二酸化窒素の拡散 Theoretical Chemistry Thermal Movement Diffusion of Nitrogen Dioxide",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "K-J5MxAp5tY",
+   "title": "鉛蓄電池の限界　Limits of lead-acid batteries",
+   "publishedAt": "2024-02-02T09:00:20.000Z",
+   "unlisted": false,
+   "durationSec": 331,
+   "type": "通常",
+   "experiment": "鉛蓄電池の限界 Limits of lead-acid batteries",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
    "id": "AMYlUTG-bCY",
    "title": "ダイラタンシー現象　dilatancy phenomenon",
    "publishedAt": "2024-01-27T09:00:07.000Z",
@@ -6130,6 +9184,21 @@
    "durationSec": 85,
    "type": "ショート（推定）",
    "experiment": "気体の圧力 Theoretical chemistry gas pressure",
+   "subject": "",
+   "playlists": [
+    "【映像のみ】化学　実験集"
+   ],
+   "variants": [],
+   "pair": []
+  },
+  {
+   "id": "ZA3_LFGbUCA",
+   "title": "氷と油の関係　Relationship between ice and oil",
+   "publishedAt": "2024-01-09T09:00:20.000Z",
+   "unlisted": false,
+   "durationSec": 63,
+   "type": "ショート（推定）",
+   "experiment": "氷と油の関係 Relationship between ice and oil",
    "subject": "",
    "playlists": [
     "【映像のみ】化学　実験集"
@@ -6622,12 +9691,12 @@
   {
    "id": "PLEZq2Zot5tJ0HwolQ52Iil2YLTSMH4XNN",
    "name": "【字幕解説】化学　実験集",
-   "videoCount": 121
+   "videoCount": 252
   },
   {
    "id": "PLEZq2Zot5tJ1jvSUvCjW83vy4qu7uamnt",
    "name": "【映像のみ】化学　実験集",
-   "videoCount": 308
+   "videoCount": 364
   }
  ],
  "toc": [
@@ -6863,6 +9932,58 @@
    "explanation": "ルミノールが酸化されるときに青白く発光します（化学発光）。"
   },
   {
+   "id": "Q003",
+   "videoId": "Z73NnIkhX6w",
+   "format": "3択",
+   "question": "銀鏡反応で、試験管の内側に析出して鏡のようになる物質は？",
+   "choices": [
+    "銀",
+    "銅",
+    "酸化銀(I)"
+   ],
+   "answer": "銀",
+   "explanation": "アルデヒドの還元作用で銀イオンが還元され、銀が析出します。"
+  },
+  {
+   "id": "Q004",
+   "videoId": "NQdzpxsD2yo",
+   "format": "3択",
+   "question": "濃塩酸とアンモニアを近づけたときに出る白煙の主成分は？",
+   "choices": [
+    "塩化アンモニウム",
+    "塩化ナトリウム",
+    "炭酸アンモニウム"
+   ],
+   "answer": "塩化アンモニウム",
+   "explanation": "NH3 + HCl → NH4Cl。生じた固体の微粒子が白煙に見えます。"
+  },
+  {
+   "id": "Q005",
+   "videoId": "XACcSTX-tUY",
+   "format": "3択",
+   "question": "硫黄が燃えたときに生じる気体は？",
+   "choices": [
+    "二酸化硫黄",
+    "硫化水素",
+    "二酸化炭素"
+   ],
+   "answer": "二酸化硫黄",
+   "explanation": "S + O2 → SO2。刺激臭のある有毒な気体です。"
+  },
+  {
+   "id": "Q006",
+   "videoId": "kzJ4-vqCZ-c",
+   "format": "3択",
+   "question": "水素が燃焼すると何ができる？",
+   "choices": [
+    "水",
+    "二酸化炭素",
+    "過酸化水素"
+   ],
+   "answer": "水",
+   "explanation": "2H2 + O2 → 2H2O。燃えても二酸化炭素は出ません。"
+  },
+  {
    "id": "Q007",
    "videoId": "MRrSpky77BI",
    "format": "○×",
@@ -6873,6 +9994,19 @@
    ],
    "answer": "○",
    "explanation": "水酸化ナトリウムは潮解性があり、空気中の水分を吸って溶けていきます。"
+  },
+  {
+   "id": "Q008",
+   "videoId": "RZQbfBPWo8A",
+   "format": "3択",
+   "question": "二酸化窒素（赤褐色）と四酸化二窒素（無色）の平衡混合気体を冷やすと、色はどうなる？",
+   "choices": [
+    "薄くなる",
+    "濃くなる",
+    "変わらない"
+   ],
+   "answer": "薄くなる",
+   "explanation": "2NO2 ⇄ N2O4 は右向きが発熱反応。冷やすと右に移動し、赤褐色のNO2が減ります。"
   },
   {
    "id": "Q009",
@@ -6899,6 +10033,18 @@
    ],
    "answer": "硫酸鉛(II)",
    "explanation": "放電すると負極・正極ともに白色の PbSO4 ができます。充電すると元に戻ります。"
+  },
+  {
+   "id": "Q011",
+   "videoId": "id2aZ3rmgmc",
+   "format": "○×",
+   "question": "濃硫酸を薄めるときは、濃硫酸に水を少しずつ加える。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "×",
+   "explanation": "水に濃硫酸を少しずつ加えます。逆にすると激しく発熱して飛び散り危険です。"
   },
   {
    "id": "Q012",
@@ -7017,6 +10163,56 @@
    "explanation": "第一中和点は塩基性側にあるので、変色域が塩基性のフェノールフタレインを使います。"
   },
   {
+   "id": "Q021",
+   "videoId": "T4MbH0ekJdU",
+   "format": "○×",
+   "question": "氷に圧力を加えると、氷の融点は下がる。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "○",
+   "explanation": "氷は加圧で融けやすくなります。針金の下で融け、通過後に再び凍るのが復氷です。"
+  },
+  {
+   "id": "Q022",
+   "videoId": "Q-xnD05BE9k",
+   "format": "○×",
+   "question": "硬水の中では、せっけんは泡立ちにくい。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "○",
+   "explanation": "Ca2+やMg2+とせっけんが水に溶けにくい塩をつくるためです。合成洗剤は影響を受けにくいです。"
+  },
+  {
+   "id": "Q023",
+   "videoId": "GOEAxhI0a88",
+   "format": "3択",
+   "question": "エタノールに濃硫酸を加えて約170℃で加熱すると発生する気体は？",
+   "choices": [
+    "エチレン",
+    "ジエチルエーテル",
+    "アセチレン"
+   ],
+   "answer": "エチレン",
+   "explanation": "高温では分子内脱水が起こりエチレンが生じます。約130℃ではジエチルエーテルが主になります。"
+  },
+  {
+   "id": "Q024",
+   "videoId": "ZIgP5oWRl8w",
+   "format": "3択",
+   "question": "血液にオキシドール（過酸化水素水）をかけると出る泡の正体は？",
+   "choices": [
+    "酸素",
+    "水素",
+    "二酸化炭素"
+   ],
+   "answer": "酸素",
+   "explanation": "血液中の酵素カタラーゼが過酸化水素を分解し、酸素が発生します。"
+  },
+  {
    "id": "Q025",
    "videoId": "BHwNgx5diQo",
    "format": "3択",
@@ -7067,6 +10263,19 @@
    ],
    "answer": "酸化作用",
    "explanation": "銅は希硫酸とは反応しませんが、熱濃硫酸の強い酸化作用で溶け、二酸化硫黄が発生します。"
+  },
+  {
+   "id": "Q029",
+   "videoId": "Ajs8js14k18",
+   "format": "3択",
+   "question": "ハーバー・ボッシュ法でつくられる物質は？",
+   "choices": [
+    "アンモニア",
+    "硝酸",
+    "硫酸"
+   ],
+   "answer": "アンモニア",
+   "explanation": "窒素と水素を、鉄を主成分とする触媒を使って反応させ、アンモニアをつくります。"
   },
   {
    "id": "Q030",
@@ -7173,6 +10382,19 @@
    "explanation": "ビタミンCが先に酸化されることで、食品の成分が酸化されるのを防ぎます。"
   },
   {
+   "id": "Q038",
+   "videoId": "etqW4PofrTw",
+   "format": "3択",
+   "question": "貝殻（炭酸カルシウム）に塩酸を加えると発生する気体は？",
+   "choices": [
+    "二酸化炭素",
+    "水素",
+    "酸素"
+   ],
+   "answer": "二酸化炭素",
+   "explanation": "強い酸の塩酸が、弱い酸である炭酸を追い出し（弱酸の遊離）、二酸化炭素が発生します。"
+  },
+  {
    "id": "Q039",
    "videoId": "7sjjEd-FwnU",
    "format": "3択",
@@ -7238,6 +10460,31 @@
    "explanation": "時間がたつと殻の穴から水分が抜け、気室が大きくなって卵全体の密度が小さくなります。"
   },
   {
+   "id": "Q044",
+   "videoId": "DeOQsqx66bE",
+   "format": "3択",
+   "question": "キップの装置の特徴として正しいものは？",
+   "choices": [
+    "コックの開け閉めで、気体の発生を始めたり止めたりできる",
+    "加熱しないと気体が発生しない",
+    "液体どうしを反応させるための装置"
+   ],
+   "answer": "コックの開け閉めで、気体の発生を始めたり止めたりできる",
+   "explanation": "コックを閉めると気体の圧力で液が押し下げられ、固体と液が離れて反応が止まります。"
+  },
+  {
+   "id": "Q045",
+   "videoId": "vn1FDRebG9I",
+   "format": "○×",
+   "question": "ウイスキーを蒸留すると、はじめのうちは水よりエタノールが多く出てくる。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "○",
+   "explanation": "エタノールの沸点（約78℃）は水より低いので、先に多く蒸発して出てきます。"
+  },
+  {
    "id": "Q046",
    "videoId": "OjJAiZvf-7g",
    "format": "3択",
@@ -7262,6 +10509,20 @@
    ],
    "answer": "ほかの物質と反応しにくく、フィラメントを守るため",
    "explanation": "アルゴンは貴ガスで反応しにくいので、高温のフィラメントが酸化されるのを防ぎます。"
+  },
+  {
+   "id": "Q048",
+   "videoId": "PX0eVIOAjSI",
+   "format": "4択",
+   "question": "66ナイロンの原料の組み合わせは？",
+   "choices": [
+    "ヘキサメチレンジアミンとアジピン酸",
+    "エチレングリコールとテレフタル酸",
+    "尿素とホルムアルデヒド",
+    "グルコースとアミノ酸"
+   ],
+   "answer": "ヘキサメチレンジアミンとアジピン酸",
+   "explanation": "2つの原料が縮合重合してアミド結合でつながります。2つ目はペットボトルの原料です。"
   },
   {
    "id": "Q049",
@@ -7316,6 +10577,32 @@
    "explanation": "水にエタノールが溶けていると凝固点が大きく下がり、家庭の冷凍庫では凍りにくくなります。"
   },
   {
+   "id": "Q053",
+   "videoId": "9Rhlin1DHK4",
+   "format": "3択",
+   "question": "マシュマロを入れた容器の空気を抜いて減圧すると、マシュマロはどうなる？",
+   "choices": [
+    "ふくらむ",
+    "しぼむ",
+    "変わらない"
+   ],
+   "answer": "ふくらむ",
+   "explanation": "まわりの圧力が下がると、マシュマロの中の気泡の体積が大きくなります（ボイルの法則）。"
+  },
+  {
+   "id": "Q054",
+   "videoId": "npstNaNSUeQ",
+   "format": "3択",
+   "question": "信号反応で、フラスコを振ると色が変わるのは、何が溶液に溶け込むから？",
+   "choices": [
+    "空気中の酸素",
+    "空気中の二酸化炭素",
+    "空気中の窒素"
+   ],
+   "answer": "空気中の酸素",
+   "explanation": "振ると酸素が溶け込んで色素が酸化され、置いておくとグルコースで還元されて色が戻ります。"
+  },
+  {
    "id": "Q055",
    "videoId": "jLMzfbN7Thc",
    "format": "3択",
@@ -7327,6 +10614,19 @@
    ],
    "answer": "うすい塩酸と、うすい水酸化ナトリウム水溶液",
    "explanation": "うすい酸とうすい塩基に順につけて、薄皮の成分を分解して溶かします。"
+  },
+  {
+   "id": "Q056",
+   "videoId": "klaKw-cUdQ0",
+   "format": "3択",
+   "question": "ベンゼンからニトロベンゼンをつくるときに使う酸の組み合わせは？",
+   "choices": [
+    "濃硝酸と濃硫酸",
+    "濃塩酸と濃硫酸",
+    "酢酸と塩酸"
+   ],
+   "answer": "濃硝酸と濃硫酸",
+   "explanation": "濃硝酸と濃硫酸の混合物（混酸）を使ってニトロ化します。"
   },
   {
    "id": "Q057",
@@ -7341,6 +10641,32 @@
    ],
    "answer": "ビュレット",
    "explanation": "ビュレットの目盛りで、滴下した体積を正確に読み取ります。"
+  },
+  {
+   "id": "Q058",
+   "videoId": "DIVKgGWEY34",
+   "format": "3択",
+   "question": "牛乳に酸を加えると固まってくる。主に固まっているのはどの成分？",
+   "choices": [
+    "タンパク質（カゼイン）",
+    "脂肪",
+    "乳糖"
+   ],
+   "answer": "タンパク質（カゼイン）",
+   "explanation": "酸でカゼインが集まって沈殿します。これを利用してチーズがつくられます。"
+  },
+  {
+   "id": "Q059",
+   "videoId": "NAg7v6MnHzw",
+   "format": "3択",
+   "question": "標高の高い山の上で炭酸水を開けると、泡が勢いよく出るのはなぜ？",
+   "choices": [
+    "まわりの気圧が低く、溶けていた二酸化炭素が出やすいから",
+    "気温が低いから",
+    "空気中の酸素が多いから"
+   ],
+   "answer": "まわりの気圧が低く、溶けていた二酸化炭素が出やすいから",
+   "explanation": "気体の溶ける量は圧力に比例します（ヘンリーの法則）。気圧が低いと溶けきれなくなった二酸化炭素が出てきます。"
   },
   {
    "id": "Q060",
@@ -7367,6 +10693,19 @@
    ],
    "answer": "タンパク質を分解する酵素を含むから",
    "explanation": "パイナップルの酵素（ブロメライン）がタンパク質のゼラチンを分解します。加熱した缶詰なら酵素がはたらかず固まります。"
+  },
+  {
+   "id": "Q062",
+   "videoId": "9y2ct-xKbSU",
+   "format": "3択",
+   "question": "塩酸を加えると白色沈殿ができ、その沈殿が熱湯に溶けるのはどちら？",
+   "choices": [
+    "塩化鉛(II)",
+    "塩化銀",
+    "どちらも溶けない"
+   ],
+   "answer": "塩化鉛(II)",
+   "explanation": "塩化鉛(II)は熱湯に溶けますが、塩化銀は溶けません。陽イオンの分離に使われる性質です。"
   },
   {
    "id": "Q063",
@@ -7406,6 +10745,19 @@
    ],
    "answer": "エタノール",
    "explanation": "CH₃CH(OH)−の構造をもつエタノールは、ヨウ素と水酸化ナトリウムでヨードホルムの黄色沈殿をつくります。"
+  },
+  {
+   "id": "Q066",
+   "videoId": "XCYe2PbF4No",
+   "format": "3択",
+   "question": "金と間違われることもある、金色の黄鉄鉱の正体は？",
+   "choices": [
+    "鉄と硫黄の化合物",
+    "金と銅の合金",
+    "純粋な硫黄"
+   ],
+   "answer": "鉄と硫黄の化合物",
+   "explanation": "黄鉄鉱の主成分は二硫化鉄（FeS₂）です。金色に光るので「愚者の金」とも呼ばれます。"
   },
   {
    "id": "Q067",
@@ -7459,6 +10811,19 @@
    "explanation": "加熱すると酸素を出すので、空気が少なくても燃料が激しく燃えます。色は金属元素の炎色反応でつけます。"
   },
   {
+   "id": "Q071",
+   "videoId": "D1gEGPYzVI4",
+   "format": "3択",
+   "question": "サイフォン式コーヒーで、下のフラスコを加熱するとお湯が上に上がるのはなぜ？",
+   "choices": [
+    "フラスコ内の水蒸気の圧力が高くなるから",
+    "コーヒー粉がお湯を吸い上げるから",
+    "お湯が軽くなるから"
+   ],
+   "answer": "フラスコ内の水蒸気の圧力が高くなるから",
+   "explanation": "加熱で増えた水蒸気の圧力でお湯が押し上げられます。火を止めると水蒸気が冷えて圧力が下がり、コーヒーが下に戻ります。"
+  },
+  {
    "id": "Q072",
    "videoId": "TeL8AwFt6tE",
    "format": "3択",
@@ -7509,6 +10874,19 @@
    ],
    "answer": "電子のエネルギーがとびとびの値しかとれないから",
    "explanation": "電子が決まったエネルギーの間を移るときに光を出すので、決まった色（波長）の光だけが出ます。"
+  },
+  {
+   "id": "Q076",
+   "videoId": "72wVrzLgszU",
+   "format": "3択",
+   "question": "吸引ろ過の長所はどれ？",
+   "choices": [
+    "ろ過が速く、結晶の水分をよく切れる",
+    "溶液を加熱できる",
+    "溶液の色を消せる"
+   ],
+   "answer": "ろ過が速く、結晶の水分をよく切れる",
+   "explanation": "下から吸引して圧力差をつけるので、ふつうのろ過より速く、結晶もよく乾きます。"
   },
   {
    "id": "Q077",
@@ -7889,6 +11267,19 @@
    "explanation": "銅はイオン化傾向が小さく溶けません。亜鉛から導線を通って来た電子を水素イオンが受け取り、水素になります。"
   },
   {
+   "id": "Q106",
+   "videoId": "mKzg4ykrqu0",
+   "format": "3択",
+   "question": "水溶液の電気分解で、陰極で起こる反応はどれ？",
+   "choices": [
+    "酸化反応",
+    "中和反応",
+    "還元反応"
+   ],
+   "answer": "還元反応",
+   "explanation": "陰極には電源の負極から電子が流れ込むので、陽イオンや水が電子を受け取る還元反応が起こります。"
+  },
+  {
    "id": "Q107",
    "videoId": "0bpZCoi6xLw",
    "format": "○×",
@@ -8031,6 +11422,19 @@
    "explanation": "先に溶媒だけが凍るので、残った溶液の濃度が大きくなり、凝固点がさらに下がっていきます。純粋な水なら一定です。"
   },
   {
+   "id": "Q118",
+   "videoId": "klFRPBJ4pDQ",
+   "format": "3択",
+   "question": "洗剤（界面活性剤）が油を水の中に細かく分散させられるのは、分子にどんな部分があるから？",
+   "choices": [
+    "油になじむ部分だけをもつから",
+    "水になじむ部分だけをもつから",
+    "水になじむ部分と油になじむ部分の両方をもつから"
+   ],
+   "answer": "水になじむ部分と油になじむ部分の両方をもつから",
+   "explanation": "油になじむ部分が油滴を取り囲み、水になじむ部分が外側に並ぶので、油が水中に分散します（乳化）。"
+  },
+  {
    "id": "Q119",
    "videoId": "cruSuVgQZ_E",
    "format": "3択",
@@ -8107,6 +11511,19 @@
    ],
    "answer": "約330℃",
    "explanation": "鉛の融点は約327℃で、金属としては低いほうです。銅は約1085℃、鉄は約1538℃です。"
+  },
+  {
+   "id": "Q125",
+   "videoId": "8NOwSOFFoTU",
+   "format": "3択",
+   "question": "マイクロピペットで液体を吸い取るとき、押しボタンをどこまで押した状態でチップを液体に入れる？",
+   "choices": [
+    "押さずにそのまま",
+    "第2ストップ（いちばん奥）",
+    "第1ストップ"
+   ],
+   "answer": "第1ストップ",
+   "explanation": "第1ストップまで押してから液に入れ、ゆっくり戻して吸います。第2ストップは液を最後まで出し切るときに使います。"
   },
   {
    "id": "Q126",
@@ -8253,6 +11670,19 @@
    "explanation": "鉄は電子を放出してFe²⁺となって溶け出します（酸化）。この電子を水中の酸素などが受け取ります。"
   },
   {
+   "id": "Q137",
+   "videoId": "Yv_XpqsUt7M",
+   "format": "3択",
+   "question": "牛脂が常温で固体なのは、構成する脂肪酸にどんなものが多いから？",
+   "choices": [
+    "不飽和脂肪酸",
+    "飽和脂肪酸",
+    "アミノ酸"
+   ],
+   "answer": "飽和脂肪酸",
+   "explanation": "二重結合のない飽和脂肪酸が多い油脂は融点が高く、常温で固体になります。植物油は不飽和脂肪酸が多く液体です。"
+  },
+  {
    "id": "Q138",
    "videoId": "Pr4ZkOIwWKg",
    "format": "○×",
@@ -8263,6 +11693,33 @@
    ],
    "answer": "○",
    "explanation": "Ni²⁺の水溶液は緑色です。アンモニア水を多く加えると、錯イオンをつくって青紫色になります。"
+  },
+  {
+   "id": "Q139",
+   "videoId": "XaUSTRMQbbI",
+   "format": "4択",
+   "question": "銅線の先に試料をつけてバーナーの炎に入れたところ、炎が青緑色になった。この試料に含まれていると分かる元素は？",
+   "choices": [
+    "硫黄",
+    "塩素",
+    "窒素",
+    "リン"
+   ],
+   "answer": "塩素",
+   "explanation": "バイルシュタイン試験です。塩素などのハロゲンが銅と化合物をつくり、銅の炎色反応で青緑色の炎が見えます。"
+  },
+  {
+   "id": "Q140",
+   "videoId": "pT_qPkYRfI8",
+   "format": "3択",
+   "question": "過酸化水素水に酸化マンガン(IV)を加えて酸素を発生させるとき、酸化マンガン(IV)はどんなはたらきをしている？",
+   "choices": [
+    "還元剤",
+    "酸化剤",
+    "触媒"
+   ],
+   "answer": "触媒",
+   "explanation": "酸化マンガン(IV)は自分は変化せず、過酸化水素の分解（2H₂O₂ → 2H₂O + O₂）を速めます。"
   },
   {
    "id": "Q141",
@@ -8408,6 +11865,32 @@
    "explanation": "空気中の水分を吸って潮解するほど吸湿性が強い物質です。酸性の乾燥剤なので、アンモニアの乾燥には使えません。"
   },
   {
+   "id": "Q152",
+   "videoId": "xx-Anbys31w",
+   "format": "3択",
+   "question": "硫黄を二硫化炭素に溶かし、溶媒を蒸発させるとできる結晶は？",
+   "choices": [
+    "単斜硫黄",
+    "斜方硫黄",
+    "ゴム状硫黄"
+   ],
+   "answer": "斜方硫黄",
+   "explanation": "常温で安定な斜方硫黄が、黄色の結晶として出てきます。"
+  },
+  {
+   "id": "Q153",
+   "videoId": "nb4z2I7iJnM",
+   "format": "3択",
+   "question": "単斜硫黄をつくるには、どのような操作をする？",
+   "choices": [
+    "硫黄を二硫化炭素に溶かし、蒸発させる",
+    "融かした硫黄を、冷水に一気に流し込む",
+    "融かした硫黄を、ゆっくり冷やして固める"
+   ],
+   "answer": "融かした硫黄を、ゆっくり冷やして固める",
+   "explanation": "融かした硫黄をゆっくり冷やすと針状の単斜硫黄ができます。冷水に流し込むとゴム状硫黄になります。"
+  },
+  {
    "id": "Q154",
    "videoId": "qG8Dfin4Je8",
    "format": "3択",
@@ -8447,6 +11930,19 @@
    "explanation": "中和点付近ではpHが急に変化（pHジャンプ）するので、指示薬の色がはっきり変わります。"
   },
   {
+   "id": "Q157",
+   "videoId": "piFmSF19wzA",
+   "format": "3択",
+   "question": "デュマ法では、液体を蒸発させた気体の質量・体積・温度・圧力から分子量を求める。このとき使う関係式は？",
+   "choices": [
+    "ヘスの法則",
+    "気体の状態方程式",
+    "ヘンリーの法則"
+   ],
+   "answer": "気体の状態方程式",
+   "explanation": "PV = (w/M)RT の関係から、分子量Mを求めます。"
+  },
+  {
    "id": "Q158",
    "videoId": "9T3x4cPcxWI",
    "format": "3択",
@@ -8458,6 +11954,19 @@
    ],
    "answer": "塩化ナトリウム",
    "explanation": "塩酸で塩化物イオンが増えると、塩化ナトリウムが溶けきれなくなって析出します（共通イオン効果）。"
+  },
+  {
+   "id": "Q159",
+   "videoId": "bXLHDzJktEc",
+   "format": "3択",
+   "question": "乾いた塩化コバルト紙に水をつけると、色はどう変わる？",
+   "choices": [
+    "淡赤色から青色",
+    "白色から青色",
+    "青色から淡赤色"
+   ],
+   "answer": "青色から淡赤色",
+   "explanation": "塩化コバルトは水和すると淡赤色になるので、水の検出に使われます。白色から青色に変わるのは硫酸銅(II)の無水塩です。"
   },
   {
    "id": "Q160",
@@ -8536,6 +12045,31 @@
    "explanation": "硝酸カリウムは温度による溶解度の差が大きいので、熱い飽和溶液を冷やすと多くの結晶が得られます。"
   },
   {
+   "id": "Q166",
+   "videoId": "YPzay860mho",
+   "format": "3択",
+   "question": "熱した酸化銅(II)をメタノールの蒸気にふれさせると銅に戻る。このときメタノールは酸化されて何になる？",
+   "choices": [
+    "酢酸",
+    "エタノール",
+    "ホルムアルデヒド"
+   ],
+   "answer": "ホルムアルデヒド",
+   "explanation": "CH₃OH + CuO → HCHO + Cu + H₂O。メタノールが還元剤としてはたらきます。"
+  },
+  {
+   "id": "Q167",
+   "videoId": "Aao0z8lBN5o",
+   "format": "○×",
+   "question": "二酸化窒素が容器全体に少しずつ広がっていくのは、気体の分子が熱運動しているからである。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "○",
+   "explanation": "分子は絶えず不規則に運動しているので、かき混ぜなくても全体に広がります（拡散）。"
+  },
+  {
    "id": "Q168",
    "videoId": "lO_-Ihhi7eU",
    "format": "3択",
@@ -8547,6 +12081,20 @@
    ],
    "answer": "お湯",
    "explanation": "温度が高いほど分子の熱運動が激しくなるので、拡散が速く進みます。"
+  },
+  {
+   "id": "Q169",
+   "videoId": "2SsvaKSFZ-s",
+   "format": "4択",
+   "question": "紙おむつに使われる吸水性ポリマーの主成分は？",
+   "choices": [
+    "ポリ塩化ビニル",
+    "ポリスチレン",
+    "ポリアクリル酸ナトリウム",
+    "ポリエチレンテレフタラート"
+   ],
+   "answer": "ポリアクリル酸ナトリウム",
+   "explanation": "網目状の高分子で、水を吸うとイオンどうしが反発して網目が広がり、多量の水を取り込みます。"
   },
   {
    "id": "Q170",
@@ -8562,6 +12110,19 @@
    "explanation": "セルロースのヒドロキシ基が硝酸エステルになります。非常に燃えやすく危険な物質です。"
   },
   {
+   "id": "Q171",
+   "videoId": "bE9tS_4j6PA",
+   "format": "3択",
+   "question": "リンが酸素中で燃えるとき、生じる白い物質は？",
+   "choices": [
+    "酸化マグネシウム",
+    "十酸化四リン",
+    "二酸化硫黄"
+   ],
+   "answer": "十酸化四リン",
+   "explanation": "4P + 5O₂ → P₄O₁₀。白い煙のように見え、吸湿性が強い物質です。"
+  },
+  {
    "id": "Q172",
    "videoId": "hqcBkRgi1rE",
    "format": "3択",
@@ -8573,6 +12134,18 @@
    ],
    "answer": "まぶしい白い光を出して燃える",
    "explanation": "マグネシウムは激しく燃えてまぶしい白い光を出し、白い酸化マグネシウムになります。"
+  },
+  {
+   "id": "Q173",
+   "videoId": "AEqo77XvIXA",
+   "format": "○×",
+   "question": "燃えているマグネシウムは水蒸気とも反応し、水素を発生する。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "○",
+   "explanation": "Mg + H₂O → MgO + H₂。高温のマグネシウムは水蒸気からも酸素を奪うので、マグネシウムの火災に水は使えません。"
   },
   {
    "id": "Q174",
@@ -8747,6 +12320,19 @@
    "explanation": "保冷剤の中身の多くは水で、高吸水性ポリマーなどでゲル状にしてあります。水は比熱や融解熱が大きいので、冷たさを長く保てます。"
   },
   {
+   "id": "Q187",
+   "videoId": "6c9hobrxO8I",
+   "format": "3択",
+   "question": "ゴム栓にガラス管を通すための穴をあけるときに使う、刃のついた筒状の器具は？",
+   "choices": [
+    "ビュレット",
+    "安全ピペッター",
+    "コルクボーラー"
+   ],
+   "answer": "コルクボーラー",
+   "explanation": "コルクボーラーを回しながら少しずつ押し込んで穴をあけます。刃先で手を傷つけないよう注意して扱います。"
+  },
+  {
    "id": "Q188",
    "videoId": "qqHEs8g2soI",
    "format": "○×",
@@ -8786,6 +12372,19 @@
    "explanation": "液体は温めると体積が増えて密度が小さくなり、浮きにはたらく浮力が小さくなります。その結果、液体より密度が大きくなった浮きから順に沈みます。"
   },
   {
+   "id": "Q191",
+   "videoId": "nRgIy_pGoKg",
+   "format": "3択",
+   "question": "ろ紙をひだ折りにして使う主な目的は？",
+   "choices": [
+    "ろ紙が破れにくくなるようにするため",
+    "ろ過する面積を広くして、ろ過を速くするため",
+    "沈殿をろ紙の上に集めやすくするため"
+   ],
+   "answer": "ろ過する面積を広くして、ろ過を速くするため",
+   "explanation": "ひだ折りにするとろ紙が漏斗に密着せず、液体が通る面積が広くなるのでろ過が速くなります。ろ液を得たいときに便利な折り方です。"
+  },
+  {
    "id": "Q192",
    "videoId": "wiIc_i8J9Xw",
    "format": "3択",
@@ -8823,6 +12422,18 @@
    ],
    "answer": "○",
    "explanation": "CaF₂ + H₂SO₄ → CaSO₄ + 2HF。フッ化水素はこの方法でつくられます。蛍石は加熱したり紫外線を当てたりすると光ることでも知られています。"
+  },
+  {
+   "id": "Q195",
+   "videoId": "ShJTIjrTYIM",
+   "format": "○×",
+   "question": "牛乳に濃硫酸を加えると黒っぽく変化するのは、牛乳に含まれる糖などから水素と酸素が水の形で奪われ、炭素が残るためである。",
+   "choices": [
+    "○",
+    "×"
+   ],
+   "answer": "○",
+   "explanation": "濃硫酸の脱水作用により、有機物からHとOがH₂Oとして取り除かれ、残った炭素で黒くなります。"
   },
   {
    "id": "Q196",
@@ -8942,6 +12553,19 @@
    ],
    "answer": "硫化水素",
    "explanation": "硫化水素H₂Sは腐った卵のようなにおいの有毒な気体です。二酸化硫黄と反応すると 2H₂S + SO₂ → 3S + 2H₂O により硫黄が析出し、温泉地で黄色い硫黄が見られます。"
+  },
+  {
+   "id": "Q205",
+   "videoId": "G7Dha0agSMA",
+   "format": "3択",
+   "question": "石灰岩が二酸化炭素を含む水に溶けて鍾乳洞ができるとき、生じる水に溶ける物質は？",
+   "choices": [
+    "炭酸水素カルシウム",
+    "水酸化カルシウム",
+    "酸化カルシウム"
+   ],
+   "answer": "炭酸水素カルシウム",
+   "explanation": "CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂ の反応で石灰岩が溶けます。逆に水から二酸化炭素が抜けると炭酸カルシウムが再び析出し、石筍や鍾乳石ができます。"
   },
   {
    "id": "Q206",
@@ -9111,6 +12735,19 @@
    "explanation": "ナトリウムランプはナトリウムの炎色反応と同じ黄色い光（約589nm）をほぼ単色で出します。他の色の光がほとんど含まれないため、物の色の違いが分かりにくくなります。"
   },
   {
+   "id": "Q219",
+   "videoId": "CMEPRTm2QR8",
+   "format": "3択",
+   "question": "陽イオンの系統分析で、試薬を加えてできた沈殿をろ過で分けてから、ろ液に次の試薬を加えるのはなぜ？",
+   "choices": [
+    "試薬を回収して再利用するため",
+    "先に沈殿したイオンを除いておくため",
+    "溶液の温度を一定に保つため"
+   ],
+   "answer": "先に沈殿したイオンを除いておくため",
+   "explanation": "すでに沈殿したイオンが残っていると、次の試薬でも沈殿して区別できなくなる。段階ごとに分けることで、イオンを1グループずつ確かめられる。"
+  },
+  {
    "id": "Q220",
    "videoId": "nIsIkaU8FCU",
    "format": "4択",
@@ -9136,6 +12773,19 @@
    ],
    "answer": "冷め始めのころ",
    "explanation": "冷める速さは周囲との温度差にほぼ比例する（ニュートンの冷却法則）。温度差が大きい冷め始めほど速く下がり、室温に近づくほどゆっくりになる。"
+  },
+  {
+   "id": "Q222",
+   "videoId": "_WoR_otQO7w",
+   "format": "3択",
+   "question": "マキネッタ（直火式エスプレッソ器）を加熱すると、下の容器の湯がコーヒー粉の層を通って上の容器へ押し上げられる。湯を押し上げているのは何？",
+   "choices": [
+    "コーヒー粉が湯を吸い上げる力",
+    "上の容器が冷えて生じる減圧",
+    "下の容器にたまった水蒸気の圧力"
+   ],
+   "answer": "下の容器にたまった水蒸気の圧力",
+   "explanation": "密閉された下の容器で水が加熱されると水蒸気がふえ、内部の圧力が高くなる。その圧力が湯をコーヒー粉の層へ押し上げる。"
   },
   {
    "id": "Q223",
